@@ -2,7 +2,7 @@
 ## Tabla de contenidos
 * [1. Generalidades del proyecto](#generalidades-del-proyecto)
    * [1.1. Descripción](#descripción)
-   * [1.2. Personas y roles](#personas-y-roles)
+   * [1.2. Personas y roles](SP0-Personas y Roles)
    * [1.3. Público objetivo y contexto](#público-objetivo-y-contexto)
    * [1.4. Descripción del proceso de interacción](#descripción-del-proceso-de-interacción)
    * [1.5. Glosario de términos](#glosario)
