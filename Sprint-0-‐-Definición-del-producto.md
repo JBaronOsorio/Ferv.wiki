@@ -1,7 +1,7 @@
 # Definición del producto
 ## Tabla de contenidos
 * [1. Generalidades del proyecto](#generalidades-del-proyecto)
-   * [1.1. Descripción](#descripcion)
+   * [1.1. Descripción](#descripción)
    * [1.2. Personas y roles](#personas-y-roles)
    * [1.3. Público objetivo y contexto](#público-objetivo-y-contexto)
    * [1.4. Descripción del proceso de interacción](#descripción-del-proceso-de-interacción)
@@ -23,6 +23,7 @@
 
 # **Generalidades del proyecto**
 ## **Descripción**
+**Ferv**
 ## **Personas y roles**
 ## **Público objetivo y contexto**
 ## **Descripción del proceso de interacción**
