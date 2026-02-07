@@ -2,7 +2,7 @@
 ## Tabla de contenidos
 * [1. Generalidades del proyecto](#generalidades-del-proyecto)
    * [1.1. Descripción](#descripción)
-   * [1.2. Personas y roles](SP0-Personas-y-Roles)
+   * [1.2. Personas y roles](personas-y-roles)
    * [1.3. Público objetivo y contexto](#público-objetivo-y-contexto)
    * [1.4. Descripción del proceso de interacción](#descripción-del-proceso-de-interacción)
    * [1.5. Glosario de términos](#glosario)
@@ -33,6 +33,15 @@ En este contexto no es difícil ver por qué a veces es tan retador encontrar lu
 ### La propuesta Ferv
 Ferv te permite interactuar directamente con un modelo de recomendación de inteligencia artificial, construido para ser un "Amigo callejero" que conoce tus gustos, tu personalidad y se conoce la ciudad al derecho y al revés. Ferv te permite explorar intencionalmente la ciudad, creando un mapa en el que colecciones esos locales, restaurantes y espacios que disfrutas y permitiéndote solicitar recomendaciones directamente según actividades, presupuesto, ambientes, tipo de lugar, hora de la actividad, etc; Así como ampliar tu mapa a partir de tu colección existente así siempre sabrás a dónde ir y a quién llevar, y podrás encontrar espacios que tal vez tus algoritmos en redes sociales nunca te hubieran mostrado, de una forma intencional y única.
 ## **Personas y roles**
+### Equipo de desarrollo:
+* Salome Serna Restrepo (
+ Rol en Equipo: Desarrollador, CEO
+* Jacobo Giraldo Zuluaga (jgiraldoz@eafit.edu.co)
+ Rol en equipo: Desarrollador, CEO
+* Juan José Baron Osorio (jjbarono@eafit.edu.co)
+ Rol en Equipo: Desarrollador, CEO
+
+### Product Owner 
 ## **Público objetivo y contexto**
 ## **Descripción del proceso de interacción**
 ## **Glosario de términos**
