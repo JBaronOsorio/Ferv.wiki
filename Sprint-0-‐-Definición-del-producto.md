@@ -43,6 +43,14 @@ Ferv te permite interactuar directamente con un modelo de recomendación de inte
 
 ### Product Owner 
 ## **Público objetivo y contexto**
+Nuestro público objetvo ...
+
+
+
+**Contexto:**
+
+<img width="1600" height="981" alt="Context_Diagram" src="https://github.com/user-attachments/assets/2b162e5c-998b-41f1-af1c-6875313f190b" />
+
 ## **Descripción del proceso de interacción**
 ## **Glosario de términos**
 # **Determinación de las necesidades**
