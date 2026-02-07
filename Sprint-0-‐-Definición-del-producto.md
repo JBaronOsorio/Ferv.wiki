@@ -56,7 +56,6 @@ Nuestro público objetvo ...
 
 ## **Descripción del proceso de interacción**
 ## **Glosario de términos**
-# Glosario de Términos — Proyecto Ferv
 
 Este glosario define los conceptos clave utilizados en el proyecto **Ferv**, alineados con su problemática, propuesta de valor y decisiones tecnológicas. Su objetivo es establecer un lenguaje común para el equipo de desarrollo, diseño y evaluación académica.
 
