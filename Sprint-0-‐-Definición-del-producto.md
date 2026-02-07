@@ -46,7 +46,7 @@ Ferv te permite interactuar directamente con un modelo de recomendación de inte
 Juan David Martinez Vargas - jdmartinev@eafit.edu.co
 
 ## **Público objetivo y contexto**
-Nuestro público objetvo ...
+Nuestro público objetvo ... SALOME
 
 
 
@@ -55,6 +55,8 @@ Nuestro público objetvo ...
 <img width="1600" height="981" alt="Context_Diagram" src="https://github.com/user-attachments/assets/2b162e5c-998b-41f1-af1c-6875313f190b" />
 
 ## **Descripción del proceso de interacción**
+BARON
+
 ## **Glosario de términos**
 
 Este glosario define los conceptos clave utilizados en el proyecto **Ferv**, alineados con su problemática, propuesta de valor y decisiones tecnológicas. Su objetivo es establecer un lenguaje común para el equipo de desarrollo, diseño y evaluación académica.
@@ -213,16 +215,38 @@ Espacio de documentación colaborativa donde se centralizan definiciones, decisi
 
 # **Determinación de las necesidades**
 ## **Requisitos funcionales**
+SALO
+
 
 ## **Análisis de la competencia**
+BARON
+
 ## **Story Mapping**
+JACO
+
 ## **Backlog**
+
+
+
 ## **Sprint 1 planning**
+
+
 # **Diseño de la arquitectura**
+
 ## **Dimensiones del sistema y requisitos no funcionales**
+SALO
+
 ## **Modelado del dominio**
+BARON
+
 ## **Descripción de los componentes**
+JACO
+
 ## **Diagrama de componentes**
+JACP
+
 # **Diseño de interfaces**
 ## **Prototipo**
+SALO
+
 ## **Prueba de prototipo**
