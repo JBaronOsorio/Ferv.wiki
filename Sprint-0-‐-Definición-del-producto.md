@@ -43,6 +43,8 @@ Ferv te permite interactuar directamente con un modelo de recomendación de inte
 
 
 ### Product Owner 
+Juan David Martinez Vargas - jdmartinev@eafit.edu.co
+
 ## **Público objetivo y contexto**
 Nuestro público objetvo ...
 
