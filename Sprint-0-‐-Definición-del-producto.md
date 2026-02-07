@@ -55,6 +55,7 @@ Nuestro público objetvo ...
 ## **Glosario de términos**
 # **Determinación de las necesidades**
 ## **Requisitos funcionales**
+
 ## **Análisis de la competencia**
 ## **Story Mapping**
 ## **Backlog**
