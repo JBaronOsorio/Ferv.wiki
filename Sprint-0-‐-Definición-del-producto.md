@@ -40,6 +40,12 @@ Ferv te permite interactuar directamente con un modelo de recomendación de inte
  Rol en equipo: Desarrollador, CEO
 * Juan José Baron Osorio (jjbarono@eafit.edu.co)
  Rol en Equipo: Desarrollador, CEO
+| Integrante (Nombres completos) | Correo institucional | Foto | Rol |
+|---|---|---|---|
+| Salomé Serna Restrepo | ssernar2@eafit.edu.co |  | Desarrollador, CEO |
+| Jacobo Giraldo Zuluaga | jgiraldoz@eafit.edu.co |  | Desarrollador, CEO |
+| Juan José Baron Osorio | jjbarono@eafit.edu.co |  | Desarrollador, CEO |
+
 
 ### Product Owner 
 ## **Público objetivo y contexto**
