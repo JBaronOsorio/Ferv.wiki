@@ -56,6 +56,162 @@ Nuestro público objetvo ...
 
 ## **Descripción del proceso de interacción**
 ## **Glosario de términos**
+# Glosario de Términos — Proyecto Ferv
+
+Este glosario define los conceptos clave utilizados en el proyecto **Ferv**, alineados con su problemática, propuesta de valor y decisiones tecnológicas. Su objetivo es establecer un lenguaje común para el equipo de desarrollo, diseño y evaluación académica.
+
+---
+
+## A
+
+### Agente de IA
+
+Entidad de software que interactúa de manera autónoma con el usuario, interpreta intenciones, consulta información relevante y genera respuestas contextualizadas. En Ferv, el agente actúa como un **"amigo callejero"**, guiando el descubrimiento urbano de forma conversacional.
+
+### Algoritmos de Viralidad
+
+Mecanismos utilizados por plataformas digitales para priorizar contenido con alto potencial de interacción masiva. En el contexto del problema, estos algoritmos contribuyen a la homogeneización y saturación de lugares de ocio.
+
+---
+
+## B
+
+### Base de Datos Vectorial
+
+Sistema de almacenamiento que representa información como vectores numéricos, permitiendo búsquedas semánticas por similitud. En Ferv, se utiliza para almacenar descripciones de lugares, experiencias y preferencias del usuario.
+
+### Búsqueda Semántica
+
+Tipo de búsqueda que prioriza el significado y la intención del usuario por encima de coincidencias literales de texto. Es fundamental para generar recomendaciones relevantes y personalizadas.
+
+---
+
+## C
+
+### Colección de Lugares
+
+Conjunto personal de espacios (bares, cafés, bibliotecas, parques, etc.) que el usuario guarda como parte de su mapa urbano. Esta colección evoluciona con la interacción y define futuras recomendaciones.
+
+### Contexto Urbano
+
+Conjunto de variables relacionadas con la ciudad (ubicación, cultura, horarios, dinámicas sociales) que influyen en la experiencia de ocio y descubrimiento.
+
+---
+
+## D
+
+### Descubrimiento Intencional
+
+Proceso consciente mediante el cual el usuario explora nuevos lugares según intereses reales, estados de ánimo y actividades específicas, en contraposición al consumo pasivo de recomendaciones virales.
+
+### Django
+
+Framework web de alto nivel basado en Python, utilizado en Ferv para estructurar el backend, la lógica del sistema y la integración con el agente de IA.
+
+---
+
+## E
+
+### Experiencia de Usuario (UX)
+
+Conjunto de percepciones, emociones y respuestas que una persona experimenta al interactuar con Ferv. El proyecto prioriza una UX exploratoria, cercana y no comercial.
+
+### Espacios de Ocio
+
+Lugares destinados al entretenimiento, la cultura, el descanso o la socialización, considerados el núcleo del sistema de recomendaciones de Ferv.
+
+---
+
+## I
+
+### Interacción Conversacional
+
+Forma de comunicación entre el usuario y el sistema basada en lenguaje natural. Permite que las recomendaciones surjan del diálogo y no de filtros rígidos.
+
+### Inteligencia Artificial Generativa
+
+Rama de la IA enfocada en la generación de texto u otros contenidos. En Ferv se utiliza para interpretar solicitudes y construir respuestas contextualizadas.
+
+---
+
+## M
+
+### Mapa Urbano Personal
+
+Representación conceptual del conjunto de lugares significativos para un usuario. Se construye progresivamente a partir de experiencias, recomendaciones y elecciones conscientes.
+
+### Modelo Gemma (Google DeepSpace)
+
+Modelo de lenguaje desarrollado por Google, seleccionado en Ferv por su capacidad de razonamiento, generación de lenguaje natural y adaptación a contextos específicos.
+
+---
+
+## P
+
+### Perfil de Usuario
+
+Representación dinámica de gustos, preferencias, hábitos y experiencias del usuario. Este perfil no se basa en vigilancia pasiva, sino en interacción explícita.
+
+### Problema de los Terceros Espacios
+
+Dificultad contemporánea para encontrar lugares de encuentro auténticos debido a la saturación informativa, la comercialización de la atención y la viralización excesiva.
+
+---
+
+## R
+
+### RAG (Retrieval-Augmented Generation)
+
+Arquitectura que combina recuperación de información relevante con generación de lenguaje natural. Permite que el modelo de IA responda basándose en datos concretos y actualizables.
+
+### Recomendación Personalizada
+
+Sugerencia de lugares o actividades adaptada al contexto, intereses y mapa urbano del usuario, evitando resultados genéricos o patrocinados.
+
+---
+
+## T
+
+### Terceros Espacios
+
+Concepto sociológico que describe lugares distintos al hogar y al trabajo donde ocurre la vida social (cafés, bares, bibliotecas, parques, etc.). Son el eje central de Ferv.
+
+### Transparencia Algorítmica
+
+Principio de diseño que busca que el usuario comprenda, al menos conceptualmente, por qué una recomendación fue realizada.
+
+---
+
+## U
+
+### Usuario Explorador
+
+Rol del usuario dentro de Ferv, entendido no como consumidor pasivo, sino como agente activo que construye su experiencia urbana.
+
+---
+
+## V
+
+### Vectorización
+
+Proceso mediante el cual textos o descripciones se transforman en vectores numéricos para su análisis y comparación semántica.
+
+### Viralización Comercial
+
+Fenómeno en el cual lugares o experiencias se difunden masivamente con fines económicos, perdiendo autenticidad y diversidad.
+
+---
+
+## W
+
+### Wiki del Proyecto
+
+Espacio de documentación colaborativa donde se centralizan definiciones, decisiones de diseño, arquitectura y evolución conceptual de Ferv.
+
+---
+
+> **Nota:** Este glosario es un documento vivo y se actualizará conforme avance el desarrollo del proyecto y el Sprint 0.
+
 # **Determinación de las necesidades**
 ## **Requisitos funcionales**
 
