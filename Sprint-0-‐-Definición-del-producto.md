@@ -34,17 +34,12 @@ En este contexto no es difícil ver por qué a veces es tan retador encontrar lu
 Ferv te permite interactuar directamente con un modelo de recomendación de inteligencia artificial, construido para ser un "Amigo callejero" que conoce tus gustos, tu personalidad y se conoce la ciudad al derecho y al revés. Ferv te permite explorar intencionalmente la ciudad, creando un mapa en el que colecciones esos locales, restaurantes y espacios que disfrutas y permitiéndote solicitar recomendaciones directamente según actividades, presupuesto, ambientes, tipo de lugar, hora de la actividad, etc; Así como ampliar tu mapa a partir de tu colección existente así siempre sabrás a dónde ir y a quién llevar, y podrás encontrar espacios que tal vez tus algoritmos en redes sociales nunca te hubieran mostrado, de una forma intencional y única.
 ## **Personas y roles**
 ### Equipo de desarrollo:
-* Salome Serna Restrepo (
- Rol en Equipo: Desarrollador, CEO
-* Jacobo Giraldo Zuluaga (jgiraldoz@eafit.edu.co)
- Rol en equipo: Desarrollador, CEO
-* Juan José Baron Osorio (jjbarono@eafit.edu.co)
- Rol en Equipo: Desarrollador, CEO
+
 | Integrante (Nombres completos) | Correo institucional | Foto | Rol |
 |---|---|---|---|
-| Salomé Serna Restrepo | ssernar2@eafit.edu.co |  | Desarrollador, CEO |
-| Jacobo Giraldo Zuluaga | jgiraldoz@eafit.edu.co |  | Desarrollador, CEO |
-| Juan José Baron Osorio | jjbarono@eafit.edu.co |  | Desarrollador, CEO |
+| Salomé Serna Restrepo | ssernar2@eafit.edu.co | FALTA | Desarrollador, CEO |
+| Jacobo Giraldo Zuluaga | jgiraldoz@eafit.edu.co | FALTA | Desarrollador, CEO |
+| Juan José Baron Osorio | jjbarono@eafit.edu.co | FALTA | Desarrollador, CEO |
 
 
 ### Product Owner 
