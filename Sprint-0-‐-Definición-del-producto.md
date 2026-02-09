@@ -58,7 +58,10 @@ La aplicación se utiliza en contextos de planificación y ejecución de activid
 
 **Diagrama de contexto:**
 
-<img width="1600" height="981" alt="Context_Diagram" src="https://github.com/user-attachments/assets/2b162e5c-998b-41f1-af1c-6875313f190b" />
+
+<img width="1080" height="1080" alt="Context_Diagram" src="https://github.com/user-attachments/assets/aa37ff5f-6a47-4ae5-abdc-b77df89c14ee" />
+
+
 
 ## **Descripción del proceso de interacción**
 BARON
