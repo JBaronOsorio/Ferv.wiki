@@ -252,7 +252,7 @@ Videollamada virtual por teams
 
 **Evidencia:**
 
-<img width="1919" height="1073" alt="Screenshot 2026-02-07 170339" src="https://github.com/user-attachments/assets/aff9f2a2-6cef-43ef-a213-4694d9b6a1f3" />
+<img width="1000" height="558" alt="Screenshot 2026-02-07 170339" src="https://github.com/user-attachments/assets/aff9f2a2-6cef-43ef-a213-4694d9b6a1f3" />
 
 
 
