@@ -223,7 +223,41 @@ Espacio de documentación colaborativa donde se centralizan definiciones, decisi
 > **Nota:** Este glosario es un documento vivo y se actualizará conforme avance el desarrollo del proyecto y el Sprint 0.
 
 # **Determinación de las necesidades**
+
+Proceso de Elicitación de Requisitos Funcionales
+
+La elicitación de requisitos funcionales se realizó mediante el uso de técnicas ágiles de levantamiento de información, principalmente a través del análisis de historias de usuario y sesiones de trabajo colaborativas.
+
+**Técnicas utilizadas:**
+
+* Análisis de Historias de Usuari
+* Entrevista grupal mediante videollamada
+* Brainstorming colaborativo
+
+**Participantes:**
+
+* Equipo de desarrollo
+* Scrum Master / Líder del proyecto
+
+
+
+**Fecha de realización:**
+
+Sábado 7 de febrero de 2026
+
+**Medio utilizado:**
+
+Videollamada virtual por teams
+
+
+**Evidencia:**
+
+<img width="1919" height="1073" alt="Screenshot 2026-02-07 170339" src="https://github.com/user-attachments/assets/aff9f2a2-6cef-43ef-a213-4694d9b6a1f3" />
+
+
+
 ## **Requisitos funcionales**
+
 
 * **RF-01:** El sistema debe permitir realizar búsquedas por similitud semántica usando un modelo RAG.
 * **RF-02:** El sistema debe mostrar un mapa interactivo con navegación y zoom.
@@ -248,6 +282,10 @@ Espacio de documentación colaborativa donde se centralizan definiciones, decisi
 * **RF-21:** El sistema debe permitir al usuario filtrar búsquedas y recomendaciones.
 * **RF-22:** El sistema debe permitir al usuario eliminar amigos de su perfil.
 * **RF-23:** El sistema debe permitir al usuario agregar un lugar recomendado o buscado a su lista de descubrimiento.
+
+**Evidencia:**
+
+<img width="1919" height="1073" alt="Screenshot 2026-02-07 170339" src="https://github.com/user-attachments/assets/aff9f2a2-6cef-43ef-a213-4694d9b6a1f3" />
 
 
 
