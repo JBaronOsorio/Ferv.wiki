@@ -283,10 +283,6 @@ Videollamada virtual por teams
 * **RF-22:** El sistema debe permitir al usuario eliminar amigos de su perfil.
 * **RF-23:** El sistema debe permitir al usuario agregar un lugar recomendado o buscado a su lista de descubrimiento.
 
-**Evidencia:**
-
-<img width="1919" height="1073" alt="Screenshot 2026-02-07 170339" src="https://github.com/user-attachments/assets/aff9f2a2-6cef-43ef-a213-4694d9b6a1f3" />
-
 
 
 ## **Análisis de la competencia**
