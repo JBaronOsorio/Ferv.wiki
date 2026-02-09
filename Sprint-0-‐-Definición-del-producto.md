@@ -230,7 +230,7 @@ La elicitación de requisitos funcionales se realizó mediante el uso de técnic
 
 **Técnicas utilizadas:**
 
-* Análisis de Historias de Usuari
+* Análisis de Historias de Usuario
 * Entrevista grupal mediante videollamada
 * Brainstorming colaborativo
 
