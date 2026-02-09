@@ -301,7 +301,97 @@ JACO
 # **Diseño de la arquitectura**
 
 ## **Dimensiones del sistema y requisitos no funcionales**
-SALO
+
+**Dimensiones del Sistema**
+
+El sistema ha sido diseñado para soportar un entorno de uso concurrente moderado, considerando un crecimiento progresivo en la cantidad de usuarios y en la cantidad de información procesada. Estas dimensiones permiten estimar el tamaño del sistema, su capacidad operativa y los escenarios de uso esperados.
+
+**Cantidad de usuarios esperados:**
+
+* Usuarios registrados esperados durante el primer año: 1.000 – 5.000 usuarios
+* Usuarios concurrentes estimados: 50 – 200 usuarios simultáneos
+
+**Peticiones promedio al sistema:**
+
+* Peticiones promedio estimadas: 50 – 100 solicitudes por segundo
+* Picos máximos estimados: Hasta 200 solicitudes por segundo
+
+**Tiempos de respuesta esperados:**
+
+**Búsquedas semánticas mediante modelo RAG: ≤ 3 segundos**
+**Carga del mapa interactivo: ≤ 2 segundos**
+**Procesos de autenticación: ≤ 1 segundo**
+**Respuestas del chat basado en IA: 2 – 5 segundos**
+
+**Disponibilidad del Sistema**
+
+* Disponibilidad esperada: 90% de tiempo activo (uptime)
+* Tiempo máximo de indisponibilidad mensual permitido: ≤ 7 horas
+
+**Almacenamiento de Datos**
+
+* Crecimiento estimado de datos: 5 – 20 GB por año
+* Tipos de datos almacenados:
+* Perfiles de usuario
+* Historial de búsquedas
+* Datos del grafo de gustos
+* Interacciones sociales
+* Preferencias y recomendaciones
+
+
+**Requisitos No Funcionales**
+
+Los requisitos no funcionales definen los atributos de calidad del sistema, incluyendo aspectos de seguridad, rendimiento, accesibilidad, usabilidad y escalabilidad.
+
+**RNF-01 Seguridad**
+
+* El sistema debe cifrar las credenciales de los usuarios mediante algoritmos seguros.
+* El sistema debe proteger las sesiones activas mediante mecanismos seguros.
+* El sistema debe proteger la información de ubicación del usuario.
+* El sistema debe garantizar la confidencialidad de los datos personales.
+
+**RNF-02 Rendimiento**
+
+* El sistema debe soportar al menos 100 peticiones por segundo.
+* El sistema debe mantener tiempos de respuesta menores a 3 segundos en operaciones principales.
+* El sistema debe optimizar la carga del mapa y consultas semánticas.
+
+**RNF-03 Accesibilidad**
+
+* El sistema debe ser accesible desde dispositivos móviles y computadores.
+* El sistema debe mantener interfaces claras y legibles.
+* El sistema debe permitir navegación intuitiva.
+
+**RNF-04 Usabilidad**
+
+* La interfaz debe ser intuitiva para nuevos usuarios.
+* Un usuario nuevo debe poder aprender el uso básico del sistema en menos de 10 minutos.
+* El sistema debe minimizar pasos para acciones principales.
+
+**RNF-05 Escalabilidad**
+
+* El sistema debe permitir el incremento de usuarios sin afectar el rendimiento.
+* El sistema debe permitir la integración futura con nuevos servicios de inteligencia artificial.
+* El sistema debe soportar ampliaciones en la base de datos.
+
+**RNF-06 Mantenibilidad**
+
+* El sistema debe tener código documentado.
+* El sistema debe utilizar arquitectura modular.
+* El sistema debe permitir actualizaciones sin afectar la operación principal.
+
+**RNF-07 Compatibilidad**
+
+* El sistema debe ser compatible con navegadores web modernos.
+* El sistema debe adaptarse a diferentes tamaños de pantalla.
+
+**RNF-08 Monitoreo**
+
+* El sistema debe registrar logs de errores.
+* El sistema debe permitir monitoreo del rendimiento.
+* El sistema debe permitir análisis de uso del sistema.
+
+
 
 ## **Modelado del dominio**
 BARON
