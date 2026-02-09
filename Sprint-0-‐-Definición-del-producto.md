@@ -72,121 +72,121 @@ Este glosario define los conceptos clave utilizados en el proyecto **Ferv**, ali
 
 ---
 
-## A
+**A**
 
-### Agente de IA
+_Agente de IA_
 
 Entidad de software que interactúa de manera autónoma con el usuario, interpreta intenciones, consulta información relevante y genera respuestas contextualizadas. En Ferv, el agente actúa como un **"amigo callejero"**, guiando el descubrimiento urbano de forma conversacional.
 
-### Algoritmos de Viralidad
+_Algoritmos de Viralidad_
 
 Mecanismos utilizados por plataformas digitales para priorizar contenido con alto potencial de interacción masiva. En el contexto del problema, estos algoritmos contribuyen a la homogeneización y saturación de lugares de ocio.
 
 ---
 
-## B
+**B**
 
-### Base de Datos Vectorial
+_Base de Datos Vectorial_
 
 Sistema de almacenamiento que representa información como vectores numéricos, permitiendo búsquedas semánticas por similitud. En Ferv, se utiliza para almacenar descripciones de lugares, experiencias y preferencias del usuario.
 
-### Búsqueda Semántica
+_Búsqueda Semántica_
 
 Tipo de búsqueda que prioriza el significado y la intención del usuario por encima de coincidencias literales de texto. Es fundamental para generar recomendaciones relevantes y personalizadas.
 
 ---
 
-## C
+**C**
 
-### Colección de Lugares
+_Colección de Lugares_
 
 Conjunto personal de espacios (bares, cafés, bibliotecas, parques, etc.) que el usuario guarda como parte de su mapa urbano. Esta colección evoluciona con la interacción y define futuras recomendaciones.
 
-### Contexto Urbano
+_Contexto Urbano_
 
 Conjunto de variables relacionadas con la ciudad (ubicación, cultura, horarios, dinámicas sociales) que influyen en la experiencia de ocio y descubrimiento.
 
 ---
 
-## D
+**D**
 
-### Descubrimiento Intencional
+_Descubrimiento Intencional_
 
 Proceso consciente mediante el cual el usuario explora nuevos lugares según intereses reales, estados de ánimo y actividades específicas, en contraposición al consumo pasivo de recomendaciones virales.
 
-### Django
+_Django_
 
 Framework web de alto nivel basado en Python, utilizado en Ferv para estructurar el backend, la lógica del sistema y la integración con el agente de IA.
 
 ---
 
-## E
+**E**
 
-### Experiencia de Usuario (UX)
+_Experiencia de Usuario (UX)_
 
 Conjunto de percepciones, emociones y respuestas que una persona experimenta al interactuar con Ferv. El proyecto prioriza una UX exploratoria, cercana y no comercial.
 
-### Espacios de Ocio
+_Espacios de Ocio_
 
 Lugares destinados al entretenimiento, la cultura, el descanso o la socialización, considerados el núcleo del sistema de recomendaciones de Ferv.
 
 ---
 
-## I
+**I**
 
-### Interacción Conversacional
+_Interacción Conversacional_
 
 Forma de comunicación entre el usuario y el sistema basada en lenguaje natural. Permite que las recomendaciones surjan del diálogo y no de filtros rígidos.
 
-### Inteligencia Artificial Generativa
+_Inteligencia Artificial Generativa_
 
 Rama de la IA enfocada en la generación de texto u otros contenidos. En Ferv se utiliza para interpretar solicitudes y construir respuestas contextualizadas.
 
 ---
 
-## M
+**M**
 
-### Mapa Urbano Personal
+_Mapa Urbano Personal_
 
 Representación conceptual del conjunto de lugares significativos para un usuario. Se construye progresivamente a partir de experiencias, recomendaciones y elecciones conscientes.
 
-### Modelo Gemma (Google DeepSpace)
+_Modelo Gemma (Google DeepSpace)_
 
 Modelo de lenguaje desarrollado por Google, seleccionado en Ferv por su capacidad de razonamiento, generación de lenguaje natural y adaptación a contextos específicos.
 
 ---
 
-## P
+**P**
 
-### Perfil de Usuario
+_Perfil de Usuario_
 
 Representación dinámica de gustos, preferencias, hábitos y experiencias del usuario. Este perfil no se basa en vigilancia pasiva, sino en interacción explícita.
 
-### Problema de los Terceros Espacios
+_Problema de los Terceros Espacios_
 
 Dificultad contemporánea para encontrar lugares de encuentro auténticos debido a la saturación informativa, la comercialización de la atención y la viralización excesiva.
 
 ---
 
-## R
+**R**
 
-### RAG (Retrieval-Augmented Generation)
+_RAG (Retrieval-Augmented Generation)_
 
 Arquitectura que combina recuperación de información relevante con generación de lenguaje natural. Permite que el modelo de IA responda basándose en datos concretos y actualizables.
 
-### Recomendación Personalizada
+_Recomendación Personalizada_
 
 Sugerencia de lugares o actividades adaptada al contexto, intereses y mapa urbano del usuario, evitando resultados genéricos o patrocinados.
 
 ---
 
-## T
+**T**
 
-### Terceros Espacios
+_Terceros Espacios_
 
 Concepto sociológico que describe lugares distintos al hogar y al trabajo donde ocurre la vida social (cafés, bares, bibliotecas, parques, etc.). Son el eje central de Ferv.
 
-### Transparencia Algorítmica
+_Transparencia Algorítmica_
 
 Principio de diseño que busca que el usuario comprenda, al menos conceptualmente, por qué una recomendación fue realizada.
 
@@ -200,21 +200,21 @@ Rol del usuario dentro de Ferv, entendido no como consumidor pasivo, sino como a
 
 ---
 
-## V
+**V**
 
-### Vectorización
+_Vectorización_
 
 Proceso mediante el cual textos o descripciones se transforman en vectores numéricos para su análisis y comparación semántica.
 
-### Viralización Comercial
+_Viralización Comercial_
 
 Fenómeno en el cual lugares o experiencias se difunden masivamente con fines económicos, perdiendo autenticidad y diversidad.
 
 ---
 
-## W
+**W**
 
-### Wiki del Proyecto
+_Wiki del Proyecto_
 
 Espacio de documentación colaborativa donde se centralizan definiciones, decisiones de diseño, arquitectura y evolución conceptual de Ferv.
 
@@ -224,7 +224,31 @@ Espacio de documentación colaborativa donde se centralizan definiciones, decisi
 
 # **Determinación de las necesidades**
 ## **Requisitos funcionales**
-SALO
+
+* **RF-01:** El sistema debe permitir realizar búsquedas por similitud semántica usando un modelo RAG.
+* **RF-02:** El sistema debe mostrar un mapa interactivo con navegación y zoom.
+* **RF-03:** El sistema debe construir y actualizar un perfil de usuario basado en su actividad.
+* **RF-04:** El sistema debe ofrecer recomendaciones mediante un chat basado en IA.
+* **RF-05:** El sistema debe permitir el registro de nuevos usuarios.
+* **RF-06:** El sistema debe autenticar usuarios mediante credenciales seguras
+* **RF-07:** El sistema debe mantener sesiones activas persistentes.
+* **RF-08:** El sistema debe permitir exportar el mapa en formato descargable.
+* **RF-09:** El sistema debe permitir eliminar nodos del grafo.
+* **RF-10:** El sistema debe permitir aplicar filtros en la visualización del mapa.
+* **RF-11:** El sistema debe generar recomendaciones alternativas al usuario.
+* **RF-12:** El sistema debe mostrar estadísticas básicas del comportamiento del usuario.
+* **RF-13:** El sistema debe permitir al usuario marcar un lugar como favorito
+* **RF-14:** El sistema debe permitir al usuario enviar solicitudes de amistad a otros usuarios
+* **RF-15:** El sistema debe permitir buscar usuarios por nombres o alias.
+* **RF-16:** El sistema debe permitir al usuario aceptar o rechazar solicitudes de amistad
+* **RF-17:** El sistema debe permitir al usuario ver el mapa de gustos de sus amigos
+* **RF-18:** El sistema debe permitir al usuario enviar invitaciones personalizadas a lugares a amigos
+* **RF-19:** El sistema debe enviar notificaciones al usuario
+* **RF-20:** El sistema debe obtener y usar la ubicación del usuario para recomendaciones.
+* **RF-21:** El sistema debe permitir al usuario filtrar búsquedas y recomendaciones.
+* **RF-22:** El sistema debe permitir al usuario eliminar amigos de su perfil.
+* **RF-23:** El sistema debe permitir al usuario agregar un lugar recomendado o buscado a su lista de descubrimiento.
+
 
 
 ## **Análisis de la competencia**
