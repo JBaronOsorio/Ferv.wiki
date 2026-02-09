@@ -46,11 +46,17 @@ Ferv te permite interactuar directamente con un modelo de recomendación de inte
 Juan David Martinez Vargas - jdmartinev@eafit.edu.co
 
 ## **Público objetivo y contexto**
-Nuestro público objetvo ... SALOME
+
+**Público objetivo:**
+
+La aplicación está dirigida principalmente a jóvenes y adultos jóvenes entre 18 y 35 años, con alta actividad social, familiarizados con el uso de aplicaciones móviles y abiertos al uso de inteligencia artificial para la toma de decisiones en actividades de ocio.
+
+**Contexto de uso:**
+
+La aplicación se utiliza en contextos de planificación y ejecución de actividades sociales, permitiendo al usuario descubrir lugares, recibir recomendaciones personalizadas mediante IA, interactuar socialmente con amigos y explorar opciones mediante mapas interactivos y búsquedas semánticas basadas en modelos RAG.
 
 
-
-**Contexto:**
+**Diagrama de contexto:**
 
 <img width="1600" height="981" alt="Context_Diagram" src="https://github.com/user-attachments/assets/2b162e5c-998b-41f1-af1c-6875313f190b" />
 
