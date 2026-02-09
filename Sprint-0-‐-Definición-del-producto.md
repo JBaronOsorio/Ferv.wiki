@@ -224,7 +224,7 @@ Espacio de documentación colaborativa donde se centralizan definiciones, decisi
 
 # **Determinación de las necesidades**
 
-Proceso de Elicitación de Requisitos Funcionales
+**Proceso de Elicitación de Requisitos Funcionales**
 
 La elicitación de requisitos funcionales se realizó mediante el uso de técnicas ágiles de levantamiento de información, principalmente a través del análisis de historias de usuario y sesiones de trabajo colaborativas.
 
