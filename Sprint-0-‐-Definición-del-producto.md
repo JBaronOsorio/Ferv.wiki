@@ -639,15 +639,29 @@ https://www.figma.com/make/uR9yajd40A13v70ev5yjiG/Ferv?fullscreen=1&t=LAAAlMhisw
 
 ## **Prueba de prototipo**
 
+Con el fin de validar el diseño inicial del sistema, se realizó una sesión de pruebas utilizando el mockup interactivo desarrollado en Figma. Esta prueba permitió evaluar la navegación, comprensión de la interfaz y aceptación general del diseño por parte de usuarios potenciales.
 
-Se realizó la validación del prototipo básico desarrollado en Figma al cierre del sprint.
-El prototipo permite simular la navegación principal de la aplicación.
-Durante la sesión se revisaron los siguientes flujos:
-* Pantalla de inicio
-* Pantalla de inicio de sesión
-* Navegación principal de la aplicación
-* Flujo general del usuario dentro del sistema
+**Participantes**
 
-**Resultado:**
+* Usuario 1 – Adolescente (18 años)
+* Usuario 2 – Estudiante universitario (20 años)
 
-Acá va si el cliente (usuario) aprueba o no
+**Herramienta Utilizada**
+
+Figma – Prototipo interactivo
+
+**Casos de Prueba Realizados**
+
+* Navegación inicial de la aplicación
+* Acceso a la pantalla principal desde inicio de sesión
+* Exploración del mapa interactivo
+* Visualización del chat de recomendaciones
+* Uso de la función de favoritos
+
+**Resultados**
+
+La interfaz les pareció clara e intuitiva a los usuarios y pudieron navegar el prototipo sin problemas. Entendieron bien las funciones principales del sistema y, además, consideraron que tenía un aspecto bastante agradable.
+
+**Aceptación del Usuario**
+
+Los usuarios indicaron que el diseño es adecuado y cumple con las expectativas iniciales del sistema, por lo que se considera aceptado para continuar con el desarrollo.
