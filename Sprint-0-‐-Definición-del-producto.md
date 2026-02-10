@@ -622,7 +622,7 @@ BARON
 
 ## **Diagrama de componentes**
 
-<img width="4500" height="1800" alt="Ferv Componentes" src="https://github.com/user-attachments/assets/bb612ac8-6b80-4a74-b77a-a62133a8e17f" />
+<img width="2025" height="810" alt="Ferv Componentes" src="https://github.com/user-attachments/assets/bb612ac8-6b80-4a74-b77a-a62133a8e17f" />
 
 # **Diseño de interfaces**
 ## **Prototipo**
