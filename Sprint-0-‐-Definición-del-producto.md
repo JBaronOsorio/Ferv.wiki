@@ -70,8 +70,6 @@ BARON
 
 Este glosario define los conceptos clave utilizados en el proyecto **Ferv**, alineados con su problemática, propuesta de valor y decisiones tecnológicas. Su objetivo es establecer un lenguaje común para el equipo de desarrollo, diseño y evaluación académica.
 
----
-
 **A**
 
 _Agente de IA_
@@ -81,8 +79,6 @@ Entidad de software que interactúa de manera autónoma con el usuario, interpre
 _Algoritmos de Viralidad_
 
 Mecanismos utilizados por plataformas digitales para priorizar contenido con alto potencial de interacción masiva. En el contexto del problema, estos algoritmos contribuyen a la homogeneización y saturación de lugares de ocio.
-
----
 
 **B**
 
@@ -94,8 +90,6 @@ _Búsqueda Semántica_
 
 Tipo de búsqueda que prioriza el significado y la intención del usuario por encima de coincidencias literales de texto. Es fundamental para generar recomendaciones relevantes y personalizadas.
 
----
-
 **C**
 
 _Colección de Lugares_
@@ -106,7 +100,6 @@ _Contexto Urbano_
 
 Conjunto de variables relacionadas con la ciudad (ubicación, cultura, horarios, dinámicas sociales) que influyen en la experiencia de ocio y descubrimiento.
 
----
 
 **D**
 
@@ -118,7 +111,6 @@ _Django_
 
 Framework web de alto nivel basado en Python, utilizado en Ferv para estructurar el backend, la lógica del sistema y la integración con el agente de IA.
 
----
 
 **E**
 
@@ -130,7 +122,6 @@ _Espacios de Ocio_
 
 Lugares destinados al entretenimiento, la cultura, el descanso o la socialización, considerados el núcleo del sistema de recomendaciones de Ferv.
 
----
 
 **I**
 
@@ -142,7 +133,6 @@ _Inteligencia Artificial Generativa_
 
 Rama de la IA enfocada en la generación de texto u otros contenidos. En Ferv se utiliza para interpretar solicitudes y construir respuestas contextualizadas.
 
----
 
 **M**
 
@@ -154,7 +144,6 @@ _Modelo Gemma (Google DeepSpace)_
 
 Modelo de lenguaje desarrollado por Google, seleccionado en Ferv por su capacidad de razonamiento, generación de lenguaje natural y adaptación a contextos específicos.
 
----
 
 **P**
 
@@ -166,7 +155,6 @@ _Problema de los Terceros Espacios_
 
 Dificultad contemporánea para encontrar lugares de encuentro auténticos debido a la saturación informativa, la comercialización de la atención y la viralización excesiva.
 
----
 
 **R**
 
@@ -178,7 +166,6 @@ _Recomendación Personalizada_
 
 Sugerencia de lugares o actividades adaptada al contexto, intereses y mapa urbano del usuario, evitando resultados genéricos o patrocinados.
 
----
 
 **T**
 
@@ -190,15 +177,11 @@ _Transparencia Algorítmica_
 
 Principio de diseño que busca que el usuario comprenda, al menos conceptualmente, por qué una recomendación fue realizada.
 
----
+**U**
 
-## U
-
-### Usuario Explorador
+_Usuario Explorador_
 
 Rol del usuario dentro de Ferv, entendido no como consumidor pasivo, sino como agente activo que construye su experiencia urbana.
-
----
 
 **V**
 
@@ -210,15 +193,12 @@ _Viralización Comercial_
 
 Fenómeno en el cual lugares o experiencias se difunden masivamente con fines económicos, perdiendo autenticidad y diversidad.
 
----
-
 **W**
 
 _Wiki del Proyecto_
 
 Espacio de documentación colaborativa donde se centralizan definiciones, decisiones de diseño, arquitectura y evolución conceptual de Ferv.
 
----
 
 > **Nota:** Este glosario es un documento vivo y se actualizará conforme avance el desarrollo del proyecto y el Sprint 0.
 
