@@ -258,30 +258,266 @@ Videollamada virtual por teams
 
 ## **Requisitos funcionales**
 
+**RF-01 Búsqueda por Similitud Semántica**
 
-* **RF-01:** El sistema debe permitir realizar búsquedas por similitud semántica usando un modelo RAG.
-* **RF-02:** El sistema debe mostrar un mapa interactivo con navegación y zoom.
-* **RF-03:** El sistema debe construir y actualizar un perfil de usuario basado en su actividad.
-* **RF-04:** El sistema debe ofrecer recomendaciones mediante un chat basado en IA.
-* **RF-05:** El sistema debe permitir el registro de nuevos usuarios.
-* **RF-06:** El sistema debe autenticar usuarios mediante credenciales seguras
-* **RF-07:** El sistema debe mantener sesiones activas persistentes.
-* **RF-08:** El sistema debe permitir exportar el mapa en formato descargable.
-* **RF-09:** El sistema debe permitir eliminar nodos del grafo.
-* **RF-10:** El sistema debe permitir aplicar filtros en la visualización del mapa.
-* **RF-11:** El sistema debe generar recomendaciones alternativas al usuario.
-* **RF-12:** El sistema debe mostrar estadísticas básicas del comportamiento del usuario.
-* **RF-13:** El sistema debe permitir al usuario marcar un lugar como favorito
-* **RF-14:** El sistema debe permitir al usuario enviar solicitudes de amistad a otros usuarios
-* **RF-15:** El sistema debe permitir buscar usuarios por nombres o alias.
-* **RF-16:** El sistema debe permitir al usuario aceptar o rechazar solicitudes de amistad
-* **RF-17:** El sistema debe permitir al usuario ver el mapa de gustos de sus amigos
-* **RF-18:** El sistema debe permitir al usuario enviar invitaciones personalizadas a lugares a amigos
-* **RF-19:** El sistema debe enviar notificaciones al usuario
-* **RF-20:** El sistema debe obtener y usar la ubicación del usuario para recomendaciones.
-* **RF-21:** El sistema debe permitir al usuario filtrar búsquedas y recomendaciones.
-* **RF-22:** El sistema debe permitir al usuario eliminar amigos de su perfil.
-* **RF-23:** El sistema debe permitir al usuario agregar un lugar recomendado o buscado a su lista de descubrimiento.
+El sistema debe permitir realizar búsquedas mediante similitud semántica utilizando un modelo RAG.
+
+**Entradas:**
+
+- Texto de búsqueda del usuario
+
+**Resultado esperado:**
+
+- Lista de resultados relevantes según similitud semántica
+
+**RF-02 Visualización de Mapa Interactivo**
+
+El sistema debe mostrar un mapa interactivo que permita navegación, desplazamiento y zoom.
+
+**Entradas:**
+
+- Interacciones del usuario sobre el mapa
+
+**Resultado esperado:**
+
+- Visualización dinámica del mapa
+
+**RF-03 Construcción de Perfil de Usuario**
+
+El sistema debe construir y actualizar el perfil del usuario basado en su actividad dentro del sistema.
+
+**Entradas:**
+
+- Historial de búsquedas
+- Interacciones del usuario
+
+**Resultado esperado:**
+
+- Perfil actualizado automáticamente
+
+**RF-04 Recomendaciones Mediante Chat IA**
+
+El sistema debe ofrecer recomendaciones mediante un chat basado en inteligencia artificial.
+
+**Entradas:**
+
+- Consultas del usuario en el chat
+
+**Resultado esperado:**
+
+- Respuestas y recomendaciones personalizadas
+
+**RF-05 Registro de Usuarios**
+
+El sistema debe permitir el registro de nuevos usuarios mediante un formulario.
+
+**Entradas:**
+
+- Nombre
+- Correo electrónico
+- Contraseña
+
+**Resultado esperado:**
+
+- Creación exitosa de la cuenta
+
+**RF-06 Autenticación de Usuarios**
+
+El sistema debe autenticar usuarios mediante credenciales seguras.
+
+**Entradas:**
+
+- Correo electrónico
+- Contraseña
+
+**Resultado esperado:**
+
+- Acceso autorizado al sistema
+
+**RF-07 Gestión de Sesiones**
+
+El sistema debe mantener sesiones activas persistentes para usuarios autenticados.
+
+**Resultado esperado:**
+
+- Usuario mantiene sesión activa sin reiniciar sesión constantemente
+
+**RF-08 Exportación del Mapa**
+
+El sistema debe permitir exportar el mapa en formato descargable.
+
+**Entradas:**
+
+- Solicitud de exportación
+
+**Resultado esperado:**
+
+- Archivo descargable generado
+
+**RF-09 Eliminación de Nodos del Grafo**
+
+El sistema debe permitir eliminar nodos del grafo de datos.
+
+**Entradas:**
+
+- Selección del nodo
+
+**Resultado esperado:**
+
+- Nodo eliminado del sistema
+
+**RF-10 Filtros en Visualización del Mapa**
+
+El sistema debe permitir aplicar filtros en la visualización del mapa.
+
+**Entradas:**
+
+- Parámetros de filtrado
+
+**Resultado esperado:**
+
+- Mapa filtrado según selección
+
+**RF-11 Recomendaciones Alternativas**
+
+El sistema debe generar recomendaciones alternativas al usuario.
+
+**Resultado esperado:**
+
+- Lista de opciones adicionales recomendadas
+
+**RF-12 Estadísticas del Usuario**
+
+El sistema debe mostrar estadísticas básicas del comportamiento del usuario.
+
+**Resultado esperado:**
+
+- Visualización de métricas básicas
+
+**RF-13 Favoritos**
+
+El sistema debe permitir marcar lugares como favoritos.
+
+**Entradas:**
+
+- Selección de lugar
+
+**Resultado esperado:**
+
+- Lugar guardado en favoritos
+
+**RF-14 Solicitudes de Amistad**
+
+El sistema debe permitir enviar solicitudes de amistad.
+
+**Entradas:**
+
+- Usuario destino
+
+**Resultado esperado:**
+
+- Solicitud enviada correctamente
+
+**RF-15 Búsqueda de Usuarios**
+
+El sistema debe permitir buscar usuarios por nombre o alias.
+
+**Entradas:**
+
+- Texto de búsqueda
+
+**Resultado esperado:**
+
+- Lista de usuarios coincidentes
+
+**RF-16 Gestión de Solicitudes de Amistad**
+
+El sistema debe permitir aceptar o rechazar solicitudes de amistad.
+
+**Entradas:**
+
+- Acción del usuario
+
+**Resultado esperado:**
+
+- Estado de solicitud actualizado
+
+**RF-17 Visualización de Gustos de Amigos**
+
+El sistema debe permitir ver el mapa de gustos de amigos.
+
+**Resultado esperado:**
+
+- Visualización de información social
+
+**RF-18 Invitaciones Personalizadas**
+
+El sistema debe permitir enviar invitaciones personalizadas a lugares.
+
+**Entradas:**
+
+- Lugar
+- Usuario destino
+
+**Resultado esperado:**
+
+- Invitación enviada
+
+**RF-19 Notificaciones**
+
+El sistema debe enviar notificaciones al usuario.
+
+**Resultado esperado:**
+
+- Notificación visible en el sistema
+
+**RF-20 Uso de Ubicación**
+
+El sistema debe obtener y usar la ubicación del usuario para generar recomendaciones.
+
+**Entradas:**
+
+- Ubicación del dispositivo
+
+**Resultado esperado:**
+
+- Recomendaciones basadas en ubicación
+
+**RF-21 Filtros de Búsqueda y Recomendación**
+
+El sistema debe permitir filtrar búsquedas y recomendaciones.
+
+**Entradas:**
+
+- Parámetros de filtro
+
+**Resultado esperado:**
+
+- Resultados filtrados
+
+**RF-22 Eliminación de Amigos**
+
+El sistema debe permitir eliminar amigos del perfil.
+
+**Entradas:**
+
+- Selección del amigo
+
+**Resultado esperado:**
+
+- Amigo eliminado de la lista
+
+**RF-23 Lista de Descubrimiento**
+
+El sistema debe permitir agregar lugares a la lista de descubrimiento del usuario.
+
+**Entradas:**
+
+- Selección de lugar
+
+**Resultado esperado:**
+
+- Lugar agregado a la lista
 
 
 
@@ -404,6 +640,8 @@ JACP
 
 # **Diseño de interfaces**
 ## **Prototipo**
-SALO
+Para el desarrollo del prototipo usamos figma
+https://www.figma.com/make/uR9yajd40A13v70ev5yjiG/Ferv?fullscreen=1&t=LAAAlMhiswnAxiEw-1 
 
 ## **Prueba de prototipo**
+
