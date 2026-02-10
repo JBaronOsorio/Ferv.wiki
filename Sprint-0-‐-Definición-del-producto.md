@@ -262,262 +262,220 @@ Videollamada virtual por teams
 
 El sistema debe permitir realizar búsquedas mediante similitud semántica utilizando un modelo RAG.
 
-**Entradas:**
+Entrada:
+* Texto de búsqueda del usuario
 
-- Texto de búsqueda del usuario
-
-**Resultado esperado:**
-
-- Lista de resultados relevantes según similitud semántica
+Resultado esperado:
+Lista de resultados relevantes según similitud semántica
 
 **RF-02 Visualización de Mapa Interactivo**
 
 El sistema debe mostrar un mapa interactivo que permita navegación, desplazamiento y zoom.
 
-**Entradas:**
+Entrada:
+* Interacciones del usuario sobre el mapa
 
-- Interacciones del usuario sobre el mapa
-
-**Resultado esperado:**
-
-- Visualización dinámica del mapa
+Resultado esperado:
+Visualización dinámica del mapa
 
 **RF-03 Construcción de Perfil de Usuario**
 
 El sistema debe construir y actualizar el perfil del usuario basado en su actividad dentro del sistema.
 
-**Entradas:**
+Entradas:
+* Historial de búsquedas
+* Interacciones del usuario
 
-- Historial de búsquedas
-- Interacciones del usuario
-
-**Resultado esperado:**
-
+Resultado esperado:
 - Perfil actualizado automáticamente
 
 **RF-04 Recomendaciones Mediante Chat IA**
 
 El sistema debe ofrecer recomendaciones mediante un chat basado en inteligencia artificial.
 
-**Entradas:**
+Entrada:
+* Consultas del usuario en el chat
 
-- Consultas del usuario en el chat
-
-**Resultado esperado:**
-
-- Respuestas y recomendaciones personalizadas
+Resultado esperado:
+Respuestas y recomendaciones personalizadas
 
 **RF-05 Registro de Usuarios**
 
 El sistema debe permitir el registro de nuevos usuarios mediante un formulario.
 
-**Entradas:**
+Entradas:
+* Nombre
+* Correo electrónico
+* Contraseña
 
-- Nombre
-- Correo electrónico
-- Contraseña
-
-**Resultado esperado:**
-
-- Creación exitosa de la cuenta
+Resultado esperado:
+Creación exitosa de la cuenta
 
 **RF-06 Autenticación de Usuarios**
 
 El sistema debe autenticar usuarios mediante credenciales seguras.
 
-**Entradas:**
+Entradas:
+* Correo electrónico
+* Contraseña
 
-- Correo electrónico
-- Contraseña
-
-**Resultado esperado:**
-
-- Acceso autorizado al sistema
+Resultado esperado:
+Acceso autorizado al sistema
 
 **RF-07 Gestión de Sesiones**
 
 El sistema debe mantener sesiones activas persistentes para usuarios autenticados.
 
-**Resultado esperado:**
-
-- Usuario mantiene sesión activa sin reiniciar sesión constantemente
+Resultado esperado:
+Usuario mantiene sesión activa sin reiniciar sesión constantemente
 
 **RF-08 Exportación del Mapa**
 
 El sistema debe permitir exportar el mapa en formato descargable.
 
-**Entradas:**
+Entrada:
+* Solicitud de exportación
 
-- Solicitud de exportación
-
-**Resultado esperado:**
-
-- Archivo descargable generado
+Resultado esperado:
+Archivo descargable generado
 
 **RF-09 Eliminación de Nodos del Grafo**
 
 El sistema debe permitir eliminar nodos del grafo de datos.
 
-**Entradas:**
+Entrada:
+* Selección del nodo
 
-- Selección del nodo
-
-**Resultado esperado:**
-
-- Nodo eliminado del sistema
+Resultado esperado:
+Nodo eliminado del sistema
 
 **RF-10 Filtros en Visualización del Mapa**
 
 El sistema debe permitir aplicar filtros en la visualización del mapa.
 
-**Entradas:**
+Entrada:
+* Parámetros de filtrado
 
-- Parámetros de filtrado
-
-**Resultado esperado:**
-
-- Mapa filtrado según selección
+Resultado esperado:
+Mapa filtrado según selección
 
 **RF-11 Recomendaciones Alternativas**
 
 El sistema debe generar recomendaciones alternativas al usuario.
 
-**Resultado esperado:**
-
-- Lista de opciones adicionales recomendadas
+Resultado esperado:
+Lista de opciones adicionales recomendadas
 
 **RF-12 Estadísticas del Usuario**
 
 El sistema debe mostrar estadísticas básicas del comportamiento del usuario.
 
-**Resultado esperado:**
+Resultado esperado:
+Visualización de métricas básicas
 
-- Visualización de métricas básicas
-
-**RF-13 Favoritos**
-
+RF-13 Favoritos
 El sistema debe permitir marcar lugares como favoritos.
 
-**Entradas:**
+Entrada:
+* Selección de lugar
 
-- Selección de lugar
-
-**Resultado esperado:**
-
-- Lugar guardado en favoritos
+Resultado esperado:
+Lugar guardado en favoritos
 
 **RF-14 Solicitudes de Amistad**
 
 El sistema debe permitir enviar solicitudes de amistad.
 
-**Entradas:**
+Entrada:
+* Usuario destino
 
-- Usuario destino
-
-**Resultado esperado:**
-
-- Solicitud enviada correctamente
+Resultado esperado:
+Solicitud enviada correctamente
 
 **RF-15 Búsqueda de Usuarios**
 
 El sistema debe permitir buscar usuarios por nombre o alias.
 
-**Entradas:**
+Entrada:
+* Texto de búsqueda
 
-- Texto de búsqueda
-
-**Resultado esperado:**
-
-- Lista de usuarios coincidentes
+Resultado esperado:
+Lista de usuarios coincidentes
 
 **RF-16 Gestión de Solicitudes de Amistad**
 
 El sistema debe permitir aceptar o rechazar solicitudes de amistad.
 
-**Entradas:**
+Entrada:
+* Acción del usuario
 
-- Acción del usuario
-
-**Resultado esperado:**
-
-- Estado de solicitud actualizado
+Resultado esperado:
+Estado de solicitud actualizado
 
 **RF-17 Visualización de Gustos de Amigos**
 
 El sistema debe permitir ver el mapa de gustos de amigos.
 
-**Resultado esperado:**
-
-- Visualización de información social
+Resultado esperado:
+Visualización de información social
 
 **RF-18 Invitaciones Personalizadas**
 
 El sistema debe permitir enviar invitaciones personalizadas a lugares.
 
-**Entradas:**
+Entradas:
+* Lugar
+* Usuario destino
 
-- Lugar
-- Usuario destino
-
-**Resultado esperado:**
-
-- Invitación enviada
+Resultado esperado:
+Invitación enviada
 
 **RF-19 Notificaciones**
 
 El sistema debe enviar notificaciones al usuario.
 
-**Resultado esperado:**
-
-- Notificación visible en el sistema
+Resultado esperado:
+Notificación visible en el sistema
 
 **RF-20 Uso de Ubicación**
 
 El sistema debe obtener y usar la ubicación del usuario para generar recomendaciones.
 
-**Entradas:**
+Entrada:
+* Ubicación del dispositivo
 
-- Ubicación del dispositivo
-
-**Resultado esperado:**
-
-- Recomendaciones basadas en ubicación
+Resultado esperado:
+Recomendaciones basadas en ubicación
 
 **RF-21 Filtros de Búsqueda y Recomendación**
 
 El sistema debe permitir filtrar búsquedas y recomendaciones.
 
-**Entradas:**
+Entrada:
+* Parámetros de filtro
 
-- Parámetros de filtro
-
-**Resultado esperado:**
-
-- Resultados filtrados
+Resultado esperado:
+Resultados filtrados
 
 **RF-22 Eliminación de Amigos**
 
 El sistema debe permitir eliminar amigos del perfil.
 
-**Entradas:**
+Entrada:
+* Selección del amigo
 
-- Selección del amigo
-
-**Resultado esperado:**
-
-- Amigo eliminado de la lista
+Resultado esperado:
+Amigo eliminado de la lista
 
 **RF-23 Lista de Descubrimiento**
 
 El sistema debe permitir agregar lugares a la lista de descubrimiento del usuario.
 
-**Entradas:**
+Entrada:
+* Selección de lugar
 
-- Selección de lugar
-
-**Resultado esperado:**
-
-- Lugar agregado a la lista
+Resultado esperado:
+Lugar agregado a la lista
 
 
 
