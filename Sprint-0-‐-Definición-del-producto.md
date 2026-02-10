@@ -263,9 +263,11 @@ Videollamada virtual por teams
 El sistema debe permitir realizar búsquedas mediante similitud semántica utilizando un modelo RAG.
 
 Entrada:
-* Texto de búsqueda del usuario
+
+Texto de búsqueda del usuario
 
 Resultado esperado:
+
 Lista de resultados relevantes según similitud semántica
 
 **RF-02 Visualización de Mapa Interactivo**
@@ -273,9 +275,11 @@ Lista de resultados relevantes según similitud semántica
 El sistema debe mostrar un mapa interactivo que permita navegación, desplazamiento y zoom.
 
 Entrada:
-* Interacciones del usuario sobre el mapa
+
+Interacciones del usuario sobre el mapa
 
 Resultado esperado:
+
 Visualización dinámica del mapa
 
 **RF-03 Construcción de Perfil de Usuario**
@@ -283,10 +287,13 @@ Visualización dinámica del mapa
 El sistema debe construir y actualizar el perfil del usuario basado en su actividad dentro del sistema.
 
 Entradas:
-* Historial de búsquedas
-* Interacciones del usuario
+
+Historial de búsquedas
+
+Interacciones del usuario
 
 Resultado esperado:
+
 Perfil actualizado automáticamente
 
 **RF-04 Recomendaciones Mediante Chat IA**
@@ -294,9 +301,11 @@ Perfil actualizado automáticamente
 El sistema debe ofrecer recomendaciones mediante un chat basado en inteligencia artificial.
 
 Entrada:
-* Consultas del usuario en el chat
+
+Consultas del usuario en el chat
 
 Resultado esperado:
+
 Respuestas y recomendaciones personalizadas
 
 **RF-05 Registro de Usuarios**
@@ -304,11 +313,13 @@ Respuestas y recomendaciones personalizadas
 El sistema debe permitir el registro de nuevos usuarios mediante un formulario.
 
 Entradas:
-* Nombre
-* Correo electrónico
-* Contraseña
+
+Nombre
+Correo electrónico
+Contraseña
 
 Resultado esperado:
+
 Creación exitosa de la cuenta
 
 **RF-06 Autenticación de Usuarios**
@@ -316,10 +327,12 @@ Creación exitosa de la cuenta
 El sistema debe autenticar usuarios mediante credenciales seguras.
 
 Entradas:
-* Correo electrónico
-* Contraseña
+
+Correo electrónico
+Contraseña
 
 Resultado esperado:
+
 Acceso autorizado al sistema
 
 **RF-07 Gestión de Sesiones**
@@ -327,6 +340,7 @@ Acceso autorizado al sistema
 El sistema debe mantener sesiones activas persistentes para usuarios autenticados.
 
 Resultado esperado:
+
 Usuario mantiene sesión activa sin reiniciar sesión constantemente
 
 **RF-08 Exportación del Mapa**
@@ -334,9 +348,11 @@ Usuario mantiene sesión activa sin reiniciar sesión constantemente
 El sistema debe permitir exportar el mapa en formato descargable.
 
 Entrada:
-* Solicitud de exportación
+
+Solicitud de exportación
 
 Resultado esperado:
+
 Archivo descargable generado
 
 **RF-09 Eliminación de Nodos del Grafo**
@@ -344,9 +360,11 @@ Archivo descargable generado
 El sistema debe permitir eliminar nodos del grafo de datos.
 
 Entrada:
-* Selección del nodo
+
+Selección del nodo
 
 Resultado esperado:
+
 Nodo eliminado del sistema
 
 **RF-10 Filtros en Visualización del Mapa**
@@ -354,9 +372,11 @@ Nodo eliminado del sistema
 El sistema debe permitir aplicar filtros en la visualización del mapa.
 
 Entrada:
-* Parámetros de filtrado
+
+Parámetros de filtrado
 
 Resultado esperado:
+
 Mapa filtrado según selección
 
 **RF-11 Recomendaciones Alternativas**
@@ -364,6 +384,7 @@ Mapa filtrado según selección
 El sistema debe generar recomendaciones alternativas al usuario.
 
 Resultado esperado:
+
 Lista de opciones adicionales recomendadas
 
 **RF-12 Estadísticas del Usuario**
@@ -371,15 +392,18 @@ Lista de opciones adicionales recomendadas
 El sistema debe mostrar estadísticas básicas del comportamiento del usuario.
 
 Resultado esperado:
+
 Visualización de métricas básicas
 
 RF-13 Favoritos
 El sistema debe permitir marcar lugares como favoritos.
 
 Entrada:
-* Selección de lugar
+
+Selección de lugar
 
 Resultado esperado:
+
 Lugar guardado en favoritos
 
 **RF-14 Solicitudes de Amistad**
@@ -387,9 +411,11 @@ Lugar guardado en favoritos
 El sistema debe permitir enviar solicitudes de amistad.
 
 Entrada:
-* Usuario destino
+
+Usuario destino
 
 Resultado esperado:
+
 Solicitud enviada correctamente
 
 **RF-15 Búsqueda de Usuarios**
@@ -397,9 +423,11 @@ Solicitud enviada correctamente
 El sistema debe permitir buscar usuarios por nombre o alias.
 
 Entrada:
-* Texto de búsqueda
+
+Texto de búsqueda
 
 Resultado esperado:
+
 Lista de usuarios coincidentes
 
 **RF-16 Gestión de Solicitudes de Amistad**
@@ -407,9 +435,11 @@ Lista de usuarios coincidentes
 El sistema debe permitir aceptar o rechazar solicitudes de amistad.
 
 Entrada:
-* Acción del usuario
+
+Acción del usuario
 
 Resultado esperado:
+
 Estado de solicitud actualizado
 
 **RF-17 Visualización de Gustos de Amigos**
@@ -417,6 +447,7 @@ Estado de solicitud actualizado
 El sistema debe permitir ver el mapa de gustos de amigos.
 
 Resultado esperado:
+
 Visualización de información social
 
 **RF-18 Invitaciones Personalizadas**
@@ -424,10 +455,12 @@ Visualización de información social
 El sistema debe permitir enviar invitaciones personalizadas a lugares.
 
 Entradas:
-* Lugar
-* Usuario destino
+
+Lugar
+Usuario destino
 
 Resultado esperado:
+
 Invitación enviada
 
 **RF-19 Notificaciones**
@@ -435,6 +468,7 @@ Invitación enviada
 El sistema debe enviar notificaciones al usuario.
 
 Resultado esperado:
+
 Notificación visible en el sistema
 
 **RF-20 Uso de Ubicación**
@@ -442,9 +476,11 @@ Notificación visible en el sistema
 El sistema debe obtener y usar la ubicación del usuario para generar recomendaciones.
 
 Entrada:
-* Ubicación del dispositivo
+
+Ubicación del dispositivo
 
 Resultado esperado:
+
 Recomendaciones basadas en ubicación
 
 **RF-21 Filtros de Búsqueda y Recomendación**
@@ -452,9 +488,11 @@ Recomendaciones basadas en ubicación
 El sistema debe permitir filtrar búsquedas y recomendaciones.
 
 Entrada:
-* Parámetros de filtro
+
+Parámetros de filtro
 
 Resultado esperado:
+
 Resultados filtrados
 
 **RF-22 Eliminación de Amigos**
@@ -462,9 +500,11 @@ Resultados filtrados
 El sistema debe permitir eliminar amigos del perfil.
 
 Entrada:
-* Selección del amigo
+
+Selección del amigo
 
 Resultado esperado:
+
 Amigo eliminado de la lista
 
 **RF-23 Lista de Descubrimiento**
@@ -472,9 +512,11 @@ Amigo eliminado de la lista
 El sistema debe permitir agregar lugares a la lista de descubrimiento del usuario.
 
 Entrada:
-* Selección de lugar
+
+Selección de lugar
 
 Resultado esperado:
+
 Lugar agregado a la lista
 
 
