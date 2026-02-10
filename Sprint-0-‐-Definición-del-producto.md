@@ -59,7 +59,7 @@ La aplicación se utiliza en contextos de planificación y ejecución de activid
 **Diagrama de contexto:**
 
 
-<img width="1080" height="1080" alt="Context_Diagram" src="https://github.com/user-attachments/assets/aa37ff5f-6a47-4ae5-abdc-b77df89c14ee" />
+<img width="800" height="800" alt="Context_Diagram" src="https://github.com/user-attachments/assets/aa37ff5f-6a47-4ae5-abdc-b77df89c14ee" />
 
 
 
@@ -258,7 +258,7 @@ Videollamada virtual por teams
 
 ## **Requisitos funcionales**
 
-**RF-01 Búsqueda por Similitud Semántica**
+* **RF-01 Búsqueda por Similitud Semántica**
 
 El sistema debe permitir realizar búsquedas mediante similitud semántica utilizando un modelo RAG.
 
@@ -270,7 +270,7 @@ Resultado esperado:
 
 Lista de resultados relevantes según similitud semántica
 
-**RF-02 Visualización de Mapa Interactivo**
+* **RF-02 Visualización de Mapa Interactivo**
 
 El sistema debe mostrar un mapa interactivo que permita navegación, desplazamiento y zoom.
 
@@ -282,7 +282,7 @@ Resultado esperado:
 
 Visualización dinámica del mapa
 
-**RF-03 Construcción de Perfil de Usuario**
+* **RF-03 Construcción de Perfil de Usuario**
 
 El sistema debe construir y actualizar el perfil del usuario basado en su actividad dentro del sistema.
 
@@ -296,7 +296,7 @@ Resultado esperado:
 
 Perfil actualizado automáticamente
 
-**RF-04 Recomendaciones Mediante Chat IA**
+* **RF-04 Recomendaciones Mediante Chat IA**
 
 El sistema debe ofrecer recomendaciones mediante un chat basado en inteligencia artificial.
 
@@ -308,7 +308,7 @@ Resultado esperado:
 
 Respuestas y recomendaciones personalizadas
 
-**RF-05 Registro de Usuarios**
+* **RF-05 Registro de Usuarios**
 
 El sistema debe permitir el registro de nuevos usuarios mediante un formulario.
 
@@ -322,7 +322,7 @@ Resultado esperado:
 
 Creación exitosa de la cuenta
 
-**RF-06 Autenticación de Usuarios**
+* **RF-06 Autenticación de Usuarios**
 
 El sistema debe autenticar usuarios mediante credenciales seguras.
 
@@ -335,7 +335,7 @@ Resultado esperado:
 
 Acceso autorizado al sistema
 
-**RF-07 Gestión de Sesiones**
+* **RF-07 Gestión de Sesiones**
 
 El sistema debe mantener sesiones activas persistentes para usuarios autenticados.
 
@@ -343,7 +343,7 @@ Resultado esperado:
 
 Usuario mantiene sesión activa sin reiniciar sesión constantemente
 
-**RF-08 Exportación del Mapa**
+* **RF-08 Exportación del Mapa**
 
 El sistema debe permitir exportar el mapa en formato descargable.
 
@@ -355,7 +355,7 @@ Resultado esperado:
 
 Archivo descargable generado
 
-**RF-09 Eliminación de Nodos del Grafo**
+* **RF-09 Eliminación de Nodos del Grafo**
 
 El sistema debe permitir eliminar nodos del grafo de datos.
 
@@ -367,7 +367,7 @@ Resultado esperado:
 
 Nodo eliminado del sistema
 
-**RF-10 Filtros en Visualización del Mapa**
+* **RF-10 Filtros en Visualización del Mapa**
 
 El sistema debe permitir aplicar filtros en la visualización del mapa.
 
@@ -379,7 +379,7 @@ Resultado esperado:
 
 Mapa filtrado según selección
 
-**RF-11 Recomendaciones Alternativas**
+* **RF-11 Recomendaciones Alternativas**
 
 El sistema debe generar recomendaciones alternativas al usuario.
 
@@ -387,7 +387,7 @@ Resultado esperado:
 
 Lista de opciones adicionales recomendadas
 
-**RF-12 Estadísticas del Usuario**
+* **RF-12 Estadísticas del Usuario**
 
 El sistema debe mostrar estadísticas básicas del comportamiento del usuario.
 
@@ -395,7 +395,7 @@ Resultado esperado:
 
 Visualización de métricas básicas
 
-RF-13 Favoritos
+*  **RF-13 Favoritos**
 El sistema debe permitir marcar lugares como favoritos.
 
 Entrada:
@@ -406,7 +406,7 @@ Resultado esperado:
 
 Lugar guardado en favoritos
 
-**RF-14 Solicitudes de Amistad**
+* **RF-14 Solicitudes de Amistad**
 
 El sistema debe permitir enviar solicitudes de amistad.
 
@@ -418,7 +418,7 @@ Resultado esperado:
 
 Solicitud enviada correctamente
 
-**RF-15 Búsqueda de Usuarios**
+* **RF-15 Búsqueda de Usuarios**
 
 El sistema debe permitir buscar usuarios por nombre o alias.
 
@@ -430,7 +430,7 @@ Resultado esperado:
 
 Lista de usuarios coincidentes
 
-**RF-16 Gestión de Solicitudes de Amistad**
+* **RF-16 Gestión de Solicitudes de Amistad**
 
 El sistema debe permitir aceptar o rechazar solicitudes de amistad.
 
@@ -442,7 +442,7 @@ Resultado esperado:
 
 Estado de solicitud actualizado
 
-**RF-17 Visualización de Gustos de Amigos**
+* **RF-17 Visualización de Gustos de Amigos**
 
 El sistema debe permitir ver el mapa de gustos de amigos.
 
@@ -450,7 +450,7 @@ Resultado esperado:
 
 Visualización de información social
 
-**RF-18 Invitaciones Personalizadas**
+* **RF-18 Invitaciones Personalizadas**
 
 El sistema debe permitir enviar invitaciones personalizadas a lugares.
 
@@ -463,7 +463,7 @@ Resultado esperado:
 
 Invitación enviada
 
-**RF-19 Notificaciones**
+* **RF-19 Notificaciones**
 
 El sistema debe enviar notificaciones al usuario.
 
@@ -471,7 +471,7 @@ Resultado esperado:
 
 Notificación visible en el sistema
 
-**RF-20 Uso de Ubicación**
+* **RF-20 Uso de Ubicación**
 
 El sistema debe obtener y usar la ubicación del usuario para generar recomendaciones.
 
@@ -483,7 +483,7 @@ Resultado esperado:
 
 Recomendaciones basadas en ubicación
 
-**RF-21 Filtros de Búsqueda y Recomendación**
+* **RF-21 Filtros de Búsqueda y Recomendación**
 
 El sistema debe permitir filtrar búsquedas y recomendaciones.
 
@@ -495,7 +495,7 @@ Resultado esperado:
 
 Resultados filtrados
 
-**RF-22 Eliminación de Amigos**
+* **RF-22 Eliminación de Amigos**
 
 El sistema debe permitir eliminar amigos del perfil.
 
@@ -507,7 +507,7 @@ Resultado esperado:
 
 Amigo eliminado de la lista
 
-**RF-23 Lista de Descubrimiento**
+* **RF-23 Lista de Descubrimiento**
 
 El sistema debe permitir agregar lugares a la lista de descubrimiento del usuario.
 
