@@ -502,11 +502,15 @@ BARON
 JACO
 
 ## **Backlog**
-
-
+[Backlog](https://github.com/users/JBaronOsorio/projects/2/views/1)
 
 ## **Sprint 1 planning**
+[Sprint 1](https://github.com/users/JBaronOsorio/projects/2/views/3)
 
+El primer sprint de desarrollo se enfocará en construir los cimientos sobre los que se desarrollarán las historias de usuario (Solo contiene requisitos funcionales). Estos son:
+- El renderizado y actualización del mapa interactivo. (RF02)
+- El modelo tipo RAG con su módulo de preprocesamiento de solicitudes. (RF01)
+- La estructura de la data estructurada + embeddings, así como la obtención de la data misma (RF01, RF03)
 
 # **Diseño de la arquitectura**
 
@@ -607,10 +611,18 @@ Los requisitos no funcionales definen los atributos de calidad del sistema, incl
 BARON
 
 ## **Descripción de los componentes**
-JACO
+- **Servicio de Usuarios**
+- **Servicio de Lugares**
+- **Generador de embeddings**
+- **Servicio de Grafos**
+- **Servicio de Recomendaciones**
+- **Constructor de prompts**
+- **Orquestador RAG**
+- **BD embeddings/Indexador**
 
 ## **Diagrama de componentes**
-JACP
+
+<img width="4500" height="1800" alt="Ferv Componentes" src="https://github.com/user-attachments/assets/bb612ac8-6b80-4a74-b77a-a62133a8e17f" />
 
 # **Diseño de interfaces**
 ## **Prototipo**
