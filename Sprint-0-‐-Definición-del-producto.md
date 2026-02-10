@@ -287,7 +287,7 @@ Entradas:
 * Interacciones del usuario
 
 Resultado esperado:
-- Perfil actualizado automáticamente
+Perfil actualizado automáticamente
 
 **RF-04 Recomendaciones Mediante Chat IA**
 
