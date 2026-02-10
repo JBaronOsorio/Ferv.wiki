@@ -639,3 +639,15 @@ https://www.figma.com/make/uR9yajd40A13v70ev5yjiG/Ferv?fullscreen=1&t=LAAAlMhisw
 
 ## **Prueba de prototipo**
 
+
+Se realizó la validación del prototipo básico desarrollado en Figma al cierre del sprint.
+El prototipo permite simular la navegación principal de la aplicación.
+Durante la sesión se revisaron los siguientes flujos:
+* Pantalla de inicio
+* Pantalla de inicio de sesión
+* Navegación principal de la aplicación
+* Flujo general del usuario dentro del sistema
+
+**Resultado:**
+
+Acá va si el cliente (usuario) aprueba o no
