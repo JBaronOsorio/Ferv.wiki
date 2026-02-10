@@ -288,9 +288,7 @@ El sistema debe construir y actualizar el perfil del usuario basado en su activi
 
 Entradas:
 
-Historial de búsquedas
-
-Interacciones del usuario
+Historial de búsquedas. interacciones del usuario
 
 Resultado esperado:
 
@@ -314,9 +312,7 @@ El sistema debe permitir el registro de nuevos usuarios mediante un formulario.
 
 Entradas:
 
-Nombre
-Correo electrónico
-Contraseña
+Nombre, correo electrónico, contraseña
 
 Resultado esperado:
 
@@ -328,8 +324,7 @@ El sistema debe autenticar usuarios mediante credenciales seguras.
 
 Entradas:
 
-Correo electrónico
-Contraseña
+Correo electrónico, contraseña
 
 Resultado esperado:
 
@@ -456,8 +451,7 @@ El sistema debe permitir enviar invitaciones personalizadas a lugares.
 
 Entradas:
 
-Lugar
-Usuario destino
+Lugar, usuario destino
 
 Resultado esperado:
 
