@@ -800,7 +800,132 @@ Los requisitos no funcionales definen los atributos de calidad del sistema, incl
 
 
 ## **Modelado del dominio**
-BARON
+```mermaid
+classDiagram
+
+%% =========================
+%% USUARIO Y PERFIL
+%% =========================
+
+class Usuario {
+    +id: UUID
+    +nombre: String
+    +email: String
+    +passwordHash: String
+    +fechaRegistro: DateTime
+    +autenticado: Boolean
+    +registrar()
+    +autenticar()
+    +cerrarSesion()
+}
+
+class Perfil {
+    +id: UUID
+    +preferencias: JSON
+    +historialBusquedas: List
+    +actualizarPerfil()
+    +calcularEstadisticas()
+}
+
+Usuario "1" --> "1" Perfil
+
+%% =========================
+%% LUGARES Y MAPA
+%% =========================
+
+class Lugar {
+    +id: UUID
+    +nombre: String
+    +descripcion: Text
+    +categoria: String
+    +presupuesto: String
+    +latitud: Float
+    +longitud: Float
+    +horario: String
+    +vectorEmbedding: Vector
+}
+
+class MapaGustos {
+    +id: UUID
+    +visualizacionTipo: String
+    +agregarLugar()
+    +eliminarLugar()
+    +filtrar()
+    +exportar()
+}
+
+Usuario "1" --> "1" MapaGustos
+MapaGustos "1" --> "*" Lugar
+
+%% =========================
+%% SOCIAL
+%% =========================
+
+class Amistad {
+    +id: UUID
+    +estado: String
+    +fechaSolicitud: DateTime
+    +aceptar()
+    +rechazar()
+}
+
+class Invitacion {
+    +id: UUID
+    +mensaje: String
+    +fechaEnvio: DateTime
+    +enviar()
+}
+
+Usuario "1" --> "*" Amistad
+Usuario "1" --> "*" Invitacion
+
+%% =========================
+%% RECOMENDACIONES
+%% =========================
+
+class Recomendacion {
+    +id: UUID
+    +tipo: String
+    +score: Float
+    +generar()
+}
+
+class ServicioRecomendacion {
+    +generarPorMapa()
+    +generarPorChat()
+    +generarAlternativas()
+}
+
+Usuario "1" --> "*" Recomendacion
+ServicioRecomendacion --> Recomendacion
+
+%% =========================
+%% MOTOR RAG
+%% =========================
+
+class OrquestadorRAG {
+    +procesarConsulta()
+}
+
+class GeneradorEmbeddings {
+    +generarEmbedding(texto)
+}
+
+class BaseVectorial {
+    +buscarSimilares()
+    +guardarVector()
+}
+
+class LLM {
+    +generarRespuesta()
+}
+
+ServicioRecomendacion --> OrquestadorRAG
+OrquestadorRAG --> GeneradorEmbeddings
+OrquestadorRAG --> BaseVectorial
+OrquestadorRAG --> LLM
+```
+
 
 ## **Descripción de los componentes**
 - **Servicio de Usuarios**
