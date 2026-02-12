@@ -37,9 +37,11 @@ Ferv te permite interactuar directamente con un modelo de recomendación de inte
 
 | Integrante (Nombres completos) | Correo institucional | Foto | Rol |
 |---|---|---|---|
-| Salomé Serna Restrepo | ssernar2@eafit.edu.co | FALTA | Desarrollador, CEO |
+| Salomé Serna Restrepo | ssernar2@eafit.edu.co | <img src="https://github.com/user-attachments/assets/9266da25-b9c3-43c9-a34e-02d090983bd3" width="60"> | Desarrollador, CEO |
 | Jacobo Giraldo Zuluaga | jgiraldoz@eafit.edu.co | FALTA | Desarrollador, CEO |
-| Juan José Baron Osorio | jjbarono@eafit.edu.co | FALTA | Desarrollador, CEO |
+| Juan José Baron Osorio | jjbarono@eafit.edu.co | FALTA | SCRUM Máster, Desarrollador, CEO |
+
+![image](https://github.com/user-attachments/assets/9266da25-b9c3-43c9-a34e-02d090983bd3)
 
 
 ### Product Owner 
