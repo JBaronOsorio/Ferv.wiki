@@ -953,6 +953,10 @@ Con el fin de validar el diseño inicial del sistema, se realizó una sesión de
 
 * Usuario 1 – Adolescente (18 años)
 * Usuario 2 – Estudiante universitario (20 años)
+* Usuario 3 – Joven tecólogo (20 años)
+* Usuario 4 – Estudiante universitario (24 años)
+* Usuario 5 – Estudiante universitario (21 años)
+* Usuario 6 – Estudiante universitario (22 años)
 
 **Herramienta Utilizada**
 
@@ -960,16 +964,23 @@ Figma – Prototipo interactivo
 
 **Casos de Prueba Realizados**
 
+Durante la sesión de validación se evaluaron principalmente aspectos relacionados con la navegación y comprensión general del sistema, ya que el prototipo no contaba con funcionalidades reales implementadas.
+
 * Navegación inicial de la aplicación
-* Acceso a la pantalla principal desde inicio de sesión
-* Exploración del mapa interactivo
-* Visualización del chat de recomendaciones
-* Uso de la función de favoritos
+* Acceso a la pantalla principal desde el inicio de sesión
+* Exploración visual del mapa interactivo
+* Visualización del módulo de chat de recomendaciones
+* Acceso a la sección de favoritos
 
 **Resultados**
 
-La interfaz les pareció clara e intuitiva a los usuarios y pudieron navegar el prototipo sin problemas. Entendieron bien las funciones principales del sistema y, además, consideraron que tenía un aspecto bastante agradable.
+En términos generales, los usuarios percibieron la interfaz como clara, intuitiva y fácil de comprender.
+Todos los participantes lograron navegar entre las diferentes pantallas sin requerir instrucciones previas, lo que indica una buena estructura de flujo de usuario.
+
+Adicionalmente, los usuarios identificaron correctamente las funciones principales del sistema y manifestaron que el diseño visual resulta atractivo, moderno y coherente con el tipo de aplicación.
 
 **Aceptación del Usuario**
 
-Los usuarios indicaron que el diseño es adecuado y cumple con las expectativas iniciales del sistema, por lo que se considera aceptado para continuar con el desarrollo.
+La mayoría de los participantes indicaron que el diseño cumple con las expectativas iniciales del sistema en términos de experiencia de usuario y navegación.
+
+Con base en estos resultados, se considera que el prototipo es adecuado para avanzar hacia la fase de desarrollo e implementación de funcionalidades reales.
