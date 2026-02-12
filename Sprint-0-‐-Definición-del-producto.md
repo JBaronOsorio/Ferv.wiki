@@ -64,7 +64,56 @@ La aplicación se utiliza en contextos de planificación y ejecución de activid
 
 
 ## **Descripción del proceso de interacción**
-BARON
+```mermaid
+flowchart TD
+    A[Usuario] --> B{¿Tiene cuenta?}
+
+    B -- No --> C[Registro de usuario]
+    C --> D[Creación de perfil]
+    D --> E[Inicio de sesión]
+
+    B -- Sí --> E[Inicio de sesión]
+
+    E --> F[Acceso a Ferv]
+
+    F --> G[Visualizar mapa interactivo]
+    F --> H[Chat con IA]
+    F --> I[Búsqueda directa categorica]
+    F --> J[Explorar mapa de amigos]
+
+    %% Búsqueda y exploración
+    I --> K[Resultados por similitud categorica ]
+    K --> L[Añadir lugar al mapa]
+    L --> M[Actualizar mapa de gustos]
+
+    %% Chat IA
+    H --> N[Consulta contextual del usuario]
+    N --> O[IA analiza perfil + mapa + ubicación]
+    O --> P[Recomendaciones personalizadas]
+    P --> Q[Opciones alternativas]
+    P --> L
+
+    %% Mapa
+    G --> R[Aplicar filtros]
+    G --> S[Zoom / desplazamiento]
+    G --> T[Visualización por clusters]
+    R --> M
+    T --> M
+
+    %% Social
+    J --> U[Ver mapa de gustos de amigos]
+    J --> V[Enviar solicitud de amistad]
+    V --> W[Aceptar / rechazar solicitud]
+
+    %% Acciones adicionales
+    M --> X[Marcar como favorito]
+    M --> Y[Agregar a lista de descubrimiento]
+    M --> Z[Eliminar nodo del mapa]
+
+    %% Persistencia
+    M --> AA[Guardar cambios en perfil]
+    AA --> F
+```
 
 ## **Glosario de términos**
 
