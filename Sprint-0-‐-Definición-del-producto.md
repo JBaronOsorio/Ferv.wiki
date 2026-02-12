@@ -496,7 +496,150 @@ Lugar agregado a la lista
 
 
 ## **Análisis de la competencia**
-BARON
+
+Con el fin de identificar el posicionamiento estratégico de **Ferv** dentro del ecosistema de aplicaciones de descubrimiento urbano y recomendación de lugares, se realizó un análisis comparativo de plataformas que presentan funcionalidades similares en términos de:
+
+- Descubrimiento de espacios de ocio
+- Recomendaciones personalizadas
+- Uso de mapas interactivos
+- Componentes sociales
+- Sistemas de recomendación basados en datos
+
+A continuación, se presentan tres aplicaciones relevantes del mercado y su comparación con Ferv.
+
+## 1. Google Maps
+
+### Empresa proveedora
+**Google LLC**
+
+### Costo
+Gratuito para usuarios finales.
+
+### Descripción
+
+Google Maps es una plataforma global de navegación y descubrimiento de lugares que permite:
+
+- Búsqueda de restaurantes, bares, parques y comercios.
+- Visualización de mapas interactivos con zoom y navegación.
+- Sistema de reseñas y calificaciones.
+- Recomendaciones basadas en ubicación, historial y popularidad.
+- Información en tiempo real (horarios, tráfico, afluencia).
+
+### Uso de tecnología
+
+Google Maps utiliza inteligencia artificial principalmente para:
+
+- Ranking de resultados según popularidad.
+- Predicción de tráfico y tiempos de llegada.
+- Sugerencias basadas en comportamiento masivo.
+
+### Diferencias frente a Ferv
+
+| Aspecto | Google Maps | Ferv |
+|----------|-------------|------|
+| Enfoque | Navegación y eficiencia | Exploración intencional |
+| Personalización | Basada en datos masivos | Basada en mapa subjetivo |
+| IA conversacional | No | Sí (RAG + Gemma) |
+| Representación visual de gustos | No | Sí (grafo dinámico) |
+
+### Factor diferenciador
+
+Ferv prioriza la afinidad individual construida progresivamente mediante un mapa personal de gustos, mientras Google Maps prioriza popularidad y eficiencia de navegación.
+
+## 2. Yelp
+
+### Empresa proveedora
+**Yelp Inc.**
+
+### Costo
+Gratuito para usuarios. Modelo de ingresos basado en publicidad y promoción de negocios.
+
+### Descripción
+
+Yelp es una plataforma de reseñas y descubrimiento de negocios locales que permite:
+
+- Consultar opiniones de otros usuarios.
+- Filtrar por categoría, precio y ubicación.
+- Visualizar calificaciones promedio.
+- Obtener recomendaciones basadas en historial de búsquedas.
+
+### Uso de tecnología
+
+Utiliza algoritmos de recomendación basados en:
+
+- Comportamiento previo del usuario.
+- Popularidad del establecimiento.
+- Relevancia por categoría.
+
+### Diferencias frente a Ferv
+
+| Aspecto | Yelp | Ferv |
+|----------|------|------|
+| Base de recomendación | Reseñas públicas | Afinidad semántica |
+| Mapa personalizado | No | Sí |
+| Clustering de gustos | No | Sí |
+| IA conversacional | No | Sí |
+
+### Factor diferenciador
+
+Ferv no depende de reseñas masivas ni reputación pública, sino que construye un modelo de afinidad personalizado apoyado en RAG y base de datos vectorial.
+
+## 3. Foursquare (Swarm)
+
+### Empresa proveedora
+**Foursquare Labs Inc.**
+
+### Costo
+Gratuito para usuarios. Monetización basada en análisis de datos y servicios empresariales.
+
+### Descripción
+
+Foursquare es una plataforma de descubrimiento urbano que permite:
+
+- Recomendaciones basadas en historial de visitas.
+- Check-ins sociales.
+- Sugerencias según patrones de movilidad.
+- Exploración por categorías.
+
+### Uso de tecnología
+
+Emplea análisis de datos de ubicación y comportamiento para generar recomendaciones estadísticas basadas en tendencias.
+
+### Diferencias frente a Ferv
+
+| Aspecto | Foursquare | Ferv |
+|----------|-------------|------|
+| Enfoque | Movilidad y tendencias | Identidad urbana personal |
+| Representación del gusto | Implícita | Explícita (grafo) |
+| IA explicable | No | Sí |
+| Expansión guiada del mapa | No | Sí |
+
+### Factor diferenciador
+
+Ferv propone una construcción consciente y visual del mapa personal, no únicamente recomendaciones basadas en patrones agregados de comportamiento.
+
+## Comparación General
+
+| Plataforma | IA Conversacional | Mapa Personal | Clustering Visual | Base Semántica (RAG) | Enfoque Principal |
+|------------|------------------|---------------|-------------------|----------------------|-------------------|
+| Google Maps | No | No | No | No | Navegación |
+| Yelp | No | No | No | No | Reseñas |
+| Foursquare | No | Parcial | No | No | Tendencias |
+| **Ferv** | Sí | Sí | Sí | Sí | Exploración intencional |
+
+## Conclusión
+
+Aunque existen múltiples aplicaciones que permiten descubrir lugares de ocio y entretenimiento, ninguna integra de manera conjunta:
+
+- Un agente conversacional basado en IA (RAG + modelo generativo).
+- Un mapa dinámico que represente explícitamente los gustos del usuario.
+- Clustering visual de afinidades.
+- Expansión guiada del mapa personal.
+- Construcción de identidad urbana mediante interacción consciente.
+
+Ferv se posiciona como:
+
+Un sistema de exploración urbana asistido por inteligencia artificial que construye un mapa subjetivo y evolutivo de afinidades personales.
 
 ## **Story Mapping**
 JACO
