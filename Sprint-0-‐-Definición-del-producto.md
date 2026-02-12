@@ -927,14 +927,21 @@ OrquestadorRAG --> LLM
 
 
 ## **Descripción de los componentes**
-- **Servicio de Usuarios**
-- **Servicio de Lugares**
-- **Generador de embeddings**
-- **Servicio de Grafos**
-- **Servicio de Recomendaciones**
-- **Constructor de prompts**
-- **Orquestador RAG**
-- **BD embeddings/Indexador**
+- **Servicio de Usuarios**: Gestiona identidad, autenticación, perfilación y señales de comportamiento del usuario.
+Es la fuente de verdad sobre preferencias explícitas e implícitas que alimentan el sistema de recomendación.
+- **Servicio de Lugares**: Administra la base canónica de lugares (metadatos, categorías, ubicación, atributos).
+Provee datos estructurados y normalizados para búsquedas, grafo y generación de embeddings.
+- **Generador de embeddings**: Convierte lugares, perfiles y consultas en representaciones vectoriales semánticas.
+Permite realizar búsquedas por similitud y es la base técnica del Retrieval en RAG.
+- **Servicio de Grafos**: Gestiona el mapa de gustos del usuario como estructura relacional (nodos y aristas).
+Expone contexto estructural que complementa la búsqueda semántica.
+- **Servicio de Recomendaciones**: Construye candidatos relevantes combinando: similitud semántica (embeddings), señales del grafo, preferencias del usuario, contexto temporal/geográfico. No genera texto, solo ranking estructurado.
+- **Constructor de prompts**: Traduce el contexto estructurado (usuario + lugares + intención) en instrucciones óptimas para el modelo de lenguaje.
+Estandariza el formato de entrada para el Orquestador RAG.
+- **Orquestador RAG**: Coordina el flujo completo: Recupera documentos relevantes (vector search), Consolida contexto, Invoca el modelo de lenguaje, y Devuelve respuesta estructurada + explicación.
+Es la capa de integración entre base de datos y modelo IA.
+- **BD embeddings/Indexador**: Almacena y consulta vectores semánticos, Permite búsquedas eficientes por similitud (k-NN / cosine similarity).
+Debe estar optimizada para consultas rápidas y escalabilidad.
 
 ## **Diagrama de componentes**
 
