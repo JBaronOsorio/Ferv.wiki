@@ -690,7 +690,7 @@ Ferv se posiciona como:
 Un sistema de exploración urbana asistido por inteligencia artificial que construye un mapa subjetivo y evolutivo de afinidades personales.
 
 ## **Story Mapping**
-JACO
+[Story mapping](https://lucid.app/lucidchart/1881160b-d718-4925-90f8-c059993bbd69/edit?viewport_loc=-1396%2C-667%2C5364%2C2818%2C0_0&invitationId=inv_0a91a4f0-5cf2-42d2-a8c2-1cf4e80d0187)
 
 ## **Backlog**
 [Backlog](https://github.com/users/JBaronOsorio/projects/2/views/1)
