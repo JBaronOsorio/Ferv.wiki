@@ -18,4 +18,6 @@
 - División de consultas previas al desarrollo
 - Planteamiento de dudas iniciales a resolver antes de empezar a desarrollar
 
-### **Acta de desarrollo:** Luego de sustentar el Sprint 0, nos quedamos juntos en la biblioteca terminando de aclarar todas las dudas que tuviéramos respecto a que debemos desarrollar para el Sprint 1, por ende, nos repartimos diferentes temas de consulta para saber por ejemplo qué librerías vamos a utilizar para los gráficos, que tipo de arquitectura vamos a utilizar y demás temas necesarios a entender previos a comenzar a desarrollar un primer producto.
+### **Acta de desarrollo:** 
+
+Luego de sustentar el Sprint 0, nos quedamos juntos en la biblioteca terminando de aclarar todas las dudas que tuviéramos respecto a que debemos desarrollar para el Sprint 1, por ende, nos repartimos diferentes temas de consulta para saber por ejemplo qué librerías vamos a utilizar para los gráficos, que tipo de arquitectura vamos a utilizar y demás temas necesarios a entender previos a comenzar a desarrollar un primer producto.
