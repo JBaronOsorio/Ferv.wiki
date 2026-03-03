@@ -22,13 +22,18 @@
 
 Luego de sustentar el Sprint 0, nos quedamos juntos en la biblioteca terminando de aclarar todas las dudas que tuviéramos respecto a que debemos desarrollar para el Sprint 1, por ende, nos repartimos diferentes temas de consulta para saber por ejemplo qué librerías vamos a utilizar para los gráficos, que tipo de arquitectura vamos a utilizar y demás temas necesarios a entender previos a comenzar a desarrollar un primer producto.
 
-## Weekly previo Sprint 1 - 19/02/2026
+## Weekly revisión de avances investigativos - 19/02/2026
 ### Objetivos:
-Revisar enfoque
+* Revisar el enfoque general del proyecto previo al desarrollo del Sprint 1.
+* Resolver dudas surgidas durante las consultas individuales asignadas.
+* Reorientar la investigación técnica para alinearla con los objetivos del MVP.Revisar el enfoque general del proyecto previo al desarrollo del Sprint 1.
 
 ### **Acta de desarrollo:** 
-Investigación
+Durante esta reunión, el equipo se enfocó principalmente en la resolución de dudas que surgieron a partir de las investigaciones realizadas de manera individual en la semana anterior. Se evidenció que algunos temas consultados no estaban completamente alineados con los objetivos principales del proyecto, lo que estaba generando una desviación en el enfoque del desarrollo.
 
+A partir de esta revisión conjunta, se aclararon conceptos técnicos y funcionales necesarios para continuar con el Sprint 1, permitiendo redefinir las prioridades de investigación y centrar los esfuerzos en soluciones directamente relacionadas con la construcción del MVP.
+
+Finalmente, se establecieron ajustes en las consultas pendientes y se redefinió el enfoque de trabajo, asegurando que las próximas actividades estuvieran orientadas al avance efectivo del desarrollo y evitando desviaciones innecesarias.
 
 
 ## Weekly previo Sprint 1 - 26/02/2026
