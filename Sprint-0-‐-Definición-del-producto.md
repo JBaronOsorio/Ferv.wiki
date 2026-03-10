@@ -692,6 +692,141 @@ Un sistema de exploración urbana asistido por inteligencia artificial que const
 ## **Story Mapping**
 [Story mapping](https://lucid.app/lucidchart/1881160b-d718-4925-90f8-c059993bbd69/edit?viewport_loc=-1396%2C-667%2C5364%2C2818%2C0_0&invitationId=inv_0a91a4f0-5cf2-42d2-a8c2-1cf4e80d0187)
 
+
+# Actividades principales del usuario
+
+El flujo de uso del sistema se organiza en seis actividades principales:
+
+1. Mapa de gustos
+2. Recomendaciones
+3. Cuenta de usuario y persistencia
+4. Compartir mapa
+5. Amigos e invitaciones
+6. Salir ya
+
+Estas actividades representan las funcionalidades principales que el usuario
+puede realizar dentro del sistema.
+
+---
+
+# Historias de usuario por actividad
+
+## 1. Mapa de gustos
+
+Permite al usuario construir su propio mapa de lugares favoritos.
+
+Historias de usuario:
+
+- HU01 Agregar lugares
+- HU03 Descubrir ampliando mapa
+- HU09 Eliminar lugares
+- HU10 Filtros de mapa
+- HU13 Favoritos
+
+Requerimientos funcionales relacionados:
+
+- RF02 Mapa interactivo
+- RF09 Eliminar nodos del grafo
+- RF10 Filtros de visualización del mapa
+- RF13 Marcar lugares como favoritos
+
+---
+
+## 2. Recomendaciones
+
+Permite al usuario descubrir nuevos lugares mediante inteligencia artificial.
+
+Historias de usuario:
+
+- HU02 Solicitar recomendación por chat
+- HU11 Recomendaciones exploratorias
+- HU04 Lista de descubrimiento
+
+Requerimientos funcionales:
+
+- RF01 Búsqueda semántica con RAG
+- RF04 Chat IA de recomendaciones
+- RF23 Lista de descubrimiento
+- RF11 Recomendaciones alternativas
+
+---
+
+## 3. Cuenta de usuario y persistencia
+
+Gestiona la autenticación y la personalización del usuario.
+
+Historias de usuario:
+
+- HU05 Crear perfil de usuario
+- HU06 Registro e inicio de sesión
+- HU07 Mantener sesión
+- HU12 Estadísticas de usuario
+
+Requerimientos funcionales:
+
+- RF03 Perfilado de usuario
+- RF05 Registro de usuario
+- RF06 Login de usuario
+- RF07 Sesión persistente
+- RF12 Estadísticas básicas de usuario
+
+---
+
+## 4. Compartir mapa
+
+Permite compartir o exportar el mapa personal.
+
+Historias de usuario:
+
+- HU08 Exportar mapa
+
+Requerimientos funcionales:
+
+- RF08 Exportar mapa
+- RF17 Ver mapa de amigos
+
+---
+
+## 5. Amigos e invitaciones
+
+Permite interacción social entre usuarios.
+
+Historias de usuario:
+
+- HU14 Solicitudes de amistad
+- HU15 Ver mapa de amigos
+- HU16 Invitaciones a amigos
+- HU19 Notificaciones de actividad de amigos
+- HU20 Eliminar amigos
+
+Requerimientos funcionales:
+
+- RF14 Enviar solicitudes de amistad
+- RF15 Buscar usuarios por nombre o alias
+- RF16 Gestionar solicitudes de amistad
+- RF18 Enviar invitaciones personalizadas
+- RF19 Notificaciones al usuario
+- RF22 Eliminar amigos
+
+---
+
+## 6. Salir ya
+
+Permite al usuario recibir recomendaciones inmediatas según su contexto.
+
+Historias de usuario:
+
+- HU17 Salir ya
+- HU18 Tipos de solicitud salir ya
+
+Requerimientos funcionales:
+
+- RF20 Contexto geográfico del usuario
+
+
+![Ferv Story Mapping](https://github.com/user-attachments/assets/f3c220ea-350f-4054-9036-9a1a6666bd58)
+
+
 ## **Backlog**
 [Backlog](https://github.com/users/JBaronOsorio/projects/2/views/1)
 
