@@ -693,7 +693,7 @@ Un sistema de exploración urbana asistido por inteligencia artificial que const
 [Story mapping](https://lucid.app/lucidchart/1881160b-d718-4925-90f8-c059993bbd69/edit?viewport_loc=-1396%2C-667%2C5364%2C2818%2C0_0&invitationId=inv_0a91a4f0-5cf2-42d2-a8c2-1cf4e80d0187)
 
 
-# Actividades principales del usuario
+### Actividades principales del usuario
 
 El flujo de uso del sistema se organiza en seis actividades principales:
 
@@ -707,11 +707,11 @@ El flujo de uso del sistema se organiza en seis actividades principales:
 Estas actividades representan las funcionalidades principales que el usuario
 puede realizar dentro del sistema.
 
----
 
-# Historias de usuario por actividad
 
-## 1. Mapa de gustos
+### Historias de usuario por actividad
+
+**1. Mapa de gustos**
 
 Permite al usuario construir su propio mapa de lugares favoritos.
 
@@ -730,9 +730,9 @@ Requerimientos funcionales relacionados:
 - RF10 Filtros de visualización del mapa
 - RF13 Marcar lugares como favoritos
 
----
 
-## 2. Recomendaciones
+
+### 2. Recomendaciones
 
 Permite al usuario descubrir nuevos lugares mediante inteligencia artificial.
 
@@ -749,9 +749,9 @@ Requerimientos funcionales:
 - RF23 Lista de descubrimiento
 - RF11 Recomendaciones alternativas
 
----
 
-## 3. Cuenta de usuario y persistencia
+
+### 3. Cuenta de usuario y persistencia
 
 Gestiona la autenticación y la personalización del usuario.
 
@@ -770,9 +770,9 @@ Requerimientos funcionales:
 - RF07 Sesión persistente
 - RF12 Estadísticas básicas de usuario
 
----
 
-## 4. Compartir mapa
+
+### 4. Compartir mapa
 
 Permite compartir o exportar el mapa personal.
 
@@ -787,7 +787,7 @@ Requerimientos funcionales:
 
 ---
 
-## 5. Amigos e invitaciones
+### 5. Amigos e invitaciones
 
 Permite interacción social entre usuarios.
 
@@ -808,9 +808,9 @@ Requerimientos funcionales:
 - RF19 Notificaciones al usuario
 - RF22 Eliminar amigos
 
----
 
-## 6. Salir ya
+
+### 6. Salir ya
 
 Permite al usuario recibir recomendaciones inmediatas según su contexto.
 
