@@ -785,7 +785,7 @@ Requerimientos funcionales:
 - RF08 Exportar mapa
 - RF17 Ver mapa de amigos
 
----
+
 
 ### 5. Amigos e invitaciones
 
