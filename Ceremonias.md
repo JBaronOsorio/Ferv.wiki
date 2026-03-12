@@ -15,12 +15,11 @@ Finalmente, se comenzó a plantear un bosquejo de la arquitectura del sistema, d
 
 ### Evidencia: 
 
-<img width="900" height="800" alt="Screenshot 2026-02-07 170339" src="https://github.com/user-attachments/assets/4b21e3fc-395f-4846-844c-01f187e67797" />
+<img width="900" height="700" alt="Screenshot 2026-02-07 170339" src="https://github.com/user-attachments/assets/4b21e3fc-395f-4846-844c-01f187e67797" />
 
 
 ## Weekly presentación 1 
 
-<img width="1000" height="600" alt="547377119-aff9f2a2-6cef-43ef-a213-4694d9b6a1f3" src="https://github.com/user-attachments/assets/80634021-e422-4309-bae5-50fa98ddc7b2" />
 
 ## Weekly previo Sprint 1 - 12/02/2026
 ### Objetivos:
