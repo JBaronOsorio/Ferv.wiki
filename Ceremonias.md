@@ -6,7 +6,17 @@
 - Bosquejar arquitectura del sistema
 
 ### **Acta de desarrollo:**
-### Evidencias:
+
+Durante esta reunión el equipo se enfocó en finalizar la fase inicial de definición del proyecto. Se revisaron y completaron los requisitos del sistema junto con las historias de usuario necesarias para estructurar el backlog del producto.
+
+Posteriormente, se realizó la distribución de roles entre los integrantes del equipo para el desarrollo de los diferentes apartados solicitados en el Sprint 0. Esto permitió organizar mejor las responsabilidades y avanzar de forma paralela en las distintas tareas.
+
+Finalmente, se comenzó a plantear un bosquejo de la arquitectura del sistema, discutiendo posibles enfoques para la estructura de la aplicación y las tecnologías que podrían utilizarse en su desarrollo.
+
+### Evidencia: 
+
+<img width="1919" height="1073" alt="Screenshot 2026-02-07 170339" src="https://github.com/user-attachments/assets/4b21e3fc-395f-4846-844c-01f187e67797" />
+
 
 ## Weekly presentación 1 
 
@@ -52,3 +62,24 @@ Posteriormente, se discutieron y establecieron fechas límite para la entrega de
 Asimismo, se revisó la retroalimentación recibida del Sprint 1, identificando aspectos a mejorar tanto en la organización del trabajo como en la documentación y planificación del desarrollo. Con base en esta revisión, se acordaron acciones correctivas orientadas a optimizar el flujo de trabajo del equipo.
 
 Finalmente, se definieron y aclararon los roles y responsabilidades de cada integrante, con el fin de mejorar la coordinación, distribución de tareas y cumplimiento de los objetivos planteados para el desarrollo del MVP.
+
+
+## Weekly previo Sprint 1 - 04/03/2026
+### Objetivos:
+
+* Revisar avances realizados en las tareas pertinentes de cada uno
+* Expresar limitantes de desarrollo 
+* Aclarar dudas respecto al MVP a desarrollar 
+
+### **Acta de desarrollo:** 
+
+La reunión se realizó de forma virtual y estuvo enfocada en revisar el progreso de las tareas que se habían acordado en la reunión anterior. Cada integrante compartió los avances que había realizado en las actividades asignadas para el desarrollo del MVP del Sprint 1.
+
+Durante la reunión también se comentaron algunas limitantes y dificultades que surgieron durante el proceso de desarrollo, principalmente relacionadas con la implementación de ciertas funcionalidades y la integración de algunos componentes del sistema. Esto permitió que el equipo discutiera posibles soluciones y compartiera ideas para continuar avanzando.
+
+Adicionalmente, se aprovecharon estos espacios para aclarar algunas dudas sobre el alcance del MVP y validar que los avances realizados estuvieran alineados con los objetivos del Sprint.
+
+### Evidencia:
+
+<img width="1600" height="900" alt="imagen" src="https://github.com/user-attachments/assets/d1027edf-fe52-4ea0-9578-98086e50b919" />
+
