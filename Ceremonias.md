@@ -15,7 +15,7 @@ Finalmente, se comenzó a plantear un bosquejo de la arquitectura del sistema, d
 
 ### Evidencia: 
 
-<img width="1919" height="1073" alt="Screenshot 2026-02-07 170339" src="https://github.com/user-attachments/assets/4b21e3fc-395f-4846-844c-01f187e67797" />
+<img width="900" height="800" alt="Screenshot 2026-02-07 170339" src="https://github.com/user-attachments/assets/4b21e3fc-395f-4846-844c-01f187e67797" />
 
 
 ## Weekly presentación 1 
