@@ -723,12 +723,6 @@ Historias de usuario:
 - HU10 Filtros de mapa
 - HU13 Favoritos
 
-Requerimientos funcionales relacionados:
-
-- RF02 Mapa interactivo
-- RF09 Eliminar nodos del grafo
-- RF10 Filtros de visualización del mapa
-- RF13 Marcar lugares como favoritos
 
 
 
@@ -742,12 +736,7 @@ Historias de usuario:
 - HU11 Recomendaciones exploratorias
 - HU04 Lista de descubrimiento
 
-Requerimientos funcionales:
 
-- RF01 Búsqueda semántica con RAG
-- RF04 Chat IA de recomendaciones
-- RF23 Lista de descubrimiento
-- RF11 Recomendaciones alternativas
 
 
 
@@ -762,13 +751,6 @@ Historias de usuario:
 - HU07 Mantener sesión
 - HU12 Estadísticas de usuario
 
-Requerimientos funcionales:
-
-- RF03 Perfilado de usuario
-- RF05 Registro de usuario
-- RF06 Login de usuario
-- RF07 Sesión persistente
-- RF12 Estadísticas básicas de usuario
 
 
 
@@ -780,10 +762,7 @@ Historias de usuario:
 
 - HU08 Exportar mapa
 
-Requerimientos funcionales:
 
-- RF08 Exportar mapa
-- RF17 Ver mapa de amigos
 
 
 
@@ -799,14 +778,6 @@ Historias de usuario:
 - HU19 Notificaciones de actividad de amigos
 - HU20 Eliminar amigos
 
-Requerimientos funcionales:
-
-- RF14 Enviar solicitudes de amistad
-- RF15 Buscar usuarios por nombre o alias
-- RF16 Gestionar solicitudes de amistad
-- RF18 Enviar invitaciones personalizadas
-- RF19 Notificaciones al usuario
-- RF22 Eliminar amigos
 
 
 
@@ -818,10 +789,6 @@ Historias de usuario:
 
 - HU17 Salir ya
 - HU18 Tipos de solicitud salir ya
-
-Requerimientos funcionales:
-
-- RF20 Contexto geográfico del usuario
 
 
 ![Ferv Story Mapping](https://github.com/user-attachments/assets/f3c220ea-350f-4054-9036-9a1a6666bd58)
