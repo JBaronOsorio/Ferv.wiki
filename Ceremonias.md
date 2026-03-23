@@ -80,3 +80,11 @@ Adicionalmente, se aprovecharon estos espacios para aclarar algunas dudas sobre 
 
 <img width="1600" height="900" alt="imagen" src="https://github.com/user-attachments/assets/d1027edf-fe52-4ea0-9578-98086e50b919" />
 
+
+
+## Weekly previo Sprint 1 - 17/03/2026
+### Objetivos:
+
+
+### **Acta de desarrollo:** 
+
