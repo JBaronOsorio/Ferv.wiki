@@ -4,8 +4,11 @@
 ## Acta de acuerdo — Sprint 1
 
 **Fecha:** 24/03/2026
+
 **Participantes:** Jacobo Giraldo, Juan Barón, Salomé Serna y Juan David Martínez.
+
 **Medio:** Videollamada (Sustentación Sprint 0)
+
 
 #### Alcance acordado para el Sprint 1
 
