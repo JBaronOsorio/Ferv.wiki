@@ -345,4 +345,6 @@ Los bugs encontrados durante la ejecución de pruebas se registran como issues e
 
 | ID Bug | Caso de prueba | Descripción | Severidad | Estado |
 |--------|---------------|-------------|-----------|--------|
-| [se completa durante ejecución] | | | | |
+| BUG-01 | Caso de prueba 03 - HU06 | Al intentar registrarse con un correo que ya existe en la base de datos, el sistema permite crear la cuenta sin mostrar ningún error. | Alta | PENDIENTE |
+| BUG-02 | Caso de prueba 02 - HU07 | Al cerrar sesión, la pantalla de login muestra simultáneamente el mensaje de bienvenida de la sesión anterior ("¡Hola de nuevo, [usuario]!") junto al mensaje de cierre de sesión ("Sesión cerrada. ¡Hasta pronto!"), lo cual es contradictorio y confuso para el usuario. | Baja | PENDIENTE |
+| BUG-03 | Caso de prueba 03 y 04 - HU07| Cuando Django intenta redirigir al login por sesión inválida o acceso a ruta protegida, construye la URL /user/login/?next=/graph/welcome/ pero la ruta no es encontrada y lanza un error 404. | Media | PENDIENTE |
