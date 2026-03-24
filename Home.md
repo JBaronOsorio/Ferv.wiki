@@ -5,4 +5,6 @@ Ferv es un sistema de descubrimiento interactivo de lugares en la ciudad de Mede
 
 ## Indice
  * [1. Sprint 0](https://github.com/JBaronOsorio/Ferv/wiki/Sprint-0-%E2%80%90-Definici%C3%B3n-del-producto)
+
+* [2. Sprint 1](https://github.com/JBaronOsorio/Ferv/wiki/Sprint-1-‐-MVP-Versión-1)
    
