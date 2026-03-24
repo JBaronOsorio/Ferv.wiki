@@ -1,4 +1,3 @@
-# Sprint 1 — MVP V1
 
 ## Tabla de contenidos
 1. [Sprint Goal](#1-sprint-goal)
