@@ -28,7 +28,7 @@
 | HU | Título | Responsable | Estimación |
 |----|--------|-------------|------------|
 | HU06 | Registro e inicio de sesión | Salomé | 13 |
-| HU07 | Mantener sesión | Salomé | 3 |
+| HU07 | Mantener sesión | Salomé | 8 |
 | HU01 | Agregar lugares directamente al mapa | Juan y Jacobo | 13 |
 
 ### Infraestructura técnica (prerequisitos del sprint)
@@ -36,7 +36,7 @@
 | Tarea técnica | Responsable | Estimación |
 |---------------|-------------|------------|
 | Renderizado y actualización del mapa interactivo  | Jacobo | 13 |
-| Modelo RAG con módulo de preprocesamiento de solicitudes  | Juan | 8 |
+| Modelo RAG con módulo de preprocesamiento de solicitudes  | Juan | 13 |
 | Estructura de data estructurada + embeddings y obtención de la data | Juan y Jacobo | 8 |
 
 ### Definición de Listo 
