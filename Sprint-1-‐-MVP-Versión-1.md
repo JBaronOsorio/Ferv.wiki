@@ -27,9 +27,9 @@
 
 | HU | Título | Responsable | Estimación |
 |----|--------|-------------|------------|
-| HU06 | Registro e inicio de sesión | Salomé | 5 |
+| HU06 | Registro e inicio de sesión | Salomé | 13 |
 | HU07 | Mantener sesión | Salomé | 3 |
-| HU01 | Agregar lugares directamente al mapa | Juan y Jacobo | 34 |
+| HU01 | Agregar lugares directamente al mapa | Juan y Jacobo | 13 |
 
 ### Infraestructura técnica (prerequisitos del sprint)
 
@@ -295,6 +295,10 @@ Ferv ofrece cuatro componentes principales:
 | Lugares no encontrados fuera de lo viral | Grafo personal que evoluciona con cada interacción |
 | Mapa poco interactivo | Mapa visual propio que el usuario construye y controla |
 | Saturación de contenido patrocinado | Curaduría sin algoritmos de viralidad ni contenido pagado |
+
+
+![Propuesta_de_valor_FERV](https://github.com/user-attachments/assets/ba2be6e9-5c22-4d17-992e-b9cd729e1eaa)
+
 
 ---
 
