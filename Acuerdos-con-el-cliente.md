@@ -3,26 +3,23 @@
 
 ## Acta de acuerdo — Sprint 1
 
-**Fecha:** 24/03/2026
+**Fecha:** 25/03/2026
 
 **Participantes:** Jacobo Giraldo, Juan Barón, Salomé Serna y Juan David Martínez.
 
-**Medio:** Videollamada (Sustentación Sprint 0)
+**Medio:** Videollamada 
 
 
-#### Alcance acordado para el Sprint 1
+### Alcance acordado para el proyecto
 
-Los siguientes entregables fueron validados y aprobados por el cliente al inicio del sprint:
+Se acordó que para la finalización del sprint 3 el proyecto debe tener los siguietes componentes 
 
-- [ ] Flujo de registro e inicio de sesión funcional
-- [ ] Cuestionario de perfilación post-registro
-- [ ] Mapa interactivo con capacidad de agregar lugares
-- [ ] Infraestructura base de RAG y embeddings operativa
+1. hol
 
-#### Elementos excluidos del Sprint 1 (acordados)
 
-- Chat de recomendaciones (Sprint 2)
-- Funcionalidades sociales (Sprint 3)
+Y como elementos no obligatorios, es decir, elementos que se pueden o no hacer se tienen los siguientes:
+
+1. hol
 
 #### Firma de conformidad
 
