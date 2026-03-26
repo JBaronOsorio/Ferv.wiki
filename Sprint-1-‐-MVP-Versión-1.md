@@ -12,7 +12,7 @@
 
 ## 1. Sprint Goal
 
-> Al finalizar el Sprint 1, un usuario puede registrarse en Ferv, configurar su perfil de gustos y agregar lugares a su mapa interactivo personal.
+Al finalizar el Sprint 1, un usuario puede registrarse en Ferv, configurar su perfil de gustos y agregar lugares a su mapa interactivo personal.
 
 **Duración:** 5 semanas  
 **Equipo:** Jacobo Giraldo, Juan José Barón, Salomé Serna  
