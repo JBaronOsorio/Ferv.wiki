@@ -37,4 +37,4 @@ Así, se definió que las historias de usuario correspondientes a la Épica 05 �
 | Rol | Nombre | Confirmación |
 |-----|--------|----------------------|
 | Product Owner | Juan David Martínez | OK! |
-| Scrum Master | Salomé Serna | Entregado OK! |
+| Scrum Master | Salomé Serna | OK! |
