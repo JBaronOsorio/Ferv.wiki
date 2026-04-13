@@ -78,7 +78,7 @@ Una historia de usuario se considera terminada cuando:
 - [ ] Script funcional que consulte el modelo
 - [ ] Definición de cómo se usará en el proyecto
 
----
+
 
 ### SPK-03 · Investigación DSPy y Pydantic para estructuración de prompts
 
