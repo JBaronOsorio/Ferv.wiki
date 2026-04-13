@@ -26,8 +26,7 @@ Al finalizar el Sprint 2, un usuario puede visualizar su mapa de nodos, agregar 
 
 | HU | Título | Responsable | Estimación |
 |----|--------|-------------|------------|
-| HU01 | Agregar lugares directamente al mapa (pendiente visual) | Por definir | Por definir |
-| — | Visualización del mapa de nodos | Por definir | Por definir |
+| HU01 | Agregar lugares directamente al mapa (pendiente visual) | Salomé | 13 |
 
 ### Historias comprometidas
 
