@@ -1,0 +1,475 @@
+## Tabla de contenidos
+1. [Sprint Goal](#1-sprint-goal)
+2. [Sprint Planning](#2-sprint-planning)
+3. [Infraestructura técnica](#4-infraestructura-técnica)
+4. [Caso de Negocio — Segunda versión](#5-caso-de-negocio--segunda-versión)
+5. [Calidad del Software](#6-calidad-del-software)
+6. [Pruebas Automáticas de Software](#7-pruebas-automáticas-de-software)
+7. [Protocolo de Pruebas de Usabilidad](#8-protocolo-de-pruebas-de-usabilidad)
+
+---
+
+## 1. Sprint Goal
+
+Al finalizar el Sprint 2, un usuario puede visualizar su mapa de nodos, agregar lugares directamente en él, solicitar recomendaciones por chat, descubrir lugares ampliando el mapa, gestionar una lista de descubrimiento, configurar su perfil de gustos y eliminar nodos no deseados. Adicionalmente, puede marcar lugares como favoritos y consultar estadísticas de su actividad en la plataforma.
+
+**Duración:**
+**Equipo:** Jacobo Giraldo, Juan José Barón, Salomé Serna
+**Fecha de inicio:** 27/03/2026
+**Fecha de cierre:** 21/04/2026
+
+---
+
+## 2. Sprint Planning
+
+### Deuda técnica del Sprint 1
+
+| HU | Título | Responsable | Estimación |
+|----|--------|-------------|------------|
+| HU01 | Agregar lugares directamente al mapa (pendiente visual) | Por definir | Por definir |
+| — | Visualización del mapa de nodos | Por definir | Por definir |
+
+### Historias comprometidas
+
+| HU | Título | Responsable | Estimación (Story Points) |
+|----|--------|-------------|------------|
+| HU02 | Solicitar recomendación por chat | Jacobo | 21 |
+| HU03 | Descubrir ampliando mapa | Por definir | 21 |
+| HU04 | Lista de descubrimiento | Por definir | 13 |
+| HU05 | Crear perfil de gustos | Salomé | 8 |
+| HU09 | Eliminar nodos | Por definir | 3 |
+| HU10 | Filtros de mapa | Por definir | 8 |
+| HU11 | Recomendaciones exploratorias | Por definir | 8 |
+| HU12 | Estadísticas de usuario | Por definir | 8 |
+| HU13 | Favoritos | Por definir | 3 |
+
+### Spikes
+
+| ID | Título | Responsable | Estimación |
+|----|--------|-------------|------------|
+| SPK-02 | Integración con API de LLM | Jacobo | 8 |
+| SPK-03 | Investigación DSPy y Pydantic para estructuración de prompts | Salomé y Juan José | 8 |
+
+### Definición de Listo
+
+Una historia de usuario se considera terminada cuando:
+- [ ] El código fue mergeado a `develop` mediante Pull Request aprobado
+- [ ] El PR pasó el pipeline de CI sin errores
+- [ ] Los criterios de aceptación fueron verificados manualmente
+- [ ] Los casos de prueba fueron ejecutados y documentados
+- [ ] No hay bugs abiertos bloqueantes asociados a la HU
+
+---
+
+
+## 3. Infraestructura técnica
+
+### SPK-02 · Integración con API de LLM
+
+**Objetivo:** Evaluar e integrar una API de modelo de lenguaje para generar respuestas dentro del chat del sistema de recomendaciones.
+
+#### Tareas
+- [ ] Probar conexión con API
+- [ ] Enviar prompts y recibir respuestas
+- [ ] Diseñar estructura básica de prompts
+- [ ] Evaluar costos y limitaciones
+
+#### Criterios de aceptación
+- [ ] Script funcional que consulte el modelo
+- [ ] Definición de cómo se usará en el proyecto
+
+---
+
+### SPK-03 · Investigación DSPy y Pydantic para estructuración de prompts
+
+**Objetivo:** Explorar el uso de DSPy y Pydantic como herramientas para estructurar, optimizar y validar los prompts del sistema de recomendación de Ferv, garantizando respuestas más consistentes y tipadas del LLM.
+
+#### Tareas
+- [ ] Investigar qué es DSPy y en qué casos se usa
+- [ ] Investigar el rol de Pydantic en la validación de outputs de LLMs
+- [ ] Evaluar si aplica al flujo actual de Ferv
+- [ ] Probar un ejemplo simple de prompt estructurado con estas herramientas
+
+#### Criterios de aceptación
+- [ ] Documento con conclusiones sobre si adoptar o no estas herramientas
+- [ ] Ejemplo funcional o justificación de descarte
+
+---
+
+## 4. Caso de Negocio — Segunda versión
+
+### 4.1 Finanzas
+
+#### Presupuesto Pre-Operación
+
+Estimación del costo total para desarrollar y llevar el producto al mercado.
+
+| Rubro | Unidad | Costo unitario | Cantidad | Subtotal |
+|-------|--------|---------------|----------|---------|
+| **Personal** | | | | |
+| Desarrollador (hora) | Hora | $22.000 COP | Por definir | Por definir |
+| Product Owner (hora) | Hora | Por definir | Por definir | Por definir |
+| Diseñador UX/UI (hora) | Hora | Por definir | Por definir | Por definir |
+| **Equipos** | | | | |
+| Computadores (ya disponibles) | Unidad | $0 | 3 | $0 |
+| **Licencias y activos digitales** | | | | |
+| APIs externas (LLM, mapas, etc.) | Mes | ~$50 USD | Por definir | Por definir |
+| **Infraestructura cloud** | | | | |
+| Servidor (AWS/GCP según consumo) | Mes | Por definir (ver calculadora) | Por definir | Por definir |
+| Base de datos vectorial | Mes | Por definir | Por definir | Por definir |
+| **Pruebas con usuarios** | | | | |
+| Refrigerios sesiones de prueba | Sesión | ~$200.000 COP | Por definir | Por definir |
+| **Registro de propiedad intelectual** | | | | |
+| Registro de marca | Global | Por definir | 1 | Por definir |
+| **Publicidad** | | | | |
+| Marketing inicial (redes, lanzamiento) | Global | Por definir | — | Por definir |
+| **TOTAL** | | | | **Por definir** |
+
+> 📌 Referencia para costos de infraestructura: [[AWS Pricing Calculator](https://calculator.aws/#/)](https://calculator.aws/#/)
+
+#### Presupuesto de Operación
+
+##### Costos Fijos (mensuales)
+
+| Rubro | Valor mensual |
+|-------|--------------|
+| Infraestructura cloud (servidor base) | Por definir |
+| Base de datos vectorial | Por definir |
+| API LLM (cuota mínima) | Por definir |
+| Dominio web | Por definir |
+| **Total costos fijos** | **Por definir** |
+
+##### Costos Variables (por usuario o transacción)
+
+| Rubro | Valor por unidad o cliente |
+|-------|--------------------------|
+| Tokens LLM por sesión de chat | Por definir |
+| Almacenamiento adicional por usuario | Por definir |
+| **Total costos variables** | **Por definir** |
+
+#### Proyecciones Financieras
+
+Proyección de 12 meses desde el lanzamiento oficial.
+
+| Mes | Usuarios activos esperados | Ingresos estimados | Costos estimados | Flujo de caja |
+|-----|--------------------------|-------------------|-----------------|--------------|
+| 1 | Por definir | Por definir | Por definir | Por definir |
+| 2 | Por definir | Por definir | Por definir | Por definir |
+| 3 | Por definir | Por definir | Por definir | Por definir |
+| 6 | Por definir | Por definir | Por definir | Por definir |
+| 12 | Por definir | Por definir | Por definir | Por definir |
+
+**Burn rate:** [Egresos operativos − ingresos — Por definir]
+**Runway:** [Meses de caja disponible — Por definir]
+
+#### Necesidades de financiamiento
+
+[Por definir — identificar si se requiere inversión externa, préstamos o se opera con recursos propios del equipo]
+
+---
+
+### 4.2 Riesgos
+
+#### Inventario de Riesgos
+
+| Código | Riesgo | Descripción |
+|--------|--------|-------------|
+| R01 | Cold start del sistema de recomendación | Sin datos previos del usuario, las recomendaciones iniciales son genéricas y poco personalizadas, lo que puede generar una mala primera impresión. |
+| R02 | Resistencia del usuario a la complejidad de la app | Los usuarios pueden percibir la plataforma como compleja si el onboarding no es suficientemente guiado, resultando en abandono temprano. |
+| R03 | Delimitación incorrecta de la IA | El LLM puede generar recomendaciones fuera del contexto de Ferv o respuestas inapropiadas si los prompts no están bien acotados. |
+| R04 | Cambio drástico en las dependencias de software | Actualizaciones incompatibles en librerías clave (LLM API, base de datos vectorial, librería de mapas) pueden romper funcionalidades críticas. |
+| R05 | Cambio mayor en la interfaz | Rediseños significativos de la UI en etapas avanzadas implican alto costo de re-implementación y re-pruebas. |
+| R06 | Aumento drástico en costos de APIs externas | Cambios en los modelos de precios de APIs de LLM o mapas pueden hacer inviable el modelo de costos actual. |
+| R07 | Falta de datos de lugares suficientes | Un dataset insuficiente o de baja calidad limita la capacidad del sistema de recomendación para generar sugerencias relevantes. |
+
+#### Matriz de Probabilidad e Impacto
+
+|  | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
+|--|-------------|---------|---------|---------|-------------|
+| **Seguro** | | | | | |
+| **Muy probable** | | R04 | R05 | R01, R03 | |
+| **Posible** | | R06 | R02 | R07 | |
+| **Poco probable** | | | | | |
+| **Raro** | | | | | |
+
+#### Matriz RACI — Gestión de Riesgos
+
+| Actividad | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder |
+|-----------|-------------------|------------------|---------------|------------|
+| 1. Identificar riesgos | A | R | C | I |
+| 2. Analizar probabilidad e impacto | A | C | R | I |
+| 3. Definir estrategias de mitigación | A | C | R | I |
+| 4. Monitorear riesgos en cada sprint | I | R | C | I |
+| 5. Ejecutar estrategias de mitigación | A | R | R | I |
+
+#### Estrategias de Mitigación
+
+| Código | Riesgo | Estrategia |
+|--------|--------|-----------|
+| R01 | Cold start | Implementar onboarding con cuestionario de gustos (HU05) para recopilar preferencias antes de la primera recomendación. |
+| R02 | Resistencia a la complejidad | Diseñar un flujo de onboarding guiado y progresivo. Validar con pruebas de usabilidad en Sprint 3. |
+| R03 | Delimitación de la IA | Definir prompts con restricciones explícitas de dominio. Investigar DSPy y Pydantic (SPK-03) para estructurar y validar outputs del LLM. |
+| R04 | Dependencias de software | Usar versionado explícito de dependencias. Ejecutar pruebas automáticas en cada PR para detectar incompatibilidades temprano. |
+| R05 | Cambio mayor en interfaz | Establecer un sistema de diseño desde el Sprint 1 y validar con usuarios antes de implementar cambios grandes. |
+| R06 | Costos de APIs | Monitorear consumo mensual. Evaluar alternativas open source o modelos locales si los costos escalan. |
+| R07 | Datos insuficientes | Diversificar fuentes de datos (scraping, APIs públicas, carga manual). Priorizar calidad sobre cantidad en el dataset inicial. |
+
+---
+
+## 5. Calidad del Software
+
+### Casos de prueba — HU02 · Solicitar recomendación por chat
+
+| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
+|----|-------------------|--------------|-------|--------------------|--------|
+| CP-HU02-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
+
+---
+
+### Casos de prueba — HU03 · Descubrir ampliando mapa
+
+| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
+|----|-------------------|--------------|-------|--------------------|--------|
+| CP-HU03-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
+
+---
+
+### Casos de prueba — HU04 · Lista de descubrimiento
+
+| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
+|----|-------------------|--------------|-------|--------------------|--------|
+| CP-HU04-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
+
+---
+
+### Casos de prueba — HU05 · Crear perfil de gustos
+
+| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
+|----|-------------------|--------------|-------|--------------------|--------|
+| CP-HU05-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
+
+---
+
+### Casos de prueba — HU09 · Eliminar nodos
+
+| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
+|----|-------------------|--------------|-------|--------------------|--------|
+| CP-HU09-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
+
+---
+
+### Casos de prueba — HU10 · Filtros de mapa
+
+| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
+|----|-------------------|--------------|-------|--------------------|--------|
+| CP-HU10-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
+
+---
+
+### Casos de prueba — HU11 · Recomendaciones exploratorias
+
+| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
+|----|-------------------|--------------|-------|--------------------|--------|
+| CP-HU11-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
+
+---
+
+### Casos de prueba — HU12 · Estadísticas de usuario
+
+| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
+|----|-------------------|--------------|-------|--------------------|--------|
+| CP-HU12-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
+
+---
+
+### Casos de prueba — HU13 · Favoritos
+
+| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
+|----|-------------------|--------------|-------|--------------------|--------|
+| CP-HU13-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
+
+---
+
+### Reporte de errores
+
+Los bugs encontrados durante la ejecución de pruebas se registran como issues en el Project Board con la etiqueta `bug`, asociados a la HU y al caso de prueba correspondiente.
+
+| ID Bug | Caso de prueba | Descripción | Severidad | Estado |
+|--------|---------------|-------------|-----------|--------|
+| — | — | Sin bugs registrados al inicio del sprint | — | — |
+
+---
+
+## 6. Pruebas Automáticas de Software
+
+### Estrategia de pruebas
+
+| Funcionalidad | Tipo de prueba | Justificación |
+|--------------|---------------|--------------|
+| HU02 — Chat de recomendación (happy path) | Integración | [Por definir] |
+| HU02 — Chat de recomendación (flujo alternativo) | Integración | [Por definir] |
+| HU05 — Perfil de gustos (happy path) | Unitaria | [Por definir] |
+| HU05 — Perfil de gustos (flujo alternativo) | Unitaria | [Por definir] |
+| HU09 — Eliminar nodo (happy path) | Unitaria | [Por definir] |
+| HU09 — Eliminar nodo (flujo alternativo) | Unitaria | [Por definir] |
+| HU13 — Favoritos (happy path) | Unitaria | [Por definir] |
+| HU13 — Favoritos (flujo alternativo) | Unitaria | [Por definir] |
+| Flujo completo: registro → perfil → agregar lugar → recomendación | E2E | [Por definir] |
+
+> Todas las funcionalidades entregadas tienen al menos dos pruebas automáticas: una para el happy path y otra para un flujo alternativo.
+
+---
+
+## 7. Protocolo de Pruebas de Usabilidad
+
+### Nombre del proyecto
+Ferv — Plataforma web de descubrimiento urbano personalizado
+
+### Objetivo principal
+Evaluar la usabilidad de la aplicación web Ferv para garantizar una experiencia eficaz, eficiente y satisfactoria para los usuarios finales, validando que el flujo de descubrimiento y recomendación de lugares sea intuitivo y alineado con las expectativas de los usuarios objetivo.
+
+---
+
+### Logística de la prueba
+
+**Lugar:** Por definir
+**Fecha:** Sprint 3 (por definir)
+**Duración estimada:** Por definir
+
+**Personas:**
+- 1 moderador: guía la prueba, proporciona instrucciones y toma notas.
+- 1 observador: registra métricas y comportamientos del usuario.
+- 5 usuarios de prueba: perfiles del círculo social y académico del equipo (amigos, familiares, conocidos y potencialmente un profesor).
+
+**Equipos:**
+- 1 computador con la aplicación desplegada
+- Cronómetro
+- Software de grabación de sesiones (por definir)
+
+---
+
+### Flujo de actividades de una sesión
+
+Una vez se encuentre el equipo evaluador se realizarán las siguientes actividades:
+
+1. Adecuación del equipo para la prueba.
+2. Contextualización del usuario: explicación del propósito del estudio e instrucciones generales.
+3. Firma del consentimiento informado.
+4. Ejecución de la sesión (realización de tareas y preguntas).
+5. Aplicación del cuestionario SUS.
+6. Agradecimiento al usuario por su participación en la investigación.
+
+---
+
+### Muestra
+
+- 2 usuarios del perfil **Descubridor Urbano Social** (22–32 años, vida social activa, interés en restaurantes, bares y planes en la ciudad).
+- 2 usuarios del perfil **Explorador Familiar Activo** (30–45 años, busca planes en familia o grupos, valora recomendaciones curadas).
+- 1 usuario con perfil técnico (profesor o conocido del área, puede detectar problemas de flujo más técnicos).
+
+---
+
+### Hipótesis, tareas y preguntas
+
+---
+
+#### Hipótesis #1 — Onboarding y creación de perfil de gustos
+
+Si el flujo de creación de perfil de gustos es claro e intuitivo, los usuarios podrán completarlo sin asistencia externa y en menos de 3 minutos, estableciendo una base para recomendaciones personalizadas desde el primer uso.
+
+**Preguntas previas**
+1. ¿Cómo describes tus gustos cuando buscas un lugar para salir?
+2. ¿Qué información esperarías que te pidiera una app para recomendarte lugares?
+
+**Tarea #1**
+*Escenario:* Acabas de descargar Ferv por primera vez. La app te pide que configures tu perfil de gustos antes de empezar a explorar.
+*Instrucción:* Completa la configuración de tu perfil de gustos con tu información real.
+
+**Preguntas posteriores**
+1. ¿Encontraste las opciones claras y representativas de tus gustos?
+2. ¿Hubo algún paso que te generó confusión o que sentiste innecesario?
+
+**Criterios de evaluación**
+- 3 de 5 usuarios completan el perfil sin asistencia.
+- 3 de 5 usuarios lo completan en menos de 3 minutos.
+
+---
+
+#### Hipótesis #2 — Agregar lugares al mapa
+
+Si el flujo para agregar un lugar al mapa personal es directo y visible, los usuarios podrán completarlo sin errores en menos de 1 minuto.
+
+**Preguntas previas**
+1. ¿Tienes lugares favoritos en la ciudad que visites con frecuencia?
+
+**Tarea #2**
+*Escenario:* Quieres agregar uno de tus lugares favoritos de Medellín a tu mapa personal en Ferv.
+*Instrucción:* Agrega el lugar "[nombre de referencia]" a tu mapa personal.
+
+**Preguntas posteriores**
+1. ¿Fue fácil encontrar cómo agregar el lugar?
+2. ¿El mapa refleja lo que esperabas ver después de agregar el lugar?
+
+**Criterios de evaluación**
+- 3 de 5 usuarios completan la tarea sin asistencia.
+- 3 de 5 usuarios la completan en menos de 60 segundos.
+
+---
+
+#### Hipótesis #3 — Solicitar recomendación por chat
+
+Si el chat de recomendaciones es accesible y las respuestas son relevantes, los usuarios podrán obtener una sugerencia útil en menos de 2 minutos y sin errores de navegación.
+
+**Preguntas previas**
+1. ¿Has usado alguna vez un chat o asistente para buscar lugares o recomendaciones?
+2. ¿Qué esperarías recibir si le dices a una app "quiero un lugar tranquilo para trabajar con café"?
+
+**Tarea #3**
+*Escenario:* Tienes un plan para esta tarde y no sabes a dónde ir.
+*Instrucción:* Usa el chat de Ferv para pedirle una recomendación de lugar para pasar la tarde con amigos.
+
+**Preguntas posteriores**
+1. ¿La recomendación que recibiste te pareció útil y relevante?
+2. ¿Sentiste que el chat entendió lo que buscabas?
+
+**Criterios de evaluación**
+- 3 de 5 usuarios obtienen una recomendación sin abandonar el flujo.
+- 3 de 5 usuarios califican la recomendación como relevante (pregunta directa post-tarea).
+
+---
+
+#### Hipótesis #4 — Percepción de los elementos clave de navegación
+
+Si los botones y accesos principales (agregar lugar, abrir chat, ver mapa) tienen una jerarquía visual clara, los usuarios los identificarán sin necesidad de exploración extensa, reduciéndose los errores de navegación.
+
+**Criterios de evaluación**
+- 3 de 5 usuarios acceden a las funciones principales sin hacer clic en elementos incorrectos.
+- 3 de 5 usuarios identifican el botón de agregar lugar y el acceso al chat dentro de los primeros 5 elementos con los que interactúan.
+
+---
+
+#### Hipótesis #5 — Satisfacción general con la experiencia
+
+Si la usabilidad general de Ferv es adecuada, los usuarios reportarán una experiencia sin incomodidades mayores, obteniendo un puntaje SUS ≥ 68%.
+
+**Criterios de evaluación**
+- El puntaje promedio del cuestionario SUS es ≥ 68%.
+
+---
+
+### Cuestionario SUS (System Usability Scale)
+
+Aplicado al finalizar la sesión. Los participantes califican cada afirmación en una escala de 1 (Totalmente en desacuerdo) a 5 (Totalmente de acuerdo):
+
+1. Me gustaría usar esta aplicación con frecuencia.
+2. Encontré la aplicación innecesariamente compleja. *(Inversa)*
+3. Consideré que la aplicación era fácil de usar.
+4. Necesité ayuda de alguien para usar la aplicación. *(Inversa)*
+5. Las funciones de la aplicación estaban bien integradas.
+6. Me pareció que la aplicación tenía demasiada inconsistencia. *(Inversa)*
+7. Aprendí a usar la aplicación rápidamente.
+8. Encontré la aplicación engorrosa de usar. *(Inversa)*
+9. Me sentí seguro usando la aplicación.
+10. Necesité aprender muchas cosas nuevas antes de poder usar la aplicación. *(Inversa)*
+
+> Un puntaje SUS ≥ 68 indica una experiencia positiva.
