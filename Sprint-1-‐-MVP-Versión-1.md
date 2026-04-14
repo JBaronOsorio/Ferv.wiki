@@ -299,10 +299,138 @@ Ferv ofrece cuatro componentes principales:
 
 ![Propuesta_de_valor_FERV](https://github.com/user-attachments/assets/ba2be6e9-5c22-4d17-992e-b9cd729e1eaa)
 
+---
+
+
+## 6. Calidad del Software
+### Estándares de nombramiento
+ 
+El proyecto sigue las convenciones oficiales de Python y Django, referenciadas en [PEP 8](https://peps.python.org/pep-0008/) y la [guía de estilo de Django](https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/coding-style/).
+ 
+| Elemento | Convención | Ejemplo |
+|----------|------------|---------|
+| Variables y funciones | `snake_case` | `user_profile`, `get_recommendations()` |
+| Clases | `PascalCase` | `UserProfile`, `PlaceNode` |
+| Constantes | `UPPER_SNAKE_CASE` | `MAX_RESULTS = 10` |
+| Archivos y módulos | `snake_case` | `user_views.py`, `place_serializer.py` |
+| Apps Django | `snake_case` en singular | `user`, `place`, `graph` |
+| URLs | `kebab-case` | `/api/user-profile/` |
+| Modelos Django | `PascalCase` singular | `class Place(models.Model)` |
+| Variables de template | `snake_case` | `{{ user_name }}` |
+ 
+**Justificación:** PEP 8 es el estándar oficial de la comunidad Python. Django sigue PEP 8 en su código fuente, por lo que adoptarlo garantiza coherencia entre el framework y el código del proyecto.
+ 
+---
+ 
+### Análisis estático de código
+ 
+#### Herramienta principal: Flake8
+ 
+**Justificación:** Flake8 es el linter más adoptado en proyectos Django. Verifica cumplimiento de PEP 8, errores de sintaxis y código no utilizado. Tiene soporte amplio en la comunidad y se integra fácilmente con CI.
+ 
+**Configuración** (archivo `.flake8` en la raíz del proyecto):
+```ini
+[flake8]
+max-line-length = 100
+exclude =
+    .git,
+    __pycache__,
+    migrations,
+    venv
+per-file-ignores =
+    __init__.py:F401
+```
+ 
+#### Formateador: Black
+ 
+**Justificación:** Black es un formateador de código opinionado que elimina debates sobre estilo. Su configuración mínima reduce fricción en el equipo y es compatible con Flake8.
+ 
+**Configuración** (en `pyproject.toml`):
+```toml
+[tool.black]
+line-length = 100
+target-version = ['py311']
+exclude = '''
+/(
+    migrations
+  | venv
+)/
+'''
+```
+ 
+#### Uso combinado
+ 
+Black formatea el código automáticamente y Flake8 verifica que se cumplan las reglas. Los estándares de nombramiento son enforced por Flake8 (nombres de variables, clases y funciones se verifican mediante plugins como `pep8-naming`).
+ 
+---
+ 
+### Branching Strategy
+ 
+El proyecto usa **GitHub Flow** por su simplicidad y adecuación a equipos pequeños con entregas continuas.
+ 
+**Reglas:**
+- `main` → código en producción. Solo recibe merges desde PRs aprobados.
+- `develop` → rama de integración. Todas las features se mergean aquí primero.
+- `feature/[nombre-descriptivo]` → una rama por historia de usuario o tarea técnica.
+- `bugfix/[nombre-descriptivo]` → ramas para corrección de bugs reportados.
+ 
+**Convención de nombres de rama:**
+```
+feature/hu01-agregar-lugares
+feature/hu06-registro-login
+bugfix/fix-token-refresh
+```
+ 
+**Pull Requests:**
+- Requieren al menos 1 aprobación de un compañero antes de mergear.
+- El pipeline de CI debe estar en verde.
+- Se asocian al issue correspondiente en el Project Board.
+ 
+---
+ 
+### Pipeline de Integración Continua
+ 
+El proyecto usa **GitHub Actions** para automatizar el proceso de calidad en cada PR.
+ 
+El pipeline ejecuta en orden:
+1. Instalación de dependencias
+2. Black (verificación de formato)
+3. Flake8 (análisis estático)
+4. Tests unitarios con pytest
+ 
+Un PR no puede mergearse a `develop` si el pipeline no está en verde.
+ 
+```yaml
+# .github/workflows/ci.yml
+name: CI
+ 
+on:
+  pull_request:
+    branches: [develop, main]
+ 
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Check formatting with Black
+        run: black --check .
+      - name: Lint with Flake8
+        run: flake8 .
+      - name: Run tests
+        run: pytest
+```
+ 
 
 ---
 
-## 6. Pruebas Funcionales
+## 7. Pruebas Funcionales
 
 ### Casos de prueba — HU06 · Registro e inicio de sesión
 
