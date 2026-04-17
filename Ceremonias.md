@@ -1,4 +1,6 @@
 # Weeklys
+
+
 ## Weekly desarrollo 1 7/2/2026
 ### Objetivos: 
 - Finalizar la elicitación de requisitos, historias de usuario y backlog
@@ -61,30 +63,44 @@ Asimismo, se revisó la retroalimentación recibida del Sprint 1, identificando 
 Finalmente, se definieron y aclararon los roles y responsabilidades de cada integrante, con el fin de mejorar la coordinación, distribución de tareas y cumplimiento de los objetivos planteados para el desarrollo del MVP.
 
 
-## Weekly previo Sprint 1 - 04/03/2026
+
+# Sprint 2
+
+## Weekly planeación Sprint 2 - 19/03/2026
+
 ### Objetivos:
 
-* Revisar avances realizados en las tareas pertinentes de cada uno
-* Expresar limitantes de desarrollo 
-* Aclarar dudas respecto al MVP a desarrollar 
+- Dar inicio al Sprint 2
+- Revisar compromisos pendientes del Sprint 1
+- Definir tareas y responsabilidades para el nuevo Sprint
+- Alinear el enfoque de desarrollo según retroalimentación recibida
 
-### **Acta de desarrollo:** 
+### **Acta de desarrollo:**
 
-La reunión se realizó de forma virtual y estuvo enfocada en revisar el progreso de las tareas que se habían acordado en la reunión anterior. Cada integrante compartió los avances que había realizado en las actividades asignadas para el desarrollo del MVP del Sprint 1.
+La reunión se realizó de manera presencial, aprovechando el encuentro posterior a la sustentación del Sprint 1. Durante este espacio, el equipo se enfocó en revisar los compromisos que habían quedado pendientes del sprint anterior, con el fin de asegurar su correcta finalización o redefinición dentro del nuevo ciclo de trabajo.
 
-Durante la reunión también se comentaron algunas limitantes y dificultades que surgieron durante el proceso de desarrollo, principalmente relacionadas con la implementación de ciertas funcionalidades y la integración de algunos componentes del sistema. Esto permitió que el equipo discutiera posibles soluciones y compartiera ideas para continuar avanzando.
+Asimismo, se discutieron los aspectos a mejorar identificados durante la sustentación, lo que permitió ajustar el enfoque del proyecto y establecer prioridades más claras para el Sprint 2. Cada integrante participó en la planificación de las nuevas tareas, definiendo responsabilidades y tiempos estimados para su desarrollo.
 
-Adicionalmente, se aprovecharon estos espacios para aclarar algunas dudas sobre el alcance del MVP y validar que los avances realizados estuvieran alineados con los objetivos del Sprint.
-
-### Evidencia:
-
-<img width="1600" height="900" alt="imagen" src="https://github.com/user-attachments/assets/d1027edf-fe52-4ea0-9578-98086e50b919" />
+Finalmente, se establecieron acuerdos sobre la continuidad del desarrollo del MVP, asegurando que todos los miembros del equipo tuvieran claridad sobre los objetivos y entregables esperados para este nuevo sprint.
 
 
 
-## Weekly previo Sprint 1 - 17/03/2026
+## Weekly desarrollo sprint 2 - 24/03/2026
+
 ### Objetivos:
+* Revisar avances de las tareas asignadas
+* Identificar dificultades durante el desarrollo
+* Definir el camino a seguir en el Sprint 2 durante la semana de receso
 
 
-### **Acta de desarrollo:** 
+### Acta de desarrollo:
 
+La reunión se realizó con el objetivo de hacer seguimiento a los avances del Sprint 2. Cada integrante compartió el progreso en las tareas asignadas, permitiendo tener una visión general del estado actual del desarrollo del MVP.
+
+Durante el espacio se identificaron algunas dificultades relacionadas con la implementación de ciertas funcionalidades, lo que llevó al equipo a discutir posibles soluciones y ajustes en el enfoque de trabajo. Esto permitió reorganizar prioridades y optimizar el desarrollo de las actividades pendientes.
+
+Finalmente, se definió el camino a seguir para continuar con el Sprint 2, estableciendo acuerdos sobre las próximas tareas a realizar durante la semana de receso y asegurando que todos los integrantes estuvieran alineados con los objetivos planteados.
+
+
+
+## Weekly revisiones de faltantes para entrega Sprint 2 - 17/04/2026
