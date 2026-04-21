@@ -106,23 +106,23 @@ Estimación del costo total para desarrollar y llevar el producto al mercado.
 | Rubro | Unidad | Costo unitario | Cantidad | Subtotal |
 |-------|--------|---------------|----------|---------|
 | **Personal** | | | | |
-| Desarrollador (hora) | Hora | $22.000 COP | Por definir | Por definir |
-| Product Owner (hora) | Hora | $150.000 COP | Por definir | Por definir |
-| Diseñador UX/UI (hora) | Hora | $22.000 COP | Por definir | Por definir |
+| Desarrollador (hora) | Hora | $22.000 COP | 232 hrs | $5.104.000 |
+| Product Owner (hora) | Hora | $150.000 COP | 5 hrs | $750.000 |
+| Diseñador UX/UI (hora) | Hora | $22.000 COP | ~20 hrs | $440.000 |
 | **Equipos** | | | | |
 | Computadores (ya disponibles) | Unidad | $0 | 3 | $0 |
 | **Licencias y activos digitales** | | | | |
-| APIs externas (LLM, mapas, etc.) | Mes | ~$50 USD | Por definir | Por definir |
+| APIs externas (LLM, mapas, etc.) | Mes | ~$50 USD (~$200.000) | 3 meses | $600.000 |
 | **Infraestructura cloud** | | | | |
-| Servidor (AWS/GCP según consumo) | Mes | Por definir (ver calculadora) | Por definir | Por definir |
-| Base de datos vectorial | Mes | Por definir | Por definir | Por definir |
+| Servidor AWS/GCP | Mes | ~$80 USD (~$320.000) | 3 meses | $960.000 |
+| Base de datos vectorial (Pinecone/Weaviate) | Mes | ~$25 USD (~$100.000) | 3 meses | $300.000 |
 | **Pruebas con usuarios** | | | | |
-| Refrigerios sesiones de prueba | Sesión | ~$200.000 COP | Por definir | Por definir |
+| Refrigerios sesiones de prueba | Sesión | $200.000 COP | 2 sesiones | $400.000 |
 | **Registro de propiedad intelectual** | | | | |
-| Registro de marca | Global | Por definir | 1 | Por definir |
+| Registro de marca | Global | ~$1.500.000 COP | 1 | $1.500.000 |
 | **Publicidad** | | | | |
-| Marketing inicial (redes, lanzamiento) | Global | Por definir | — | Por definir |
-| **TOTAL** | | | | **Por definir** |
+| Marketing inicial (redes, lanzamiento) | Global | ~$500.000 COP | 1 | $500.000 |
+| **TOTAL** | | | | **$10.554.000 COP** |
 
 > 📌 Referencia para costos de infraestructura: [[AWS Pricing Calculator](https://calculator.aws/#/)](https://calculator.aws/#/)
 
