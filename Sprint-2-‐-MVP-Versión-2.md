@@ -1,11 +1,11 @@
 ## Tabla de contenidos
 1. [Sprint Goal](#1-sprint-goal)
 2. [Sprint Planning](#2-sprint-planning)
-3. [Infraestructura técnica](#4-infraestructura-técnica)
-4. [Caso de Negocio — Segunda versión](#5-caso-de-negocio--segunda-versión)
-5. [Calidad del Software](#6-calidad-del-software)
-6. [Pruebas Automáticas de Software](#7-pruebas-automáticas-de-software)
-7. [Protocolo de Pruebas de Usabilidad](#8-protocolo-de-pruebas-de-usabilidad)
+3. [Infraestructura técnica](#3-infraestructura-técnica)
+4. [Caso de Negocio — Segunda versión](#4-caso-de-negocio--segunda-versión)
+5. [Calidad del Software](#5-calidad-del-software)
+6. [Pruebas Automáticas de Software](#6-pruebas-automáticas-de-software)
+7. [Protocolo de Pruebas de Usabilidad](#7-protocolo-de-pruebas-de-usabilidad)
 
 ---
 
