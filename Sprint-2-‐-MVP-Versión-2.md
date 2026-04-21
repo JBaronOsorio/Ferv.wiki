@@ -112,9 +112,9 @@ Estimación del costo total para desarrollar y llevar el producto al mercado.
 | **Equipos** | | | | |
 | Computadores (ya disponibles) | Unidad | $0 | 3 | $0 |
 | **Licencias y activos digitales** | | | | |
-| APIs externas (LLM, mapas, etc.) | Mes | ~$50 USD (~$200.000) | 3 meses | $600.000 |
+| APIs externas (LLM, mapas, etc.) | Mes | ~$50 USD ($200.000) | 3 meses | $600.000 |
 | **Infraestructura cloud** | | | | |
-| Servidor AWS/GCP | Mes | ~$80 USD (~$320.000) | 3 meses | $960.000 |
+| Servidor AWS/GCP | Mes | ~$80 USD ($320.000) | 3 meses | $960.000 |
 | Base de datos vectorial (Pinecone/Weaviate) | Mes | ~$25 USD (~$100.000) | 3 meses | $300.000 |
 | **Pruebas con usuarios** | | | | |
 | Refrigerios sesiones de prueba | Sesión | $200.000 COP | 2 sesiones | $400.000 |
