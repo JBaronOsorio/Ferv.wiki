@@ -103,66 +103,70 @@ Una historia de usuario se considera terminada cuando:
 
 Estimación del costo total para desarrollar y llevar el producto al mercado.
 
-| Rubro | Unidad | Costo unitario | Cantidad | Subtotal |
-|-------|--------|---------------|----------|---------|
-| **Personal** | | | | |
-| Desarrollador (hora) | Hora | $22.000 COP | 232 hrs | $5.104.000 |
-| Product Owner (hora) | Hora | $150.000 COP | 5 hrs | $750.000 |
-| Diseñador UX/UI (hora) | Hora | $22.000 COP | ~20 hrs | $440.000 |
-| **Equipos** | | | | |
-| Computadores (ya disponibles) | Unidad | $0 | 3 | $0 |
-| **Licencias y activos digitales** | | | | |
-| APIs externas (LLM, mapas, etc.) | Mes | ~$50 USD ($200.000) | 3 meses | $600.000 |
-| **Infraestructura cloud** | | | | |
-| Servidor AWS/GCP | Mes | ~$80 USD ($320.000) | 3 meses | $960.000 |
-| Base de datos vectorial (Pinecone/Weaviate) | Mes | ~$25 USD (~$100.000) | 3 meses | $300.000 |
-| **Pruebas con usuarios** | | | | |
-| Refrigerios sesiones de prueba | Sesión | $200.000 COP | 2 sesiones | $400.000 |
-| **Registro de propiedad intelectual** | | | | |
-| Registro de marca | Global | ~$1.500.000 COP | 1 | $1.500.000 |
-| **Publicidad** | | | | |
-| Marketing inicial (redes, lanzamiento) | Global | ~$500.000 COP | 1 | $500.000 |
-| **TOTAL** | | | | **$10.554.000 COP** |
+| Rubro | Unidad | Costo unitario | Cantidad | Subtotal COP | Subtotal USD |
+|-------|--------|---------------|----------|-------------|-------------|
+| **Personal** | | | | | |
+| Desarrollador (hora) | Hora | $22.000 COP / $5.5 USD | 212 hrs | $5.104.000 | $1.276 |
+| Product Owner (hora) | Hora | $150.000 COP / $37.5 USD | 5 hrs | $750.000 | $187.5 |
+| Diseñador UX/UI (hora) | Hora | $22.000 COP / $5.5 USD | 20 hrs | $440.000 | $110 |
+| **Equipos** | | | | | |
+| Computadores (ya disponibles) | Unidad | $0 | 3 | $0 | $0 |
+| **Licencias y activos digitales** | | | | | |
+| API LLM (Gemini/OpenAI) | Mes | $200.000 COP / $50 USD | 3 meses | $600.000 | $150 |
+| **Infraestructura cloud** | | | | | |
+| Servidor AWS EC2 | Mes | $49.000 COP / $12.26 USD | 3 meses | $147.000 | $36.78 |
+| Base de datos RDS MySQL | Mes | $368.000 COP / $91.98 USD | 3 meses | $1.104.000 | $275.94 |
+| Almacenamiento S3 | Mes | $1.600 COP / $0.41 USD | 3 meses | $4.800 | $1.23 |
+| Base de datos vectorial (Pinecone) | Mes | $100.000 COP / $25 USD | 3 meses | $300.000 | $75 |
+| **Pruebas con usuarios** | | | | | |
+| Refrigerios sesiones de prueba | Sesión | $200.000 COP / $50 USD | 2 sesiones | $400.000 | $100 |
+| **Registro de propiedad intelectual** | | | | | |
+| Registro de marca | Global | $1.500.000 COP / $375 USD | 1 | $1.500.000 | $375 |
+| **Publicidad** | | | | | |
+| Marketing inicial (redes, lanzamiento) | Global | $500.000 COP / $125 USD | 1 | $500.000 | $125 |
+| **TOTAL** | | | | **$10.849.800 COP** | **$2.712 USD** |
 
 > 📌 Referencia para costos de infraestructura: [[AWS Pricing Calculator](https://calculator.aws/#/)](https://calculator.aws/#/)
 
 #### Presupuesto de Operación
 
 ##### Costos Fijos (mensuales)
-| Rubro | Valor mensual |
-|-------|--------------|
-| Infraestructura cloud (servidor base) | ~$320.000 COP (~$80 USD) |
-| Base de datos vectorial (Pinecone free tier / Weaviate) | ~$100.000 COP (~$25 USD) |
-| API LLM (cuota mínima OpenAI/Gemini) | ~$200.000 COP (~$50 USD) |
-| Dominio web | ~$12.000 COP (~$3 USD/mes) |
-| **Total costos fijos** | **~$632.000 COP/mes** |
+
+
+| Rubro | Valor mensual COP | Valor mensual USD |
+|-------|------------------|------------------|
+| Servidor AWS EC2 (t3.small) | ~$49.000 | ~$12.26 |
+| Base de datos RDS MySQL (db.t3.small) | ~$368.000 | ~$91.98 |
+| Almacenamiento S3 | ~$1.600 | ~$0.41 |
+| API LLM (Gemini/OpenAI cuota mínima) | ~$200.000 | ~$50 |
+| Base de datos vectorial (Pinecone) | ~$100.000 | ~$25 |
+| Dominio web | ~$12.000 | ~$3 |
+| **Total costos fijos** | **~$730.600** | **~$182.65** |
 
 
 ##### Costos Variables (por usuario o transacción)
 
 
-| Rubro | Valor por unidad o cliente |
-|-------|--------------------------|
-| Tokens LLM por sesión de chat (~500 tokens promedio) | ~$80 COP por sesión |
-| Almacenamiento adicional por usuario (vectores + perfil) | ~$20 COP por usuario/mes |
-| **Total costos variables** | **~$100 COP por usuario activo/mes** |
+| Rubro | Valor por usuario/mes COP | Valor por usuario/mes USD |
+|-------|--------------------------|--------------------------|
+| Tokens LLM por sesión de chat (~500 tokens promedio) | ~$80 COP | ~$0.02 |
+| Almacenamiento adicional por usuario (vectores + perfil) | ~$20 COP | ~$0.005 |
+| **Total costos variables** | **~$100 COP/usuario** | **~$0.025/usuario** |
 
 
 #### Proyecciones Financieras
 
-Proyección de 12 meses desde el lanzamiento oficial.
+| Mes | Usuarios activos | Ingresos COP | Ingresos USD | Costos COP | Costos USD | Flujo de caja COP | Flujo de caja USD |
+|-----|-----------------|-------------|-------------|-----------|-----------|------------------|------------------|
+| 1 | 50 | $0 | $0 | ~$735.000 | ~$183.75 | -$735.000 | -$183.75 |
+| 2 | 150 | $0 | $0 | ~$745.000 | ~$186.25 | -$745.000 | -$186.25 |
+| 3 | 300 | $0 | $0 | ~$760.000 | ~$190 | -$760.000 | -$190 |
+| 6 | 800 | ~$1.200.000 | ~$300 | ~$810.000 | ~$202.50 | +$390.000 | +$97.50 |
+| 12 | 2.000 | ~$3.000.000 | ~$750 | ~$930.000 | ~$232.50 | +$2.070.000 | +$517.50 |
 
-| Mes | Usuarios activos | Ingresos estimados | Costos estimados | Flujo de caja |
-|-----|-----------------|-------------------|-----------------|--------------|
-| 1   | 50              | $0                | ~$637.000        | -$637.000    |
-| 2   | 150             | $0                | ~$647.000        | -$647.000    |
-| 3   | 300             | $0                | ~$662.000        | -$662.000    |
-| 6   | 800             | ~$1.200.000       | ~$712.000        | +$488.000    |
-| 12  | 2.000           | ~$3.000.000       | ~$832.000        | +$2.168.000  |
+**Burn rate:** ~$745.000 COP/mes (~$186 USD) durante los primeros 3 meses
+**Runway:** Con $10.849.800 COP del presupuesto inicial → ~14 meses de operación
 
-
-**Burn rate:** ~$650.000 COP/mes (primeros 3 meses)
-**Runway:** Con $10.554.000 del presupuesto inicial → ~16 meses de operación
 
 #### Necesidades de financiamiento
 
@@ -179,20 +183,30 @@ Proyección de 12 meses desde el lanzamiento oficial.
 | R01 | Cold start del sistema de recomendación | Sin datos previos del usuario, las recomendaciones iniciales son genéricas y poco personalizadas, lo que puede generar una mala primera impresión. |
 | R02 | Resistencia del usuario a la complejidad de la app | Los usuarios pueden percibir la plataforma como compleja si el onboarding no es suficientemente guiado, resultando en abandono temprano. |
 | R03 | Delimitación incorrecta de la IA | El LLM puede generar recomendaciones fuera del contexto de Ferv o respuestas inapropiadas si los prompts no están bien acotados. |
-| R04 | Cambio drástico en las dependencias de software | Actualizaciones incompatibles en librerías clave (LLM API, base de datos vectorial, librería de mapas) pueden romper funcionalidades críticas. |
+| R04 | Cambio drástico en las dependencias de software | Actualizaciones incompatibles en librerías clave (LLM API, pgvector, sentence-transformers, D3.js) pueden romper funcionalidades críticas. |
 | R05 | Cambio mayor en la interfaz | Rediseños significativos de la UI en etapas avanzadas implican alto costo de re-implementación y re-pruebas. |
-| R06 | Aumento drástico en costos de APIs externas | Cambios en los modelos de precios de APIs de LLM o mapas pueden hacer inviable el modelo de costos actual. |
+| R06 | Aumento drástico en costos de APIs externas | Cambios en los modelos de precios de Gemini u otras APIs pueden hacer inviable el modelo de costos actual. |
 | R07 | Falta de datos de lugares suficientes | Un dataset insuficiente o de baja calidad limita la capacidad del sistema de recomendación para generar sugerencias relevantes. |
+| R08 | Resultados irrelevantes del motor RAG | Los embeddings mal calibrados retornan lugares poco relacionados con la consulta del usuario, degradando la experiencia de recomendación. |
+| R09 | Latencia alta en consultas con pgvector | Las búsquedas por similitud semántica presentan tiempos de respuesta inaceptables a medida que crece el volumen de datos. |
+| R10 | Incumplimiento de normativa de privacidad | El almacenamiento de preferencias y ubicación de usuarios puede incumplir la Ley 1581 de Colombia (habeas data y protección de datos personales). |
+| R11 | Abandono del equipo | La salida de un integrante durante el desarrollo afecta el ritmo y la continuidad del proyecto, dado que el equipo es de solo 3 personas. |
+| R12 | Baja adopción inicial | Los usuarios no completan el onboarding o no regresan tras la primera sesión si las recomendaciones iniciales no son suficientemente relevantes. |
+| R13 | Falla o cambio en la API de Gemini | Cambios en la disponibilidad o en los modelos de Gemini 1.5 Flash pueden interrumpir la generación de conexiones (edges) del grafo de recomendación. |
+
+---
 
 #### Matriz de Probabilidad e Impacto
 
 |  | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
 |--|-------------|---------|---------|---------|-------------|
 | **Seguro** | | | | | |
-| **Muy probable** | | R04 | R05 | R01, R03 | |
-| **Posible** | | R06 | R02 | R07 | |
-| **Poco probable** | | | | | |
+| **Muy probable** | | | R04 | R05, R08 | |
+| **Posible** | | R06, R13 | R02, R09 | R07, R12 | |
+| **Poco probable** | | | R03, R11 | R01, R10 | |
 | **Raro** | | | | | |
+
+---
 
 #### Matriz RACI — Gestión de Riesgos
 
@@ -204,17 +218,25 @@ Proyección de 12 meses desde el lanzamiento oficial.
 | 4. Monitorear riesgos en cada sprint | I | R | C | I |
 | 5. Ejecutar estrategias de mitigación | A | R | R | I |
 
+---
+
 #### Estrategias de Mitigación
 
 | Código | Riesgo | Estrategia |
 |--------|--------|-----------|
-| R01 | Cold start | Implementar onboarding con cuestionario de gustos (HU05) para recopilar preferencias antes de la primera recomendación. |
-| R02 | Resistencia a la complejidad | Diseñar un flujo de onboarding guiado y progresivo. Validar con pruebas de usabilidad en Sprint 3. |
+| R01 | Cold start | Implementar onboarding con cuestionario de gustos (HU05) para recopilar preferencias antes de la primera recomendación. Usar las preferencias declaradas como filtro inicial del RAG hasta acumular historial. |
+| R02 | Resistencia a la complejidad | Diseñar un flujo de onboarding guiado y progresivo. Validar con pruebas de usabilidad en Sprint 3 (ver Protocolo). |
 | R03 | Delimitación de la IA | Definir prompts con restricciones explícitas de dominio. Investigar DSPy y Pydantic (SPK-03) para estructurar y validar outputs del LLM. |
-| R04 | Dependencias de software | Usar versionado explícito de dependencias. Ejecutar pruebas automáticas en cada PR para detectar incompatibilidades temprano. |
+| R04 | Dependencias de software | Usar versionado explícito en `requirements.txt`. Ejecutar pruebas automáticas en cada PR para detectar incompatibilidades temprano. |
 | R05 | Cambio mayor en interfaz | Establecer un sistema de diseño desde el Sprint 1 y validar con usuarios antes de implementar cambios grandes. |
 | R06 | Costos de APIs | Monitorear consumo mensual. Evaluar alternativas open source o modelos locales si los costos escalan. |
-| R07 | Datos insuficientes | Diversificar fuentes de datos (scraping, APIs públicas, carga manual). Priorizar calidad sobre cantidad en el dataset inicial. |
+| R07 | Datos insuficientes | Diversificar fuentes de datos (scripts de recolección, APIs públicas). Priorizar calidad editorial sobre cantidad en el dataset inicial. |
+| R08 | RAG irrelevante | Evaluar la calidad de los embeddings con consultas de prueba representativas. Considerar fine-tuning del modelo de embeddings o cambio de modelo si los resultados son consistentemente pobres. |
+| R09 | Latencia en pgvector | Crear índice IVFFLAT o HNSW en la columna de embeddings. Limitar `top_k` por defecto y paginar resultados si el dataset crece. |
+| R10 | Normativa de privacidad | Incluir política de privacidad en el onboarding. Solicitar consentimiento explícito antes de almacenar preferencias. Consultar la Ley 1581 y el Decreto 1377 de Colombia. |
+| R11 | Abandono del equipo | Mantener documentación técnica actualizada en la wiki. Distribuir el conocimiento entre los integrantes mediante revisiones cruzadas de código (pull requests). |
+| R12 | Baja adopción inicial | Priorizar la relevancia de las primeras recomendaciones usando las preferencias del onboarding (HU05). Medir tasa de retorno como métrica de éxito desde el Sprint 3. |
+| R13 | Falla en API de Gemini | Implementar manejo de errores con fallback: si Gemini falla, retornar el grafo sin edges en lugar de un error 500. Monitorear el estado de la API. |
 
 ---
 
@@ -266,29 +288,7 @@ Proyección de 12 meses desde el lanzamiento oficial.
 |----|-------------------|--------------|-------|--------------------|--------|
 | CP-HU10-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
 
----
 
-### Casos de prueba — HU11 · Recomendaciones exploratorias
-
-| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
-|----|-------------------|--------------|-------|--------------------|--------|
-| CP-HU11-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
-
----
-
-### Casos de prueba — HU12 · Estadísticas de usuario
-
-| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
-|----|-------------------|--------------|-------|--------------------|--------|
-| CP-HU12-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
-
----
-
-### Casos de prueba — HU13 · Favoritos
-
-| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
-|----|-------------------|--------------|-------|--------------------|--------|
-| CP-HU13-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
 
 ---
 
@@ -307,16 +307,16 @@ Los bugs encontrados durante la ejecución de pruebas se registran como issues e
 ### Estrategia de pruebas
 
 | Funcionalidad | Tipo de prueba | Justificación |
-|--------------|---------------|--------------|
-| HU02 — Chat de recomendación (happy path) | Integración | [Por definir] |
-| HU02 — Chat de recomendación (flujo alternativo) | Integración | [Por definir] |
-| HU05 — Perfil de gustos (happy path) | Unitaria | [Por definir] |
-| HU05 — Perfil de gustos (flujo alternativo) | Unitaria | [Por definir] |
-| HU09 — Eliminar nodo (happy path) | Unitaria | [Por definir] |
-| HU09 — Eliminar nodo (flujo alternativo) | Unitaria | [Por definir] |
-| HU13 — Favoritos (happy path) | Unitaria | [Por definir] |
-| HU13 — Favoritos (flujo alternativo) | Unitaria | [Por definir] |
-| Flujo completo: registro → perfil → agregar lugar → recomendación | E2E | [Por definir] |
+|--------------|----------------|---------------|
+| HU05 — Perfil de gustos (happy path) | Unitaria | Verifica que el modelo FervUser guarda correctamente las preferencias sin depender de otros componentes |
+| HU05 — Perfil de gustos (flujo alternativo) | Unitaria | Verifica que el sistema rechaza un perfil sin preferencias seleccionadas |
+| HU09 — Eliminar nodo (happy path) | Unitaria | Verifica que el endpoint elimina el UserNode correcto y no afecta otros nodos del usuario |
+| HU09 — Eliminar nodo (flujo alternativo) | Unitaria | Verifica que un nodo inexistente retorna 404 sin romper el estado del mapa |
+| HU02 — Chat de recomendación (happy path) | Integración | Verifica el flujo completo desde la consulta hasta la respuesta del RAG con Gemini |
+| HU02 — Chat de recomendación (flujo alternativo) | Integración | Verifica que el sistema responde correctamente cuando Gemini no está disponible |
+| Flujo completo: registro → perfil → agregar lugar → recomendación | E2E | Verifica que el flujo principal del usuario funciona de extremo a extremo sin interrupciones |
+
+
 
 > Todas las funcionalidades entregadas tienen al menos dos pruebas automáticas: una para el happy path y otra para un flujo alternativo.
 
