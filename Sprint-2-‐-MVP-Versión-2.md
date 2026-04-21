@@ -129,37 +129,40 @@ Estimación del costo total para desarrollar y llevar el producto al mercado.
 #### Presupuesto de Operación
 
 ##### Costos Fijos (mensuales)
-
 | Rubro | Valor mensual |
 |-------|--------------|
-| Infraestructura cloud (servidor base) | Por definir |
-| Base de datos vectorial | Por definir |
-| API LLM (cuota mínima) | Por definir |
-| Dominio web | Por definir |
-| **Total costos fijos** | **Por definir** |
+| Infraestructura cloud (servidor base) | ~$320.000 COP (~$80 USD) |
+| Base de datos vectorial (Pinecone free tier / Weaviate) | ~$100.000 COP (~$25 USD) |
+| API LLM (cuota mínima OpenAI/Gemini) | ~$200.000 COP (~$50 USD) |
+| Dominio web | ~$12.000 COP (~$3 USD/mes) |
+| **Total costos fijos** | **~$632.000 COP/mes** |
+
 
 ##### Costos Variables (por usuario o transacción)
 
+
 | Rubro | Valor por unidad o cliente |
 |-------|--------------------------|
-| Tokens LLM por sesión de chat | Por definir |
-| Almacenamiento adicional por usuario | Por definir |
-| **Total costos variables** | **Por definir** |
+| Tokens LLM por sesión de chat (~500 tokens promedio) | ~$80 COP por sesión |
+| Almacenamiento adicional por usuario (vectores + perfil) | ~$20 COP por usuario/mes |
+| **Total costos variables** | **~$100 COP por usuario activo/mes** |
+
 
 #### Proyecciones Financieras
 
 Proyección de 12 meses desde el lanzamiento oficial.
 
-| Mes | Usuarios activos esperados | Ingresos estimados | Costos estimados | Flujo de caja |
-|-----|--------------------------|-------------------|-----------------|--------------|
-| 1 | Por definir | Por definir | Por definir | Por definir |
-| 2 | Por definir | Por definir | Por definir | Por definir |
-| 3 | Por definir | Por definir | Por definir | Por definir |
-| 6 | Por definir | Por definir | Por definir | Por definir |
-| 12 | Por definir | Por definir | Por definir | Por definir |
+| Mes | Usuarios activos | Ingresos estimados | Costos estimados | Flujo de caja |
+|-----|-----------------|-------------------|-----------------|--------------|
+| 1   | 50              | $0                | ~$637.000        | -$637.000    |
+| 2   | 150             | $0                | ~$647.000        | -$647.000    |
+| 3   | 300             | $0                | ~$662.000        | -$662.000    |
+| 6   | 800             | ~$1.200.000       | ~$712.000        | +$488.000    |
+| 12  | 2.000           | ~$3.000.000       | ~$832.000        | +$2.168.000  |
 
-**Burn rate:** [Egresos operativos − ingresos — Por definir]
-**Runway:** [Meses de caja disponible — Por definir]
+
+**Burn rate:** ~$650.000 COP/mes (primeros 3 meses)
+**Runway:** Con $10.554.000 del presupuesto inicial → ~16 meses de operación
 
 #### Necesidades de financiamiento
 
