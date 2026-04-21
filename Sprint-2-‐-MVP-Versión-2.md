@@ -107,8 +107,8 @@ Estimación del costo total para desarrollar y llevar el producto al mercado.
 |-------|--------|---------------|----------|---------|
 | **Personal** | | | | |
 | Desarrollador (hora) | Hora | $22.000 COP | Por definir | Por definir |
-| Product Owner (hora) | Hora | Por definir | Por definir | Por definir |
-| Diseñador UX/UI (hora) | Hora | Por definir | Por definir | Por definir |
+| Product Owner (hora) | Hora | $150.000 COP | Por definir | Por definir |
+| Diseñador UX/UI (hora) | Hora | $22.000 COP | Por definir | Por definir |
 | **Equipos** | | | | |
 | Computadores (ya disponibles) | Unidad | $0 | 3 | $0 |
 | **Licencias y activos digitales** | | | | |
