@@ -334,40 +334,39 @@ Evaluar la usabilidad de la aplicación web Ferv para garantizar una experiencia
 
 ### Logística de la prueba
 
-**Lugar:** Por definir
-**Fecha:** Sprint 3 (por definir)
-**Duración estimada:** Por definir
+**Lugar:** Universidad EAFIT — sala de cómputo o sala de reuniones disponible para el equipo  
+**Fecha:** Primera semana de mayo de 2026 (antes del cierre del Sprint 3 el 12 de mayo)  
+**Duración estimada:** 45 minutos por sesión (5 minutos de contextualización, 25 minutos de tareas, 10 minutos de cuestionario SUS, 5 minutos de preguntas abiertas finales)
 
 **Personas:**
-- 1 moderador: guía la prueba, proporciona instrucciones y toma notas.
-- 1 observador: registra métricas y comportamientos del usuario.
-- 5 usuarios de prueba: perfiles del círculo social y académico del equipo (amigos, familiares, conocidos y potencialmente un profesor).
+- 1 moderador: guía la prueba, proporciona instrucciones y toma notas
+- 1 observador: registra métricas y comportamientos del usuario
+- 10 usuarios de prueba: perfiles del círculo social y académico del equipo (amigos, familiares, conocidos y potencialmente un profesor)
 
 **Equipos:**
-- 1 computador con la aplicación desplegada
-- Cronómetro
-- Software de grabación de sesiones (por definir)
+- 1 computador con la aplicación desplegada y acceso a internet
+- Cronómetro (puede ser el del celular)
+- OBS Studio para grabación de pantalla y audio (gratuito, sin límite de tiempo)
+- Hoja de registro de observaciones por sesión
 
 ---
 
 ### Flujo de actividades de una sesión
 
-Una vez se encuentre el equipo evaluador se realizarán las siguientes actividades:
-
-1. Adecuación del equipo para la prueba.
-2. Contextualización del usuario: explicación del propósito del estudio e instrucciones generales.
-3. Firma del consentimiento informado.
-4. Ejecución de la sesión (realización de tareas y preguntas).
-5. Aplicación del cuestionario SUS.
-6. Agradecimiento al usuario por su participación en la investigación.
+1. Adecuación del equipo para la prueba
+2. Contextualización del usuario: explicación del propósito del estudio e instrucciones generales
+3. Firma del consentimiento informado
+4. Ejecución de la sesión (realización de tareas y preguntas)
+5. Aplicación del cuestionario SUS
+6. Agradecimiento al usuario por su participación
 
 ---
 
 ### Muestra
 
-- 2 usuarios del perfil **Descubridor Urbano Social** (22–32 años, vida social activa, interés en restaurantes, bares y planes en la ciudad).
-- 2 usuarios del perfil **Explorador Familiar Activo** (30–45 años, busca planes en familia o grupos, valora recomendaciones curadas).
-- 1 usuario con perfil técnico (profesor o conocido del área, puede detectar problemas de flujo más técnicos).
+- 2 usuarios del perfil **Descubridor Urbano Social** (22–32 años, vida social activa, interés en restaurantes, bares y planes en la ciudad)
+- 2 usuarios del perfil **Explorador Familiar Activo** (30–45 años, busca planes en familia o grupos, valora recomendaciones curadas)
+- 1 usuario con perfil técnico (profesor o conocido del área, puede detectar problemas de flujo más técnicos)
 
 ---
 
@@ -383,8 +382,8 @@ Si el flujo de creación de perfil de gustos es claro e intuitivo, los usuarios 
 1. ¿Cómo describes tus gustos cuando buscas un lugar para salir?
 2. ¿Qué información esperarías que te pidiera una app para recomendarte lugares?
 
-**Tarea #1**
-*Escenario:* Acabas de descargar Ferv por primera vez. La app te pide que configures tu perfil de gustos antes de empezar a explorar.
+**Tarea #1**  
+*Escenario:* Acabas de entrar a Ferv por primera vez. La app te pide que configures tu perfil de gustos antes de empezar a explorar.  
 *Instrucción:* Completa la configuración de tu perfil de gustos con tu información real.
 
 **Preguntas posteriores**
@@ -392,8 +391,8 @@ Si el flujo de creación de perfil de gustos es claro e intuitivo, los usuarios 
 2. ¿Hubo algún paso que te generó confusión o que sentiste innecesario?
 
 **Criterios de evaluación**
-- 3 de 5 usuarios completan el perfil sin asistencia.
-- 3 de 5 usuarios lo completan en menos de 3 minutos.
+- 6 de 8 usuarios completan el perfil sin asistencia
+- 6 de 8 usuarios lo completan en menos de 3 minutos
 
 ---
 
@@ -404,17 +403,17 @@ Si el flujo para agregar un lugar al mapa personal es directo y visible, los usu
 **Preguntas previas**
 1. ¿Tienes lugares favoritos en la ciudad que visites con frecuencia?
 
-**Tarea #2**
-*Escenario:* Quieres agregar uno de tus lugares favoritos de Medellín a tu mapa personal en Ferv.
-*Instrucción:* Agrega el lugar "[nombre de referencia]" a tu mapa personal.
+**Tarea #2**  
+*Escenario:* Quieres agregar uno de tus lugares favoritos de Medellín a tu mapa personal en Ferv.  
+*Instrucción:* Agrega el lugar "Pergamino Café" a tu mapa personal.
 
 **Preguntas posteriores**
 1. ¿Fue fácil encontrar cómo agregar el lugar?
 2. ¿El mapa refleja lo que esperabas ver después de agregar el lugar?
 
 **Criterios de evaluación**
-- 3 de 5 usuarios completan la tarea sin asistencia.
-- 3 de 5 usuarios la completan en menos de 60 segundos.
+- 6 de 8 usuarios completan la tarea sin asistencia
+- 6 de 8 usuarios la completan en menos de 60 segundos
 
 ---
 
@@ -426,8 +425,8 @@ Si el chat de recomendaciones es accesible y las respuestas son relevantes, los 
 1. ¿Has usado alguna vez un chat o asistente para buscar lugares o recomendaciones?
 2. ¿Qué esperarías recibir si le dices a una app "quiero un lugar tranquilo para trabajar con café"?
 
-**Tarea #3**
-*Escenario:* Tienes un plan para esta tarde y no sabes a dónde ir.
+**Tarea #3**  
+*Escenario:* Tienes un plan para esta tarde y no sabes a dónde ir.  
 *Instrucción:* Usa el chat de Ferv para pedirle una recomendación de lugar para pasar la tarde con amigos.
 
 **Preguntas posteriores**
@@ -435,8 +434,8 @@ Si el chat de recomendaciones es accesible y las respuestas son relevantes, los 
 2. ¿Sentiste que el chat entendió lo que buscabas?
 
 **Criterios de evaluación**
-- 3 de 5 usuarios obtienen una recomendación sin abandonar el flujo.
-- 3 de 5 usuarios califican la recomendación como relevante (pregunta directa post-tarea).
+- 6 de 8 usuarios obtienen una recomendación sin abandonar el flujo
+- 6 de 8 usuarios califican la recomendación como relevante (pregunta directa post-tarea)
 
 ---
 
@@ -444,18 +443,32 @@ Si el chat de recomendaciones es accesible y las respuestas son relevantes, los 
 
 Si los botones y accesos principales (agregar lugar, abrir chat, ver mapa) tienen una jerarquía visual clara, los usuarios los identificarán sin necesidad de exploración extensa, reduciéndose los errores de navegación.
 
+**Preguntas previas**
+1. Cuando entras a una app nueva, ¿qué es lo primero que haces para orientarte?
+2. ¿Qué esperas encontrar en la pantalla principal de una app de recomendación de lugares?
+
+**Tarea #4**  
+*Escenario:* Acabas de entrar al mapa de Ferv por primera vez.  
+*Instrucción:* Sin que te expliquemos nada, explora la pantalla principal e identifica en voz alta qué crees que hace cada botón o sección que ves.
+
+**Preguntas posteriores**
+1. ¿Hubo algún elemento cuya función no fue evidente a primera vista?
+2. ¿Faltó algo que esperabas encontrar en la pantalla principal?
+
 **Criterios de evaluación**
-- 3 de 5 usuarios acceden a las funciones principales sin hacer clic en elementos incorrectos.
-- 3 de 5 usuarios identifican el botón de agregar lugar y el acceso al chat dentro de los primeros 5 elementos con los que interactúan.
+- 6 de 8 usuarios acceden a las funciones principales sin hacer clic en elementos incorrectos
+- 6 de 8 usuarios identifican el botón de agregar lugar y el acceso al chat dentro de los primeros 5 elementos con los que interactúan
+- El tiempo promedio para identificar los tres accesos principales (mapa, chat, agregar) es menor a 60 segundos
 
 ---
 
 #### Hipótesis #5 — Satisfacción general con la experiencia
 
-Si la usabilidad general de Ferv es adecuada, los usuarios reportarán una experiencia sin incomodidades mayores, obteniendo un puntaje SUS ≥ 68%.
+Si la usabilidad general de Ferv es adecuada, los usuarios reportarán una experiencia sin incomodidades mayores, obteniendo un puntaje SUS ≥ 68.
 
 **Criterios de evaluación**
-- El puntaje promedio del cuestionario SUS es ≥ 68%.
+- El puntaje promedio del cuestionario SUS es ≥ 68
+- Ningún usuario individual obtiene un puntaje SUS menor a 50
 
 ---
 
@@ -474,4 +487,4 @@ Aplicado al finalizar la sesión. Los participantes califican cada afirmación e
 9. Me sentí seguro usando la aplicación.
 10. Necesité aprender muchas cosas nuevas antes de poder usar la aplicación. *(Inversa)*
 
-> Un puntaje SUS ≥ 68 indica una experiencia positiva.
+> Un puntaje SUS ≥ 68 indica una experiencia de usabilidad aceptable. El puntaje máximo es 100. experiencia positiva.
