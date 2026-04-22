@@ -103,4 +103,24 @@ Finalmente, se definió el camino a seguir para continuar con el Sprint 2, estab
 
 
 
-## Weekly revisiones de faltantes para entrega Sprint 2 - 17/04/2026
+## Weekly revisiones de faltantes para entrega Sprint 2 - 19/04/2026
+
+### Objetivos:
+* Revisar el avance del desarrollo en backend y frontend
+* Identificar el estado actual de las funcionalidades implementadas
+* Definir los faltantes necesarios para la entrega del Sprint 2
+
+
+### Acta de desarrollo:
+
+La reunión se llevó a cabo con el propósito de revisar detalladamente el progreso del Sprint 2, enfocándose específicamente en los avances tanto en el backend como en el frontend. Cada integrante expuso el estado de sus desarrollos, lo que permitió tener una visión clara del nivel de avance en ambas áreas del proyecto.
+
+Durante la sesión, se contrastaron los avances con los requerimientos definidos, identificando las funcionalidades que ya se encuentran completas y aquellas que aún presentan pendientes. Esto facilitó la detección de vacíos en la implementación y posibles ajustes necesarios para cumplir con los objetivos del sprint.
+
+Como resultado, el equipo definió de manera conjunta los faltantes clave para la entrega, estableciendo prioridades y alineando las tareas necesarias para asegurar el cumplimiento de los objetivos planteados dentro del tiempo disponible.
+
+
+### Evidencias:
+
+<img width="900" height="700" alt="imagen" src="https://github.com/user-attachments/assets/0ea7ca96-dfe2-4464-a8c7-1624f475d765" />
+
