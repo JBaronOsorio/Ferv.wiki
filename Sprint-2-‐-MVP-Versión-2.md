@@ -118,12 +118,12 @@ Estimación del costo total para desarrollar y llevar el producto al mercado.
 | Almacenamiento S3 | Mes | $1.600 COP / $0.41 USD | 3 meses | $4.800 | $1.23 |
 | Base de datos vectorial (Pinecone) | Mes | $100.000 COP / $25 USD | 3 meses | $300.000 | $75 |
 | **Pruebas con usuarios** | | | | | |
-| Refrigerios sesiones de prueba | Sesión | $200.000 COP / $50 USD | 2 sesiones | $400.000 | $100 |
+| Refrigerios sesiones de prueba | Sesión | $50.000 COP / $15 USD | 2 sesiones | $100.000 | $100 |
 | **Registro de propiedad intelectual** | | | | | |
 | Registro de marca | Global | $1.500.000 COP / $375 USD | 1 | $1.500.000 | $375 |
 | **Publicidad** | | | | | |
 | Marketing inicial (redes, lanzamiento) | Global | $500.000 COP / $125 USD | 1 | $500.000 | $125 |
-| **TOTAL** | | | | **$10.849.800 COP** | **$2.712 USD** |
+| **TOTAL** | | | | **$10.549.800 COP** | **$2.698 USD** |
 
 > 📌 Referencia para costos de infraestructura: [[AWS Pricing Calculator](https://calculator.aws/#/)](https://calculator.aws/#/)
 
