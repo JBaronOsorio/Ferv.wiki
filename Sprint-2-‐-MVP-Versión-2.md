@@ -298,7 +298,7 @@ Los bugs encontrados durante la ejecución de pruebas se registran como issues e
 
 **Evidencia:**
 
-<img width="1350" height="691" alt="imagen" src="https://github.com/user-attachments/assets/71d873dd-5157-4fea-ba74-4f3259b50826" />
+<img width="1350" height="650" alt="imagen" src="https://github.com/user-attachments/assets/71d873dd-5157-4fea-ba74-4f3259b50826" />
 
 
 
