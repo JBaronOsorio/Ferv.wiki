@@ -11,7 +11,7 @@
 
 ## 1. Sprint Goal
 
-Al finalizar el Sprint 2, un usuario puede visualizar su mapa de nodos, agregar lugares directamente en él, solicitar recomendaciones por chat, descubrir lugares ampliando el mapa, gestionar una lista de descubrimiento, configurar su perfil de gustos y eliminar nodos no deseados. Adicionalmente, puede marcar lugares como favoritos y consultar estadísticas de su actividad en la plataforma.
+Al finalizar el Sprint 2, un usuario puede visualizar su mapa de nodos, agregar lugares directamente en él, solicitar recomendaciones por chat, descubrir lugares ampliando el mapa, gestionar una lista de descubrimiento, configurar su perfil de gustos y eliminar nodos no deseados.
 
 **Duración:**
 **Equipo:** Jacobo Giraldo, Juan José Barón, Salomé Serna
