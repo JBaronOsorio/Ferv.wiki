@@ -319,7 +319,7 @@ Evaluar la usabilidad de la aplicación web Ferv para garantizar una experiencia
 
 **Lugar:** Universidad EAFIT — sala de cómputo o sala de reuniones disponible para el equipo  
 **Fecha:** Primera semana de mayo de 2026 (antes del cierre del Sprint 3 el 12 de mayo)  
-**Duración estimada:** 45 minutos por sesión (5 minutos de contextualización, 25 minutos de tareas, 10 minutos de cuestionario SUS, 5 minutos de preguntas abiertas finales)
+**Duración estimada:** 35 minutos por sesión (5 minutos de contextualización, 15 minutos de tareas, 10 minutos de cuestionario SUS, 5 minutos de preguntas abiertas finales)
 
 **Personas:**
 - 1 moderador: guía la prueba, proporciona instrucciones y toma notas
