@@ -275,7 +275,9 @@ Los bugs encontrados durante la ejecución de pruebas se registran como issues e
 
 | ID Bug | Caso de prueba | Descripción | Severidad | Estado |
 |--------|---------------|-------------|-----------|--------|
-| BUG-01-HU05 | HU05 | Guarda usuario con campos de preferencia vacios | Baja | Pendiente |
+| BUG-04-HU05 | HU05 | Guarda usuario con campos de preferencia vacios | Baja | Pendiente |
+| BUG-05-HU01 | HU01 | Al intentar agregar un lugar al mapa, el sistema presenta un error interno del servidor (HTTP 500) al momento de confirmar la acción | Media | En progreso |
+
 
 ---
 
