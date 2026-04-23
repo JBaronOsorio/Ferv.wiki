@@ -33,14 +33,13 @@ Al finalizar el Sprint 2, un usuario puede visualizar su mapa de nodos, agregar 
 | HU | Título | Responsable | Estimación (Story Points) |
 |----|--------|-------------|------------|
 | HU02 | Solicitar recomendación por chat | Jacobo | 21 |
-| HU03 | Descubrir ampliando mapa | Por definir | 21 |
-| HU04 | Lista de descubrimiento | Por definir | 13 |
+| HU03 | Descubrir ampliando mapa | Jacobo | 21 |
+| HU04 | Lista de descubrimiento | Juan José | 13 |
 | HU05 | Crear perfil de gustos | Salomé | 8 |
-| HU09 | Eliminar nodos | Por definir | 3 |
-| HU10 | Filtros de mapa | Por definir | 8 |
-| HU11 | Recomendaciones exploratorias | Por definir | 8 |
-| HU12 | Estadísticas de usuario | Por definir | 8 |
-| HU13 | Favoritos | Por definir | 3 |
+| HU09 | Eliminar nodos | Salomé | 3 |
+| HU10 | Filtros de mapa | Juan José | 8 |
+| HU11 | Recomendaciones exploratorias | Jacobo y Juan José | 8 |
+
 
 ### Spikes
 
