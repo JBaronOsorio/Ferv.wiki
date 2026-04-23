@@ -242,51 +242,28 @@ Estimación del costo total para desarrollar y llevar el producto al mercado.
 
 ## 5. Calidad del Software
 
-### Casos de prueba — HU02 · Solicitar recomendación por chat
+### Casos de prueba
 
-| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
-|----|-------------------|--------------|-------|--------------------|--------|
-| CP-HU02-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
-
----
-
-### Casos de prueba — HU03 · Descubrir ampliando mapa
-
-| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
-|----|-------------------|--------------|-------|--------------------|--------|
-| CP-HU03-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
-
----
-
-### Casos de prueba — HU04 · Lista de descubrimiento
-
-| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
-|----|-------------------|--------------|-------|--------------------|--------|
-| CP-HU04-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
-
----
-
-### Casos de prueba — HU05 · Crear perfil de gustos
-
-| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
-|----|-------------------|--------------|-------|--------------------|--------|
-| CP-HU05-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
-
----
-
-### Casos de prueba — HU09 · Eliminar nodos
-
-| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
-|----|-------------------|--------------|-------|--------------------|--------|
-| CP-HU09-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
-
----
-
-### Casos de prueba — HU10 · Filtros de mapa
-
-| ID | Criterio asociado | Precondición | Pasos | Resultado esperado | Estado |
-|----|-------------------|--------------|-------|--------------------|--------|
-| CP-HU10-01 | [Por definir] | [Por definir] | [Por definir] | [Por definir] | [ ] |
+| ID | Criterio asociado | Precondición | Resultado esperado | Estado |
+|----|-------------------|--------------|--------------------|--------|
+| [CP-HU01-01](#https://github.com/JBaronOsorio/Ferv/issues/61) | Agregar lugar exitosamente | Usuario autenticado, lugar existe en BD | Nodo nuevo aparece en el mapa y se guarda en BD | Pendiente |
+| [CP-HU01-02](#https://github.com/JBaronOsorio/Ferv/issues/6) | Búsqueda sin resultados | Usuario autenticado | Mensaje de notificación, no se genera nodo | Pendiente |
+| [CP-HU01-03](#https://github.com/JBaronOsorio/Ferv/issues/63) | Lugar duplicado en mapa | Lugar ya existe como UserNode del usuario | Notificación de duplicado, no se crea registro nuevo | Pendiente |
+| [CP-HU02-01](#https://github.com/JBaronOsorio/Ferv/issues/64) | Recomendación exitosa por chat | Usuario con perfil configurado, IA disponible | Lista de lugares relevantes con opción de agregar | Pendiente |
+| [CP-HU02-02](#https://github.com/JBaronOsorio/Ferv/issues/65) | Mensaje vacío o muy corto | Usuario autenticado | Solicitud de más información, no se llama a la IA | Pendiente |
+| [CP-HU02-03](#https://github.com/JBaronOsorio/Ferv/issues/66) | Servicio de IA no disponible | Gemini simulado como caído | Mensaje de error amigable y opción de reintentar | Pendiente |
+| [CP-HU03-01](#https://github.com/JBaronOsorio/Ferv/issues/67) | Explorar sugerencias desde un nodo | Usuario con al menos un nodo en el mapa | Lista de lugares relacionados con opción de agregar | Pendiente |
+| [CP-HU03-02](#https://github.com/JBaronOsorio/Ferv/issues/68) | Nodo no agregado al mapa e intentar explorar | Usuario intenta explorar nodo de recomendación | Mensaje indicando que se debe agregar el lugar primero | Pendiente |
+| [CP-HU04-01](#https://github.com/JBaronOsorio/Ferv/issues/69) | Agregar lugar a lista exitosamente | Usuario autenticado, lugar existe en BD | Lugar aparece en lista con estado "pendiente" | Pendiente |
+| [CP-HU04-02](#https://github.com/JBaronOsorio/Ferv/issues/70) | Marcar lugar como visitado | Lugar en lista con estado "pendiente" | Estado cambia a "visitado" y se persiste en BD | Pendiente |
+| [CP-HU04-03](#https://github.com/JBaronOsorio/Ferv/issues/71) | Lugar duplicado en lista | Lugar ya existe en la lista del usuario | Notificación de duplicado, no se crea registro nuevo | Pendiente |
+| [CP-HU05-01](#https://github.com/JBaronOsorio/Ferv/issues/72) | Configurar perfil exitosamente | Usuario con profile_completed = False | Preferencias guardadas, profile_completed = True | Completado |
+| [CP-HU05-02](#https://github.com/JBaronOsorio/Ferv/issues/73) | Guardar perfil sin preferencias | Usuario con profile_completed = False | Advertencia de validación, perfil no se guarda vacío | Completado con BUG |
+| [CP-HU05-03](#https://github.com/JBaronOsorio/Ferv/issues/74) | Editar perfil existente | Usuario con profile_completed = True | Preferencias actualizadas correctamente en BD | Completado |
+| [CP-HU09-01](#https://github.com/JBaronOsorio/Ferv/issues/75) | Eliminar nodo exitosamente | Usuario con al menos un nodo en el mapa | Nodo y edges eliminados de BD y del mapa visual | Pendiente |
+| [CP-HU09-02](#https://github.com/JBaronOsorio/Ferv/issues/76) | Cancelar eliminación | Usuario con al menos un nodo en el mapa | Nodo permanece sin cambios, no se llama al backend | Pendiente |
+| [CP-HU10-01](#https://github.com/JBaronOsorio/Ferv/issues/77) | Aplicar filtro por categoría | Usuario con nodos de distintas categorías | Solo los nodos que coinciden con el filtro son visibles | Pendiente |
+| [CP-HU10-02](#https://github.com/JBaronOsorio/Ferv/issues/78) | Combinación de filtros sin resultados | Ningún nodo coincide con el filtro aplicado | Mensaje informativo y sugerencia de ajustar filtros | Pendiente |
 
 
 
@@ -298,7 +275,7 @@ Los bugs encontrados durante la ejecución de pruebas se registran como issues e
 
 | ID Bug | Caso de prueba | Descripción | Severidad | Estado |
 |--------|---------------|-------------|-----------|--------|
-| — | — | Sin bugs registrados al inicio del sprint | — | — |
+| BUG-01-HU05 | HU05 | Guarda usuario con campos de preferencia vacios | Baja | Pendiente |
 
 ---
 
