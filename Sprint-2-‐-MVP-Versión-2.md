@@ -296,6 +296,11 @@ Los bugs encontrados durante la ejecución de pruebas se registran como issues e
 | Flujo completo: registro → perfil → agregar lugar → recomendación | E2E | Verifica que el flujo principal del usuario funciona de extremo a extremo sin interrupciones |
 
 
+**Evidencia:**
+
+<img width="1350" height="691" alt="imagen" src="https://github.com/user-attachments/assets/71d873dd-5157-4fea-ba74-4f3259b50826" />
+
+
 
 > Todas las funcionalidades entregadas tienen al menos dos pruebas automáticas: una para el happy path y otra para un flujo alternativo.
 
