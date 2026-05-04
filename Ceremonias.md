@@ -124,3 +124,21 @@ Como resultado, el equipo definió de manera conjunta los faltantes clave para l
 
 <img width="900" height="700" alt="imagen" src="https://github.com/user-attachments/assets/0ea7ca96-dfe2-4464-a8c7-1624f475d765" />
 
+
+
+
+## Weekly revisión código para empezar etapa de desarrollo final - 30/04/2026
+
+### Objetivos:
+* Revisar el código desarrollado hasta el Sprint 2
+* Revisar códigos json del front y endpoints del back
+* Creación de documento del diseño del front.
+
+
+### Acta de desarrollo:
+
+
+La reunión se llevó a cabo de manera presencial con el objetivo de revisar el estado del código desarrollado hasta el Sprint 2 y preparar el terreno para la etapa de desarrollo final.
+Durante la sesión se identificaron problemas de integración derivados del último merge realizado al repositorio. A pesar de esto, se verificó que los endpoints del backend conectaban correctamente, por lo que los inconvenientes se concentraban en la capa de integración y no en la lógica del servidor.
+Se realizó una revisión detallada de los archivos JavaScript que contienen la lógica del frontend, analizando su comportamiento actual con el fin de garantizar una integración correcta con los nuevos endpoints que se incorporarán en la etapa final del proyecto.
+Adicionalmente, el integrante Jacobo Giraldo lideró la creación de un documento de diseño del frontend (design document), el cual quedó consolidado durante la reunión. Este documento servirá como referencia para el equipo en las decisiones de implementación visual y estructural del frontend a lo largo del desarrollo restante.
