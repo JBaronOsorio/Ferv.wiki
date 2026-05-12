@@ -9,7 +9,7 @@
 
 ## Tabla de contenidos
 
-1. [[Sprint Goal](https://github.com/JBaronOsorio/Ferv/wiki/_new#1-sprint-goal)](#1-sprint-goal)
+1. [Sprint Goal](https://github.com/JBaronOsorio/Ferv/wiki/_new#1-sprint-goal)]
 2. [[Sprint Planning](https://github.com/JBaronOsorio/Ferv/wiki/_new#2-sprint-planning)](#2-sprint-planning)
 3. [[Infraestructura técnica](https://github.com/JBaronOsorio/Ferv/wiki/_new#3-infraestructura-t%C3%A9cnica)](#3-infraestructura-técnica)
 4. [[Caso de Negocio — Tercera versión](https://github.com/JBaronOsorio/Ferv/wiki/_new#4-caso-de-negocio--tercera-versi%C3%B3n)](#4-caso-de-negocio--tercera-versión)
