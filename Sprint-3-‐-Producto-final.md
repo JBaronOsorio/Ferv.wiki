@@ -9,14 +9,14 @@
 
 ## Tabla de contenidos
 
-1. [Sprint Goal](https://github.com/JBaronOsorio/Ferv/wiki/_new#1-sprint-goal)]
-2. [[Sprint Planning](https://github.com/JBaronOsorio/Ferv/wiki/_new#2-sprint-planning)](#2-sprint-planning)
-3. [[Infraestructura técnica](https://github.com/JBaronOsorio/Ferv/wiki/_new#3-infraestructura-t%C3%A9cnica)](#3-infraestructura-técnica)
-4. [[Caso de Negocio — Tercera versión](https://github.com/JBaronOsorio/Ferv/wiki/_new#4-caso-de-negocio--tercera-versi%C3%B3n)](#4-caso-de-negocio--tercera-versión)
-5. [[Calidad del Software](https://github.com/JBaronOsorio/Ferv/wiki/_new#5-calidad-del-software)](#5-calidad-del-software)
-6. [[Pruebas Automáticas de Software](https://github.com/JBaronOsorio/Ferv/wiki/_new#6-pruebas-autom%C3%A1ticas-de-software)](#6-pruebas-automáticas-de-software)
-7. [[Protocolo de Pruebas de Usabilidad](https://github.com/JBaronOsorio/Ferv/wiki/_new#7-protocolo-de-pruebas-de-usabilidad)](#7-protocolo-de-pruebas-de-usabilidad)
-8. [[Resultados de Pruebas de Usabilidad](https://github.com/JBaronOsorio/Ferv/wiki/_new#8-resultados-de-pruebas-de-usabilidad)](#8-resultados-de-pruebas-de-usabilidad)
+1. [Sprint Goal](https://github.com/JBaronOsorio/Ferv/wiki/_new#1-sprint-goal)
+2. [Sprint Planning](https://github.com/JBaronOsorio/Ferv/wiki/_new#2-sprint-planning)
+3. [Infraestructura técnica](https://github.com/JBaronOsorio/Ferv/wiki/_new#3-infraestructura-t%C3%A9cnica)
+4. [Caso de Negocio — Tercera versión](https://github.com/JBaronOsorio/Ferv/wiki/_new#4-caso-de-negocio--tercera-versi%C3%B3n)
+5. [Calidad del Software](https://github.com/JBaronOsorio/Ferv/wiki/_new#5-calidad-del-software)
+6. [Pruebas Automáticas de Software](https://github.com/JBaronOsorio/Ferv/wiki/_new#6-pruebas-autom%C3%A1ticas-de-software)
+7. [Protocolo de Pruebas de Usabilidad](https://github.com/JBaronOsorio/Ferv/wiki/_new#7-protocolo-de-pruebas-de-usabilidad)
+8. [Resultados de Pruebas de Usabilidad](https://github.com/JBaronOsorio/Ferv/wiki/_new#8-resultados-de-pruebas-de-usabilidad)
 
 ---
 
