@@ -142,3 +142,60 @@ La reunión se llevó a cabo de manera presencial con el objetivo de revisar el 
 Durante la sesión se identificaron problemas de integración derivados del último merge realizado al repositorio. A pesar de esto, se verificó que los endpoints del backend conectaban correctamente, por lo que los inconvenientes se concentraban en la capa de integración y no en la lógica del servidor.
 Se realizó una revisión detallada de los archivos JavaScript que contienen la lógica del frontend, analizando su comportamiento actual con el fin de garantizar una integración correcta con los nuevos endpoints que se incorporarán en la etapa final del proyecto.
 Adicionalmente, el integrante Jacobo Giraldo lideró la creación de un documento de diseño del frontend (design document), el cual quedó consolidado durante la reunión. Este documento servirá como referencia para el equipo en las decisiones de implementación visual y estructural del frontend a lo largo del desarrollo restante.
+
+
+
+## Weekly de revisión de bugs abiertos y puntos debiles pendientes por resoolver - 07/05/2026
+
+### Objetivos:
+
+* Revisar bugs abiertos identificados durante las pruebas de integración
+* Validar funcionamiento general de módulos críticos del sistema
+* Identificar puntos débiles pendientes antes de iniciar despliegue final
+* Organizar tareas prioritarias para cierre del desarrollo
+
+
+
+### Acta de desarrollo:
+
+La reunión se realizó de manera presencial con el propósito de evaluar los errores y problemas pendientes identificados después de la integración de los componentes desarrollados en el Sprint 2.
+
+Durante la sesión se ejecutaron pruebas funcionales sobre los módulos principales del sistema, permitiendo detectar inconsistencias menores relacionadas con validaciones de formularios, manejo de estados en el frontend y sincronización de algunas respuestas provenientes de los endpoints del backend.
+
+El equipo realizó una revisión conjunta de los bugs abiertos registrados previamente en el repositorio, clasificándolos según su nivel de prioridad e impacto sobre la experiencia de usuario y el funcionamiento general del sistema. Se definieron correcciones prioritarias enfocadas principalmente en estabilidad, navegación y manejo adecuado de errores dentro de la aplicación.
+
+Adicionalmente, se identificaron algunos puntos débiles relacionados con aspectos visuales y de usabilidad del frontend, por lo que se acordó implementar mejoras leves de interfaz y optimización de componentes antes de la etapa final de despliegue.
+
+Finalmente, se organizó la distribución de tareas pendientes entre los integrantes del equipo con el objetivo de garantizar el cierre del desarrollo dentro del cronograma establecido para la entrega final del proyecto.
+
+
+
+
+
+## Weekly de revisión de avances para última fase de despliegue, documentación y leves mejoras en el sistema - 12/05/2026
+
+### Objetivos:
+* Revisar avances generales previos al despliegue final
+* Validar estado de la documentación técnica y funcional
+* Realizar mejoras leves de estabilidad e interfaz
+* Organizar actividades finales antes de la entrega
+
+
+
+### Acta de desarrollo:
+
+La reunión se llevó a cabo de manera presencial con el objetivo de revisar el progreso general del proyecto en la etapa previa al despliegue final y verificar el cumplimiento de las tareas asignadas en la weekly anterior.
+
+Durante la sesión se confirmó el correcto funcionamiento de los principales módulos del sistema luego de las correcciones realizadas sobre los bugs priorizados previamente. Asimismo, se realizaron pruebas de estabilidad sobre los endpoints del backend y la integración con el frontend, obteniendo resultados satisfactorios para continuar con la fase final del proyecto.
+
+El equipo también trabajó en la consolidación de la documentación técnica y funcional del sistema, incluyendo ajustes sobre diagramas, organización de evidencias y revisión de apartados relacionados con arquitectura, diseño e implementación.
+
+Adicionalmente, se realizaron mejoras leves orientadas a optimizar la experiencia de usuario y la presentación visual de la aplicación, corrigiendo detalles menores de interfaz, estilos y navegación detectados durante las pruebas internas.
+
+Finalmente, se establecieron las últimas actividades necesarias para la preparación de la entrega final del proyecto programada para el 27 de mayo, dejando definidos los responsables de validación, documentación y despliegue del sistema.
+
+
+
+### Evidencia:
+
+<img src="https://github.com/user-attachments/assets/620e026d-b28f-4456-8663-bc9b0e2efb77" width="600"/>
