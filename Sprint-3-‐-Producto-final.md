@@ -12,7 +12,7 @@
 1. [Sprint Goal](https://github.com/JBaronOsorio/Ferv/wiki/_new#1-sprint-goal)
 2. [Sprint Planning](https://github.com/JBaronOsorio/Ferv/wiki/_new#2-sprint-planning)
 3. [Infraestructura técnica](https://github.com/JBaronOsorio/Ferv/wiki/_new#3-infraestructura-t%C3%A9cnica)
-4. [Caso de Negocio — Tercera versión](https://github.com/JBaronOsorio/Ferv/wiki/_new#4-caso-de-negocio--tercera-versi%C3%B3n)
+4. [Caso de Negocio — Tercera versión](https://github.com/JBaronOsorio/Ferv/wiki/Caso-de-negocio)
 5. [Calidad del Software](https://github.com/JBaronOsorio/Ferv/wiki/_new#5-calidad-del-software)
 6. [Pruebas Automáticas de Software](https://github.com/JBaronOsorio/Ferv/wiki/_new#6-pruebas-autom%C3%A1ticas-de-software)
 7. [Protocolo de Pruebas de Usabilidad](https://github.com/JBaronOsorio/Ferv/wiki/_new#7-protocolo-de-pruebas-de-usabilidad)
@@ -79,127 +79,11 @@ Una historia de usuario se considera terminada cuando:
 
 ---
 
-## 4. Caso de Negocio — Tercera versión
+## 4. Caso de Negocio - Tercera versión
 
-### 4.1 Finanzas
+Para evitar dejar toda la información en una sola página y que no se hiciera tan difícil y cargado su consumo, se creo una página específica donde podrás encontrar la versión final del caso de negocio, a continuación el link a dicha página.
 
-#### Presupuesto Pre-Operación
-
-| Rubro | Unidad | Costo unitario | Cantidad | Subtotal COP | Subtotal USD |
-|-------|--------|----------------|----------|-------------|-------------|
-| **Personal** | | | | | |
-| Desarrollador (hora) | Hora | $22.000 / $5.5 USD | 212 hrs | $5.104.000 | $1.276 |
-| Product Owner (hora) | Hora | $150.000 / $37.5 USD | 5 hrs | $750.000 | $187.5 |
-| Diseñador UX/UI (hora) | Hora | $22.000 / $5.5 USD | 20 hrs | $440.000 | $110 |
-| **Licencias y activos digitales** | | | | | |
-| API LLM (Gemini) | Mes | $200.000 / $50 USD | 3 meses | $600.000 | $150 |
-| **Infraestructura cloud** | | | | | |
-| Servidor AWS EC2 | Mes | $49.000 / $12.26 USD | 3 meses | $147.000 | $36.78 |
-| Base de datos RDS MySQL | Mes | $368.000 / $91.98 USD | 3 meses | $1.104.000 | $275.94 |
-| Almacenamiento S3 | Mes | $1.600 / $0.41 USD | 3 meses | $4.800 | $1.23 |
-| BD vectorial (Pinecone) | Mes | $100.000 / $25 USD | 3 meses | $300.000 | $75 |
-| **Pruebas con usuarios** | | | | | |
-| Refrigerios sesiones de prueba | Sesión | $50.000 / $15 USD | 2 sesiones | $100.000 | $100 |
-| **Registro de propiedad intelectual** | | | | | |
-| Registro de marca | Global | $1.500.000 / $375 USD | 1 | $1.500.000 | $375 |
-| **Publicidad** | | | | | |
-| Marketing inicial | Global | $500.000 / $125 USD | 1 | $500.000 | $125 |
-| **TOTAL** | | | | **$10.549.800 COP** | **$2.698 USD** |
-
-> 📌 Referencia: [[AWS Pricing Calculator](https://calculator.aws/#/)](https://calculator.aws/#/)
-
-#### Presupuesto de Operación
-
-##### Costos Fijos (mensuales)
-
-| Rubro | Valor mensual COP | Valor mensual USD |
-|-------|------------------|------------------|
-| Servidor AWS EC2 (t3.small) | ~$49.000 | ~$12.26 |
-| Base de datos RDS MySQL (db.t3.small) | ~$368.000 | ~$91.98 |
-| Almacenamiento S3 | ~$1.600 | ~$0.41 |
-| API LLM (cuota mínima) | ~$200.000 | ~$50 |
-| BD vectorial (Pinecone) | ~$100.000 | ~$25 |
-| Dominio web | ~$12.000 | ~$3 |
-| **Total costos fijos** | **~$730.600** | **~$182.65** |
-
-##### Costos Variables (por usuario/mes)
-
-| Rubro | Valor COP/usuario | Valor USD/usuario |
-|-------|------------------|------------------|
-| Tokens LLM por sesión (~500 tokens) | ~$80 | ~$0.02 |
-| Almacenamiento por usuario (vectores + perfil) | ~$20 | ~$0.005 |
-| **Total costos variables** | **~$100** | **~$0.025** |
-
-#### Proyecciones Financieras
-
-| Mes | Usuarios activos | Ingresos COP | Costos COP | Flujo de caja COP |
-|-----|-----------------|-------------|-----------|------------------|
-| 1 | 50 | $0 | ~$735.000 | -$735.000 |
-| 2 | 150 | $0 | ~$745.000 | -$745.000 |
-| 3 | 300 | $0 | ~$760.000 | -$760.000 |
-| 6 | 800 | ~$1.200.000 | ~$810.000 | +$390.000 |
-| 12 | 2.000 | ~$3.000.000 | ~$930.000 | +$2.070.000 |
-
-**Burn rate:** ~$745.000 COP/mes durante los primeros 3 meses  
-**Runway:** Con $10.849.800 COP del presupuesto inicial → ~14 meses de operación
-
-#### Necesidades de financiamiento
-
-[Por definir — identificar si se requiere inversión externa, préstamos o se opera con recursos propios]
-
----
-
-### 4.2 Riesgos
-
-#### Inventario de Riesgos
-
-| Código | Riesgo | Descripción |
-|--------|--------|-------------|
-| R01 | Cold start del sistema de recomendación | Sin datos previos del usuario, las recomendaciones iniciales son genéricas y poco personalizadas. |
-| R02 | Resistencia del usuario a la complejidad | Los usuarios pueden percibir la plataforma como compleja si el onboarding no es suficientemente guiado. |
-| R03 | Delimitación incorrecta de la IA | El LLM puede generar recomendaciones fuera del contexto de Ferv si los prompts no están bien acotados. |
-| R04 | Cambio drástico en dependencias de software | Actualizaciones incompatibles en librerías clave pueden romper funcionalidades críticas. |
-| R05 | Cambio mayor en la interfaz | Rediseños significativos en etapas avanzadas implican alto costo de re-implementación. |
-| R06 | Aumento drástico en costos de APIs | Cambios en los precios de Gemini u otras APIs pueden hacer inviable el modelo de costos. |
-| R07 | Falta de datos de lugares suficientes | Un dataset insuficiente limita la capacidad del sistema de recomendación. |
-| R08 | Resultados irrelevantes del motor RAG | Embeddings mal calibrados retornan lugares poco relacionados con la consulta del usuario. |
-| R09 | Latencia alta en consultas con pgvector | Las búsquedas por similitud semántica presentan tiempos inaceptables al crecer el volumen de datos. |
-| R10 | Incumplimiento de normativa de privacidad | El almacenamiento de preferencias puede incumplir la Ley 1581 de Colombia. |
-| R11 | Abandono del equipo | La salida de un integrante afecta el ritmo del proyecto dado el tamaño del equipo. |
-| R12 | Baja adopción inicial | Los usuarios no regresan si las recomendaciones iniciales no son suficientemente relevantes. |
-| R13 | Falla o cambio en la API de Gemini | Cambios en la disponibilidad de Gemini pueden interrumpir la generación de edges del grafo. |
-
-#### Matriz de Probabilidad e Impacto
-
-|  | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
-|--|-------------|---------|---------|---------|-------------|
-| **Muy probable** | | | R04 | R05, R08 | |
-| **Posible** | | R06, R13 | R02, R09 | R07, R12 | |
-| **Poco probable** | | | R03, R11 | R01, R10 | |
-
-#### Estrategias de Mitigación
-
-| Código | Riesgo | Estrategia |
-|--------|--------|-----------|
-| R01 | Cold start | Usar preferencias del onboarding (HU05) como filtro inicial del RAG hasta acumular historial. |
-| R02 | Resistencia a la complejidad | Flujo de onboarding guiado y progresivo. Validar con pruebas de usabilidad en Sprint 3. |
-| R03 | Delimitación de la IA | Prompts con restricciones explícitas de dominio. Usar DSPy y Pydantic para validar outputs. |
-| R04 | Dependencias de software | Versionado explícito en `requirements.txt`. Pruebas automáticas en cada PR. |
-| R05 | Cambio mayor en interfaz | Sistema de diseño desde Sprint 1 y validación con usuarios antes de cambios grandes. |
-| R06 | Costos de APIs | Monitorear consumo mensual. Evaluar alternativas open source si los costos escalan. |
-| R07 | Datos insuficientes | Diversificar fuentes de datos. Priorizar calidad editorial sobre cantidad. |
-| R08 | RAG irrelevante | Evaluar calidad de embeddings con consultas de prueba. Considerar fine-tuning si los resultados son pobres. |
-| R09 | Latencia en pgvector | Índice IVFFLAT o HNSW en columna de embeddings. Limitar `top_k` por defecto. |
-| R10 | Normativa de privacidad | Política de privacidad en el onboarding. Consentimiento explícito. Consultar Ley 1581 y Decreto 1377. |
-| R11 | Abandono del equipo | Documentación técnica actualizada en la wiki. Revisiones cruzadas de código en PRs. |
-| R12 | Baja adopción inicial | Priorizar relevancia con preferencias del onboarding. Medir tasa de retorno como métrica de éxito. |
-| R13 | Falla en API de Gemini | Fallback: si Gemini falla, retornar grafo sin edges en lugar de error 500. |
-
----
-
-### 4.3 Modelo de negocio — Actualización
-
-[Actualización del modelo de negocio, propuesta de valor, segmento de clientes, canales de distribución, etc.]
+[Caso de Negocio](https://github.com/JBaronOsorio/Ferv/wiki/Caso-de-negocio)
 
 ---
 
