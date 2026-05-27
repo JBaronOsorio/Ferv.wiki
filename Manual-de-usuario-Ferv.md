@@ -14,7 +14,7 @@ Ferv es una plataforma web de descubrimiento urbano personalizado para Medellín
 6. [Explorar y agregar lugares](#6-explorar-y-agregar-lugares)
 7. [Modo Exploración - Sorpréndeme](#7-modo-exploración--sorpréndeme)
 8. [Ferv Chat](#8-ferv-chat)
-9. [Mi lista — Para visitar](#9-mi-lista--para-visitar)
+9. [Mi lista - Para visitar](#9-mi-lista--para-visitar)
 10. [Filtros del mapa](#10-filtros-del-mapa)
 11. [Menú de usuario](#11-menú-de-usuario)
 12. [Exportar tu mapa](#12-exportar-tu-mapa)
