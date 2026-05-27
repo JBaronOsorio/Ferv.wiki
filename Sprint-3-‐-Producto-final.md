@@ -136,18 +136,18 @@ Para facilitar la lectura y mantener este documento enfocado, el caso de negocio
  
 | ID | HU | Criterio asociado | Precondición | Resultado esperado | Estado |
 |----|----|-------------------|--------------|-------------------|--------|
-| CP-HU01-01 | HU01 | Agregar lugar exitosamente | Usuario autenticado, lugar existe en BD | Nodo nuevo aparece en el mapa y se guarda en BD | ✅ Realizado |
-| CP-HU01-02 | HU01 | Búsqueda sin resultados | Usuario autenticado | Mensaje de notificación, no se genera nodo | ✅ Realizado |
-| CP-HU01-03 | HU01 | Lugar duplicado en mapa | Lugar ya existe como UserNode del usuario | Notificación de duplicado, no se crea registro nuevo | ✅ Realizado |
-| CP-HU02-01 | HU02 | Recomendación exitosa por chat | Usuario con perfil configurado, IA disponible | Lista de lugares relevantes con opción de agregar | ✅ Realizado |
-| CP-HU02-02 | HU02 | Mensaje vacío o muy corto | Usuario autenticado | Solicitud de más información, no se llama a la IA | ✅ Realizado |
-| CP-HU02-03 | HU02 | Servicio de IA no disponible | Gemini simulado como caído | Mensaje de error amigable y opción de reintentar | ✅ Realizado |
-| CP-HU09-01 | HU09 | Eliminar nodo exitosamente | Usuario con al menos un nodo en el mapa | Nodo y edges eliminados de BD y del mapa visual | ✅ Realizado |
-| CP-HU09-02 | HU09 | Cancelar eliminación | Usuario con al menos un nodo en el mapa | Nodo permanece sin cambios, no se llama al backend | ✅ Realizado |
-| CP-HU05-01 | HU05 | Editar perfil exitosamente | Usuario con `profile_completed = True` | Preferencias actualizadas correctamente en BD | ✅ Realizado |
-| CP-HU05-02 | HU05 | Editar perfil con campos vacíos | Usuario con `profile_completed = True` | Advertencia de validación, perfil no se guarda vacío | ✅ Realizado |
-| CP-HU13-01 | HU13 | Marcar favorito exitosamente | Usuario con al menos un nodo en el mapa | Nodo marcado como favorito, persiste en BD | ✅ Realizado |
-| CP-HU13-02 | HU13 | Desmarcar favorito | Nodo ya marcado como favorito | Nodo vuelve a estado normal, persiste en BD | ✅ Realizado |
+| CP-HU01-01 | HU01 | Agregar lugar exitosamente | Usuario autenticado, lugar existe en BD | Nodo nuevo aparece en el mapa y se guarda en BD | Realizado |
+| CP-HU01-02 | HU01 | Búsqueda sin resultados | Usuario autenticado | Mensaje de notificación, no se genera nodo | Realizado |
+| CP-HU01-03 | HU01 | Lugar duplicado en mapa | Lugar ya existe como UserNode del usuario | Notificación de duplicado, no se crea registro nuevo | Realizado |
+| CP-HU02-01 | HU02 | Recomendación exitosa por chat | Usuario con perfil configurado, IA disponible | Lista de lugares relevantes con opción de agregar | Pendiente |
+| CP-HU02-02 | HU02 | Mensaje vacío o muy corto | Usuario autenticado | Solicitud de más información, no se llama a la IA | Pendiente |
+| CP-HU02-03 | HU02 | Servicio de IA no disponible | Gemini simulado como caído | Mensaje de error amigable y opción de reintentar | Pendiente |
+| CP-HU09-01 | HU09 | Eliminar nodo exitosamente | Usuario con al menos un nodo en el mapa | Nodo y edges eliminados de BD y del mapa visual | Realizado |
+| CP-HU09-02 | HU09 | Cancelar eliminación | Usuario con al menos un nodo en el mapa | Nodo permanece sin cambios, no se llama al backend | Realizado |
+| CP-HU05-01 | HU05 | Editar perfil exitosamente | Usuario con `profile_completed = True` | Preferencias actualizadas correctamente en BD | Realizado |
+| CP-HU05-02 | HU05 | Editar perfil con campos vacíos | Usuario con `profile_completed = True` | Advertencia de validación, perfil no se guarda vacío | Realizado |
+| CP-HU13-01 | HU13 | Marcar favorito exitosamente | Usuario con al menos un nodo en el mapa | Nodo marcado como favorito, persiste en BD | Realizado |
+| CP-HU13-02 | HU13 | Desmarcar favorito | Nodo ya marcado como favorito | Nodo vuelve a estado normal, persiste en BD | Realizado |
  
 ### Reporte de errores
  
@@ -155,8 +155,11 @@ Los bugs encontrados se registran como issues en el Project Board con la etiquet
  
 | ID Bug | HU | Descripción | Severidad | Estado |
 |--------|----|-------------|-----------|--------|
-| BUG-04-HU05 | HU05 | Guarda usuario con campos de preferencia vacíos | Baja | ⏳ En progreso |
-| BUG-05-HU01 | HU01 | HTTP 500 al confirmar agregar un lugar al mapa | Media | ✅ Resuelto |
+| BUG-04-HU05 | HU05 | Guarda usuario con campos de preferencia vacíos | Baja | En progreso |
+| BUG-05-HU01 | HU01 | HTTP 500 al confirmar agregar un lugar al mapa | Media | Resuelto |
+| BUG-06-HU10 | HU10 |Aplicar filtro por categoría exitosamente | Alta | Resuelto |
+| BUG-07-HU04 | HU04 | Marcar lugaar como visitado | Baja | Resuelto |
+| BUG-07-HU06 | HU06 | Registro permite crear usuario con contraseñas que no coinciden | Alta | Resuelto |
  
 ---
  
@@ -178,10 +181,8 @@ Los bugs encontrados se registran como issues en el Project Board con la etiquet
  
 ### Evidencia de ejecución
  
-> 📌 Agregar captura de pantalla del output de pytest con todas las pruebas en verde.
- 
-> Todas las funcionalidades entregadas tienen al menos dos pruebas automáticas: una para el happy path y otra para un flujo alternativo.
- 
+
+
 ---
  
 ## 7. Protocolo de Pruebas de Usabilidad
@@ -194,7 +195,7 @@ Evaluar la usabilidad de la aplicación web Ferv para garantizar una experiencia
  
 | Campo | Detalle |
 |-------|---------|
-| Lugar | Universidad EAFIT — sala de cómputo o sala de reuniones |
+| Lugar | Espacios varios, casa, oficinas, etc. |
 | Fecha | Última semana de mayo de 2026 |
 | Duración por sesión | 35 minutos (5 contextualización · 15 tareas · 10 cuestionario SUS · 5 preguntas abiertas) |
  
