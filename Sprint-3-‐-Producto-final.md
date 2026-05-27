@@ -35,14 +35,19 @@ Al finalizar el Sprint 3, un usuario puede visualizar su mapa de nodos, agregar 
  
 ## 2. Sprint Planning
  
-### Historias comprometidas
+### Deuda técnica del Sprint 2
  
 | HU | Título | Responsable | Estimación (SP) |
 |----|--------|-------------|-----------------|
 | HU02 | Solicitar recomendación por chat | Jacobo | 21 |
 | HU03 | Descubrir ampliando mapa | Jacobo | 8 |
-| HU08 | Exportar mapa | Salomé | 13 |
 | HU11 | Recomendaciones exploratorias | Jacobo / Juan José | 21 |
+ 
+### Historias comprometidas Sprint 3
+ 
+| HU | Título | Responsable | Estimación (SP) |
+|----|--------|-------------|-----------------|
+| HU08 | Exportar mapa | Salomé | 13 |
 | HU12 | Estadísticas de usuario | Salomé | 5 |
 | HU13 | Favoritos | Salomé | 3 |
  
