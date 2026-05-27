@@ -83,7 +83,7 @@ Cuando termines, haz clic en **Empezar a descubrir →** para acceder a tu mapa.
  
 ---
  
-## 5. Vista principal — Tu mapa
+## 5. Vista principal - Tu mapa
  
 Al ingresar llegas a tu mapa personal, el espacio central de Ferv donde se construye tu grafo de lugares.
  
@@ -125,7 +125,7 @@ Una vez aparecen los resultados en el mapa, haz clic sobre un nodo para ver el d
  
 ---
  
-## 7. Modo Exploración — Sorpréndeme
+## 7. Modo Exploración - Sorpréndeme
  
 El botón naranja **✦** en la esquina inferior derecha activa el Modo Exploración.
  
@@ -161,7 +161,7 @@ El chat responderá con sugerencias de lugares que puedes agregar directamente a
  
 ---
  
-## 9. Mi lista — Para visitar
+## 9. Mi lista - Para visitar
  
 El botón de marcador (🔖) en la parte inferior izquierda abre el panel **Mi lista**.
  
@@ -213,7 +213,7 @@ El botón **↓ Exportar** en la barra superior te permite descargar una imagen 
  
 Para cerrar sesión haz clic en el ícono de usuario (esquina superior derecha) y selecciona **Cerrar sesión**. Serás redirigido a la pantalla de login.
  
-Tu mapa y preferencias quedan guardados — la próxima vez que inicies sesión encontrarás todo tal como lo dejaste.
+Tu mapa y preferencias quedan guardados - la próxima vez que inicies sesión encontrarás todo tal como lo dejaste.
  
 ---
  
