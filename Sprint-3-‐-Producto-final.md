@@ -30,7 +30,7 @@ Al finalizar el Sprint 3, un usuario puede visualizar su mapa de nodos, agregar 
 | Equipo | Jacobo Giraldo, Juan José Barón, Salomé Serna |
 | Product Owner | Juan David Martínez |
 | Fecha de inicio | 22/04/2026 |
-| Fecha de cierre | 12/05/2026 |
+| Fecha de cierre | 26/05/2026 |
 
 ---
 
@@ -40,17 +40,17 @@ Al finalizar el Sprint 3, un usuario puede visualizar su mapa de nodos, agregar 
 
 | HU | Título | Responsable | Estimación |
 |----|--------|-------------|------------|
-| HU02 | Solicitar recomendación por chat | Jacobo | [SP] |
-| HU03 | Descubrir ampliando mapa | Jacobo | [SP] |
-| HU11 | Recomendaciones exploratorias | Jacobo / Juan José | [SP] |
+| HU02 | Solicitar recomendación por chat | Jacobo | 21 |
+| HU03 | Descubrir ampliando mapa | Jacobo | 8 |
+| HU11 | Recomendaciones exploratorias | Jacobo / Juan José | 21 |
 
 ### Historias comprometidas Sprint 3
 
 | HU | Título | Responsable | Estimación (SP) |
 |----|--------|-------------|-----------------|
-| HU08 | Exportar mapa | [Responsable] | [SP] |
-| HU12 | Estadísticas de usuario | [Responsable] | [SP] |
-| HU13 | Favoritos | Salomé | [SP] |
+| HU08 | Exportar mapa | [Responsable] | 13 |
+| HU12 | Estadísticas de usuario | [Responsable] | 5 |
+| HU13 | Favoritos | Salomé | 3 |
 
 
 ### Definición de Listo
@@ -93,18 +93,18 @@ Para evitar dejar toda la información en una sola página y que no se hiciera t
 
 | ID | HU | Criterio asociado | Precondición | Resultado esperado | Estado |
 |----|----|--------------------|--------------|-------------------|--------|
-| CP-HU01-01 | HU01 | Agregar lugar exitosamente | Usuario autenticado, lugar existe en BD | Nodo nuevo aparece en el mapa y se guarda en BD | Pendiente |
-| CP-HU01-02 | HU01 | Búsqueda sin resultados | Usuario autenticado | Mensaje de notificación, no se genera nodo | Pendiente |
-| CP-HU01-03 | HU01 | Lugar duplicado en mapa | Lugar ya existe como UserNode del usuario | Notificación de duplicado, no se crea registro nuevo | Pendiente |
+| CP-HU01-01 | HU01 | Agregar lugar exitosamente | Usuario autenticado, lugar existe en BD | Nodo nuevo aparece en el mapa y se guarda en BD | Realizado |
+| CP-HU01-02 | HU01 | Búsqueda sin resultados | Usuario autenticado | Mensaje de notificación, no se genera nodo | Realizado |
+| CP-HU01-03 | HU01 | Lugar duplicado en mapa | Lugar ya existe como UserNode del usuario | Notificación de duplicado, no se crea registro nuevo | Realizado |
 | CP-HU02-01 | HU02 | Recomendación exitosa por chat | Usuario con perfil configurado, IA disponible | Lista de lugares relevantes con opción de agregar | Pendiente |
 | CP-HU02-02 | HU02 | Mensaje vacío o muy corto | Usuario autenticado | Solicitud de más información, no se llama a la IA | Pendiente |
 | CP-HU02-03 | HU02 | Servicio de IA no disponible | Gemini simulado como caído | Mensaje de error amigable y opción de reintentar | Pendiente |
-| CP-HU09-01 | HU09 | Eliminar nodo exitosamente | Usuario con al menos un nodo en el mapa | Nodo y edges eliminados de BD y del mapa visual | Pendiente |
-| CP-HU09-02 | HU09 | Cancelar eliminación | Usuario con al menos un nodo en el mapa | Nodo permanece sin cambios, no se llama al backend | Pendiente |
-| CP-HU05-01 | HU05 | Editar perfil exitosamente | Usuario con `profile_completed = True` | Preferencias actualizadas correctamente en BD | Pendiente |
-| CP-HU05-02 | HU05 | Editar perfil con campos vacíos | Usuario con `profile_completed = True` | Advertencia de validación, perfil no se guarda vacío | Pendiente |
-| CP-HU13-01 | HU13 | Marcar favorito exitosamente | Usuario con al menos un nodo en el mapa | Nodo marcado como favorito, persiste en BD | Pendiente |
-| CP-HU13-02 | HU13 | Desmarcar favorito | Nodo ya marcado como favorito | Nodo vuelve a estado normal, persiste en BD | Pendiente |
+| CP-HU09-01 | HU09 | Eliminar nodo exitosamente | Usuario con al menos un nodo en el mapa | Nodo y edges eliminados de BD y del mapa visual | Realizado |
+| CP-HU09-02 | HU09 | Cancelar eliminación | Usuario con al menos un nodo en el mapa | Nodo permanece sin cambios, no se llama al backend | Realizado |
+| CP-HU05-01 | HU05 | Editar perfil exitosamente | Usuario con `profile_completed = True` | Preferencias actualizadas correctamente en BD | Realizado |
+| CP-HU05-02 | HU05 | Editar perfil con campos vacíos | Usuario con `profile_completed = True` | Advertencia de validación, perfil no se guarda vacío | Realizado |
+| CP-HU13-01 | HU13 | Marcar favorito exitosamente | Usuario con al menos un nodo en el mapa | Nodo marcado como favorito, persiste en BD | Realizado |
+| CP-HU13-02 | HU13 | Desmarcar favorito | Nodo ya marcado como favorito | Nodo vuelve a estado normal, persiste en BD | Realizado |
 
 ### Reporte de errores
 
@@ -112,8 +112,8 @@ Los bugs encontrados se registran como issues en el Project Board con la etiquet
 
 | ID Bug | Caso de prueba | Descripción | Severidad | Estado |
 |--------|---------------|-------------|-----------|--------|
-| BUG-04-HU05 | HU05 | Guarda usuario con campos de preferencia vacíos | Baja | Pendiente |
-| BUG-05-HU01 | HU01 | HTTP 500 al confirmar agregar un lugar al mapa | Media | En progreso |
+| BUG-04-HU05 | HU05 | Guarda usuario con campos de preferencia vacíos | Baja | En progreso|
+| BUG-05-HU01 | HU01 | HTTP 500 al confirmar agregar un lugar al mapa | Media | Resuelto |
 
 ---
 
