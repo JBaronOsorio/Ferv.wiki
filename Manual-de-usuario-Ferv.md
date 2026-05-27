@@ -1,4 +1,4 @@
-# Manual de Usuario — Ferv
+# Manual de Usuario Ferv
  
 Ferv es una plataforma web de descubrimiento urbano personalizado para Medellín. Este manual describe cómo usar todas las funciones disponibles, desde el registro hasta la exploración de tu mapa personal.
  
