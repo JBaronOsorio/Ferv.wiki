@@ -20,22 +20,24 @@ Las pruebas se realizaron durante la última semana de mayo de 2026 siguiendo el
  
 | ID | Perfil | Edad | Descripción |
 |----|--------|------|-------------|
-| U1 | Descubridor Urbano Social | [edad] | [descripción breve] |
-| U2 | Descubridor Urbano Social | [edad] | [descripción breve] |
-| U3 | Explorador Familiar Activo | [edad] | [descripción breve] |
-| U4 | Explorador Familiar Activo | [edad] | [descripción breve] |
-| U5 | Perfil técnico | [edad] | [descripción breve] |
+| U1 | Descubridor Urbano Social | 20 | Estudiante de ingeniería de sistemas de la universidad EAFIT |
+| U2 | Descubridor Urbano Social | 20 | Estudiante de ingeniería de sistemas |
+| U3 | Descubridor Urbano Social | 25 | [descripción breve] |
+| U4 | Explorador Familiar Activo | 16 | [descripción breve] |
+| U5 | Explorador Familiar Activo | 16 | [descripción breve] |
  
-**Moderador:** [Nombre]  
-**Observador:** [Nombre]  
-**Fecha:** [Fecha de realización]  
-**Lugar:** Universidad EAFIT
+**Moderador:** Salomé Serna  
+**Observador:** Salomé Serna
+**Fecha:** 27 de mayo 
+**Lugar:** Universidad EAFIT y casa
  
 ---
  
 ## 2. Ejecución de las sesiones
  
-> 📌 Agregar aquí fotos o capturas de pantalla de las sesiones con los usuarios.
+
+
+
  
 Todas las sesiones siguieron el flujo establecido en el protocolo:
 1. Contextualización e instrucciones generales
