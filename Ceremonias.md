@@ -202,3 +202,17 @@ Finalmente, se establecieron las últimas actividades necesarias para la prepara
 
 
 
+## Weekly de revisión de avances y planeación de entrega final - 22/05/2026
+ 
+### Objetivos:
+* Revisar el estado de culminación de las funcionalidades del Sprint 3
+* Identificar pendientes críticos para la entrega final
+* Distribuir responsabilidades y establecer fecha límite de cierre
+### Acta de desarrollo:
+ 
+La reunión se llevó a cabo de manera presencial con el objetivo de hacer una revisión general del estado del proyecto a una semana de la entrega final programada para el 27 de mayo de 2026.
+ 
+Durante la sesión el equipo revisó el avance de las funcionalidades comprometidas para el Sprint 3, confirmando la culminación de las historias de usuario principales. Se identificaron tres pendientes críticos para cerrar antes de la entrega: la estabilización del chat de recomendaciones (HU02), el despliegue de la aplicación en una nube pública y la documentación técnica y funcional del sprint en la wiki del proyecto.
+ 
+Finalmente, se distribuyeron las responsabilidades finales entre los integrantes y se estableció el 27 de mayo como fecha límite para el cierre de todas las actividades pendientes, asegurando que el equipo estuviera alineado con los objetivos de la entrega final.
+
