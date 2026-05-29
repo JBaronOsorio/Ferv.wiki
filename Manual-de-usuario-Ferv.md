@@ -1,4 +1,4 @@
-# Manual de Usuario Ferv
+# Manual de Usuario — Ferv
  
 Ferv es una plataforma web de descubrimiento urbano personalizado para Medellín. Este manual describe cómo usar todas las funciones disponibles, desde el registro hasta la exploración de tu mapa personal.
  
@@ -10,15 +10,16 @@ Ferv es una plataforma web de descubrimiento urbano personalizado para Medellín
 2. [Acceso a la plataforma](#2-acceso-a-la-plataforma)
 3. [Crear una cuenta](#3-crear-una-cuenta)
 4. [Configurar tu perfil de gustos](#4-configurar-tu-perfil-de-gustos)
-5. [Vista principal - Tu mapa](#5-vista-principal--tu-mapa)
-6. [Explorar y agregar lugares](#6-explorar-y-agregar-lugares)
-7. [Modo Exploración - Sorpréndeme](#7-modo-exploración--sorpréndeme)
-8. [Ferv Chat](#8-ferv-chat)
-9. [Mi lista - Para visitar](#9-mi-lista--para-visitar)
-10. [Filtros del mapa](#10-filtros-del-mapa)
-11. [Menú de usuario](#11-menú-de-usuario)
-12. [Exportar tu mapa](#12-exportar-tu-mapa)
-13. [Cerrar sesión](#13-cerrar-sesión)
+5. [Elegir lugares iniciales](#5-elegir-lugares-iniciales)
+6. [Vista principal — Tu mapa](#6-vista-principal--tu-mapa)
+7. [Explorar y agregar lugares](#7-explorar-y-agregar-lugares)
+8. [Modo Exploración — Sorpréndeme](#8-modo-exploración--sorpréndeme)
+9. [Ferv Chat](#9-ferv-chat)
+10. [Mi lista — Para visitar](#10-mi-lista--para-visitar)
+11. [Filtros del mapa](#11-filtros-del-mapa)
+12. [Menú de usuario](#12-menú-de-usuario)
+13. [Exportar tu mapa](#13-exportar-tu-mapa)
+14. [Cerrar sesión](#14-cerrar-sesión)
 ---
  
 ## 1. Requisitos
@@ -32,7 +33,7 @@ Ferv es una plataforma web de descubrimiento urbano personalizado para Medellín
  
 Al ingresar a Ferv verás la pantalla de inicio de sesión.
  
-![Pantalla de login](manual-01-login.png)
+![Pantalla de login](https://github.com/user-attachments/assets/8c915bdb-db87-4d16-823a-9d1844c2ac23)
  
 - Si ya tienes cuenta: ingresa tu **usuario** y **contraseña**, luego haz clic en **Entrar**.
 - Si es tu primera vez: haz clic en **Regístrate** para crear una cuenta nueva.
@@ -44,7 +45,7 @@ Al ingresar a Ferv verás la pantalla de inicio de sesión.
  
 Al hacer clic en **Regístrate** accedes al formulario de registro.
  
-![Formulario de registro](manual-02-registro.png)
+![Formulario de registro](https://github.com/user-attachments/assets/2e34a829-c8a6-4408-9fe5-78b36fa5009b)
  
 Completa los siguientes campos:
  
@@ -77,22 +78,32 @@ Música en vivo, Deporte, Gastronomía, Arte, Lectura, Socializar, Naturaleza
 **¿Cuál es tu presupuesto habitual para salir?**
 Bajo, Medio o Alto (selecciona solo uno)
  
-Cuando termines, haz clic en **Empezar a descubrir →** para acceder a tu mapa.
- 
-> Puedes editar estas preferencias en cualquier momento desde el menú de usuario.
+Cuando termines, haz clic en **Empezar a descubrir →** para pasar al siguiente paso.
  
 ---
  
-## 5. Vista principal - Tu mapa
+## 5. Elegir lugares iniciales
  
-Al ingresar llegas a tu mapa personal, el espacio central de Ferv donde se construye tu grafo de lugares.
+Después de la encuesta, Ferv te muestra una selección de lugares recomendados basados en tus respuestas para que arranques tu mapa desde el primer momento.
+ 
+![Selección de lugares iniciales](manual-03-lugares-iniciales.png)
+ 
+Marca los lugares que te llamen la atención — puedes seleccionar todos los que quieras. Ferv construirá tu mapa inicial con esas elecciones.
+ 
+> No tienes que seleccionar ninguno si prefieres empezar con el mapa vacío y explorarlo por tu cuenta. Igual podrás agregar lugares después desde la vista principal.
+ 
+---
+ 
+## 6. Vista principal — Tu mapa
+ 
+Al completar el onboarding llegas a tu mapa personal, el espacio central de Ferv donde se construye tu grafo de lugares.
  
 ![Vista principal del mapa](manual-05-mapa-vacio.png)
  
 **Elementos de la interfaz:**
  
 | Elemento | Ubicación | Función |
-|----------|-----------|---------|
+|----------|-----------|---------| 
 | Barra de búsqueda | Parte superior, centro | Busca lugares por descripción libre |
 | Botón **Explorar** | Junto a la barra de búsqueda | Lanza la búsqueda semántica |
 | Botón **Exportar** | Parte superior derecha | Descarga tu mapa |
@@ -102,11 +113,11 @@ Al ingresar llegas a tu mapa personal, el espacio central de Ferv donde se const
 | Botón naranja (✦) | Parte inferior derecha | Activa el Modo Exploración |
 | Botón chat (💬) | Extremo inferior derecho | Abre Ferv Chat |
  
-Si acabas de crear tu cuenta, el mapa estará vacío y verás el mensaje *"Tu mapa está vacío — Busca algo para empezar a explorar"*.
+Si no seleccionaste lugares iniciales, el mapa estará vacío y verás el mensaje *"Tu mapa está vacío — Busca algo para empezar a explorar"*.
  
 ---
  
-## 6. Explorar y agregar lugares
+## 7. Explorar y agregar lugares
  
 La forma principal de poblar tu mapa es usando la barra de búsqueda en la parte superior.
  
@@ -125,7 +136,7 @@ Una vez aparecen los resultados en el mapa, haz clic sobre un nodo para ver el d
  
 ---
  
-## 7. Modo Exploración - Sorpréndeme
+## 8. Modo Exploración — Sorpréndeme
  
 El botón naranja **✦** en la esquina inferior derecha activa el Modo Exploración.
  
@@ -144,7 +155,7 @@ Este modo te sugiere lugares que probablemente no encontrarías con una búsqued
 4. Haz clic en **✦ Descubrir lugares**
 ---
  
-## 8. Ferv Chat
+## 9. Ferv Chat
  
 El botón de chat (💬) en la esquina inferior derecha abre **Ferv Chat**, el asistente conversacional de la plataforma.
  
@@ -161,7 +172,7 @@ El chat responderá con sugerencias de lugares que puedes agregar directamente a
  
 ---
  
-## 9. Mi lista - Para visitar
+## 10. Mi lista — Para visitar
  
 El botón de marcador (🔖) en la parte inferior izquierda abre el panel **Mi lista**.
  
@@ -169,7 +180,7 @@ Aquí puedes guardar lugares que quieres visitar más adelante sin necesidad de 
  
 ---
  
-## 10. Filtros del mapa
+## 11. Filtros del mapa
  
 El botón de filtros (▽) debajo del marcador abre el panel **Refina tu mapa**.
  
@@ -185,7 +196,7 @@ Una vez configurados los filtros, haz clic en **Aplicar filtros**. Para volver a
  
 ---
  
-## 11. Menú de usuario
+## 12. Menú de usuario
  
 El ícono de usuario en la esquina superior derecha abre el menú personal.
  
@@ -203,18 +214,15 @@ Dentro de **Mi perfil** puedes actualizar en cualquier momento las respuestas de
  
 ---
  
-## 12. Exportar tu mapa
+## 13. Exportar tu mapa
  
 El botón **↓ Exportar** en la barra superior te permite descargar una imagen o archivo de tu mapa personal con todos los nodos y conexiones que has construido.
  
 ---
  
-## 13. Cerrar sesión
+## 14. Cerrar sesión
  
 Para cerrar sesión haz clic en el ícono de usuario (esquina superior derecha) y selecciona **Cerrar sesión**. Serás redirigido a la pantalla de login.
  
-Tu mapa y preferencias quedan guardados - la próxima vez que inicies sesión encontrarás todo tal como lo dejaste.
+Tu mapa y preferencias quedan guardados — la próxima vez que inicies sesión encontrarás todo tal como lo dejaste.
  
----
- 
-> ¿Tienes algún problema usando Ferv? Puedes reportarlo como issue en el [repositorio del proyecto](https://github.com/JBaronOsorio/Ferv).
