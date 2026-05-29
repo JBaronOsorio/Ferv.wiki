@@ -14,11 +14,11 @@
  
 Ferv es una plataforma web de descubrimiento urbano diseñada para ayudar a las personas a encontrar espacios de ocio, entretenimiento y terceros espacios alineados con sus gustos e intereses. Mediante un sistema de recomendación impulsado por inteligencia artificial, Ferv permite explorar la ciudad de forma intencional, evitando la saturación de recomendaciones virales y facilitando el descubrimiento de lugares auténticos y afines a cada usuario.
  
-> **Misión:** Facilitar el descubrimiento interactivo y personalizado de terceros espacios y lugares de ocio en la ciudad.
+**Misión:** Facilitar el descubrimiento interactivo y personalizado de terceros espacios y lugares de ocio en la ciudad.
  
-> **Visión:** Convertirse en una plataforma líder de descubrimiento urbano en Colombia en los próximos 5 años.
+**Visión:** Convertirse en una plataforma líder de descubrimiento urbano en Colombia en los próximos 5 años.
  
-> **Valores:** Innovación — construir una plataforma donde el descubrimiento se aleje de la saturación de contenido de bajo valor. Empatía — escuchar las necesidades de los usuarios y retroalimentar continuamente el desarrollo. Confiabilidad — garantizar que los datos y recomendaciones sean de valor y enriquezcan la experiencia urbana.
+**Valores:** Innovación — construir una plataforma donde el descubrimiento se aleje de la saturación de contenido de bajo valor. Empatía — escuchar las necesidades de los usuarios y retroalimentar continuamente el desarrollo. Confiabilidad — garantizar que los datos y recomendaciones sean de valor y enriquezcan la experiencia urbana.
  
 ### Producto y propuesta de valor
  
@@ -56,7 +56,7 @@ Se evidencia además el crecimiento de espacios híbridos y multifuncionales don
  
 ### Perfiles de cliente objetivo
  
-**Buyer Persona 1 — Explorador Familiar Activo**
+**Buyer Persona 1 - Explorador Familiar Activo**
  
 Adulto entre 30 y 45 años, profesional, con pareja e hijos, residente en ciudad. Valora su tiempo libre y busca optimizarlo.
  
@@ -66,7 +66,7 @@ Adulto entre 30 y 45 años, profesional, con pareja e hijos, residente en ciudad
 | Retos | Recomendaciones genéricas y repetidas; pérdida de tiempo buscando planes adecuados para todos. |
 | Objetivos | Curaduría basada en intereses reales; descubrimiento constante; confianza basada en comunidad. |
  
-**Buyer Persona 2 — Descubridor Urbano Social**
+**Buyer Persona 2 - Descubridor Urbano Social**
  
 Adulto joven entre 22 y 32 años, profesional o estudiante, sin hijos. Vida social activa y digital.
  
